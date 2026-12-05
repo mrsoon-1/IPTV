@@ -37,224 +37,738 @@
         .no-scrollbar::-webkit-scrollbar { display: none; }
         .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
         .dashboard-panel {
+            position: relative;
             box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.06);
         }
-        .speed-fluid {
-            font-size: clamp(2.75rem, 6.8vh, 5.5rem);
-            line-height: 0.95;
+        .ambient-glow-layer {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            opacity: var(--ambient-opacity, 0.24);
+            background: var(--ambient-gradient, radial-gradient(circle at 78% 22%, rgba(0, 229, 255, 0.14), transparent 52%));
+            transition: opacity 0.6s ease, background 1.2s ease;
         }
-        .hero-temp-fluid {
-            font-size: clamp(2.25rem, 5.4vh, 4.25rem);
+        body.stealth-mode .ambient-glow-layer,
+        body.stealth-mode #weather-particles-layer {
+            opacity: 0 !important;
+        }
+        body.stealth-mode .dashboard-panel {
+            background-color: #04070d !important;
+            border-color: rgba(51, 65, 85, 0.45) !important;
+            box-shadow: none !important;
+        }
+        body.stealth-mode .ev-glow {
+            filter: none !important;
+        }
+        body.stealth-mode {
+            filter: brightness(0.76) contrast(0.94);
+        }
+
+        /* Scala fluida adattiva: schermo intero vs zona 2/3 del 15.6" */
+        .speed-digital-fluid {
+            font-size: clamp(2.5rem, 6.2vw, 5.4rem);
+            line-height: 0.92;
+        }
+        .compass-big-fluid {
+            font-size: clamp(1.3rem, 2.5vw, 2.5rem);
             line-height: 1;
         }
-        .trip-val-fluid {
-            font-size: clamp(1.05rem, 2.3vh, 1.55rem);
-            line-height: 1.05;
+        .hero-temp-fluid {
+            font-size: clamp(2.4rem, 5.6vw, 5.8rem);
+            line-height: 1;
+        }
+        .alt-hero-fluid {
+            font-size: clamp(1.45rem, 3vw, 2.9rem);
+            line-height: 1;
         }
         .sensor-val-fluid {
-            font-size: clamp(1rem, 2.2vh, 1.45rem);
+            font-size: clamp(1rem, 1.8vw, 1.7rem);
             line-height: 1.1;
+        }
+        .speedo-box {
+            max-height: min(268px, 34vh);
+        }
+        .compass-box {
+            max-height: min(90px, 12vh);
+        }
+
+        /* Ottimizzazione automatica quando la finestra occupa ~2/3 del monitor (più stretta) */
+        body.compact-23 {
+            padding: 0.35rem;
+            gap: 0.35rem;
+        }
+        body.compact-23 main {
+            gap: 0.35rem;
+        }
+        body.compact-23 header {
+            padding: 0.3rem 0.6rem;
+            gap: 0.35rem;
+        }
+        body.compact-23 .header-btn {
+            padding: 0.2rem 0.5rem;
+            font-size: 0.75rem;
+        }
+        body.compact-23 .section-pad {
+            padding: 0.55rem;
+        }
+        body.compact-23 .cluster-pad {
+            padding: 0.3rem;
+            gap: 0.25rem;
+        }
+        body.compact-23 .digital-col {
+            min-width: 68px;
+            padding-left: 0.15rem;
+            padding-right: 0.15rem;
+        }
+        body.compact-23 .compass-col {
+            min-width: 66px;
+            padding-left: 0.25rem;
+            padding-right: 0.25rem;
+        }
+        body.compact-23 .gforce-col {
+            min-width: 36px;
+            padding-left: 0.15rem;
+            padding-right: 0.15rem;
+        }
+        body.compact-23 .day-cycle-widget {
+            width: 5.8rem;
+        }
+        body.compact-23 .weather-hero-icon {
+            font-size: clamp(2.1rem, 4.2vw, 3.3rem);
+        }
+
+        .ev-glow {
+            filter: drop-shadow(0 0 7px rgba(0, 229, 255, 0.38));
+        }
+        .needle-trail-glow {
+            filter: drop-shadow(0 0 9px rgba(0, 229, 255, 0.72));
+            transition: opacity 0.35s ease;
+        }
+        .vertical-power-label {
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+        }
+        @keyframes speedAlertPulse {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(244, 63, 94, 0.45); }
+            50% { transform: scale(1.06); box-shadow: 0 0 16px 3px rgba(244, 63, 94, 0.35); }
+        }
+        .limit-alert-pulse {
+            animation: speedAlertPulse 1.1s infinite ease-in-out;
         }
     </style>
 </head>
 <body class="bg-lightbg dark:bg-darkbg text-slate-950 dark:text-slate-50 h-dvh w-screen overflow-hidden flex flex-col justify-between p-2 gap-2 select-none transition-colors duration-200">
+    <div id="ambient-glow" class="ambient-glow-layer"></div>
 
     <!-- Top Bar XPENG G6 Dashboard -->
-    <header class="dashboard-panel flex justify-between items-center gap-2 bg-lightcard dark:bg-cardbg border border-slate-300 dark:border-cyan-500/25 rounded-2xl px-3.5 py-1.5 shadow-md shrink-0">
-        <div class="flex items-center gap-2.5 min-w-0">
-            <div class="flex items-center gap-2 shrink-0 bg-slate-900 dark:bg-cyan-500/10 text-cyan-300 border border-cyan-500/35 px-2.5 py-1 rounded-xl">
-                <span id="net-dot" class="w-3 h-3 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
-                <span class="text-xs lg:text-sm font-black tracking-widest uppercase font-mono">XPENG G6</span>
+    <header class="relative z-10 dashboard-panel flex justify-between items-center gap-2 bg-lightcard dark:bg-cardbg border border-slate-300 dark:border-cyan-500/25 rounded-2xl px-3.5 py-1.5 shadow-md shrink-0">
+        <div class="flex items-center gap-2 min-w-0">
+            <div class="flex items-center gap-1.5 shrink-0 bg-slate-900 dark:bg-cyan-500/10 text-cyan-300 border border-cyan-500/35 px-2.5 py-1 rounded-xl">
+                <span id="net-dot" class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
+                <span class="text-xs lg:text-base font-black tracking-widest uppercase font-mono">XPENG G6</span>
             </div>
             <div class="min-w-0">
-                <div id="location-name" class="text-base lg:text-xl font-black truncate leading-tight">Localizzazione...</div>
-                <div id="header-sub" class="text-xs lg:text-sm font-mono font-bold text-slate-600 dark:text-slate-300 truncate leading-tight">In attesa GPS...</div>
+                <div id="location-name" class="text-base lg:text-2xl font-black truncate leading-tight">Localizzazione...</div>
+                <div id="header-sub" class="text-xs lg:text-base font-mono font-bold text-slate-600 dark:text-slate-300 truncate leading-tight">In attesa GPS...</div>
             </div>
         </div>
 
-        <div id="clock" class="text-2xl lg:text-4xl font-mono font-black text-accentdark dark:text-accent px-2 tracking-wider shrink-0">00:00:00</div>
+        <div class="flex items-baseline gap-2 px-1.5 shrink-0">
+            <span id="date-display" class="text-xs lg:text-lg font-mono font-extrabold text-slate-600 dark:text-slate-300 capitalize">-- ---</span>
+            <span id="clock" class="text-xl lg:text-4xl font-mono font-black text-accentdark dark:text-accent tracking-wider">00:00:00</span>
+        </div>
 
-        <div class="flex items-center gap-1.5 lg:gap-2 shrink-0">
-            <span id="gps-badge" class="text-xs lg:text-sm font-mono font-extrabold px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-700 dark:text-amber-300 border border-amber-500/40">GPS --</span>
-            <button onclick="cycleThemeMode()" id="theme-btn" class="px-3 py-1 rounded-xl text-sm lg:text-base font-black bg-slate-200 dark:bg-slate-800/90 hover:bg-slate-300 dark:hover:bg-slate-700 border border-slate-300 dark:border-slate-700 transition">
+        <div class="flex items-center gap-1 lg:gap-2 shrink-0">
+            <span id="gps-badge" class="header-btn text-xs lg:text-base font-mono font-extrabold px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-700 dark:text-amber-300 border border-amber-500/40">GPS --</span>
+            <button onclick="toggleStealthMode()" id="stealth-btn" class="header-btn px-2.5 py-1 rounded-xl text-xs lg:text-base font-black bg-slate-200 dark:bg-slate-800/90 hover:bg-slate-300 dark:hover:bg-slate-700 border border-slate-300 dark:border-slate-700 transition" title="Modalità Notte Profonda">
+                🕶️ Stealth
+            </button>
+            <button onclick="cycleThemeMode()" id="theme-btn" class="header-btn px-2.5 py-1 rounded-xl text-xs lg:text-base font-black bg-slate-200 dark:bg-slate-800/90 hover:bg-slate-300 dark:hover:bg-slate-700 border border-slate-300 dark:border-slate-700 transition">
                 🌓 Auto
             </button>
-            <button onclick="toggleFullScreen()" class="px-3 py-1 rounded-xl text-sm lg:text-base font-black bg-slate-200 dark:bg-slate-800/90 hover:bg-slate-300 dark:hover:bg-slate-700 border border-slate-300 dark:border-slate-700 transition">
+            <button onclick="toggleFullScreen()" class="header-btn px-2.5 py-1 rounded-xl text-xs lg:text-base font-black bg-slate-200 dark:bg-slate-800/90 hover:bg-slate-300 dark:hover:bg-slate-700 border border-slate-300 dark:border-slate-700 transition">
                 ⛶ Schermo
             </button>
         </div>
     </header>
 
-    <!-- Griglia Dashboard 2x2 adattiva a una singola schermata -->
-    <main class="grid grid-cols-2 grid-rows-2 gap-2 flex-1 min-h-0">
+    <!-- Griglia Dashboard a 2 colonne -->
+    <main class="relative z-10 grid grid-cols-2 grid-rows-1 gap-2 flex-1 min-h-0">
 
-        <!-- 1. MARCIA, ROTTA & VIA -->
-        <section class="dashboard-panel bg-lightcard dark:bg-cardbg border border-slate-300 dark:border-cyan-500/20 rounded-2xl p-2.5 lg:p-3.5 flex flex-col justify-between shadow-md min-h-0 overflow-hidden">
+        <!-- 1. MARCIA & BUSSOLA ARMONIZZATE -->
+        <section class="section-pad dashboard-panel bg-lightcard dark:bg-cardbg border border-slate-300 dark:border-cyan-500/20 rounded-2xl p-3 lg:p-4 flex flex-col justify-between shadow-md min-h-0 overflow-hidden">
+            <!-- Header sezione: Via + Coordinate affiancate -->
             <div class="flex items-center justify-between gap-2 shrink-0">
-                <span class="text-xs lg:text-sm font-black uppercase tracking-wider text-accentdark dark:text-accent">Marcia & Rotta</span>
-                <span id="road-pill" class="text-xs lg:text-base font-mono font-black px-2.5 py-0.5 rounded-xl bg-slate-100 dark:bg-slate-900/90 border border-slate-200 dark:border-cyan-500/20 truncate max-w-[68%]">Via: --</span>
+                <div class="flex items-center gap-1.5 min-w-0 flex-1">
+                    <span class="text-xs lg:text-base font-black uppercase tracking-wider text-accentdark dark:text-accent shrink-0">Marcia</span>
+                    <span id="road-pill" class="text-xs lg:text-base font-mono font-black px-2.5 py-0.5 rounded-xl bg-slate-100 dark:bg-slate-900/90 border border-slate-200 dark:border-cyan-500/20 truncate">Via: --</span>
+                </div>
+                <span id="coords" class="text-xs lg:text-base font-mono font-black px-2.5 py-0.5 rounded-xl bg-cyan-500/10 text-accentdark dark:text-accent border border-cyan-500/25 shrink-0">--</span>
             </div>
 
-            <div class="flex items-center justify-between gap-2 my-0.5 flex-1 min-h-0">
-                <div class="flex items-center gap-2.5 lg:gap-3">
-                    <div>
-                        <div id="speed" class="speed-fluid font-black font-mono tracking-tight">0</div>
-                        <div class="text-xs lg:text-sm font-extrabold text-slate-600 dark:text-slate-400 mt-0.5">km/h</div>
+            <!-- Corpo centrale armonizzato: Tachimetro Analogico + Barra Verticale Regen/Boost + Digitale/Limite + G-Force + Bussola -->
+            <div id="speed-cluster-box" class="cluster-pad bg-slate-100/80 dark:bg-slate-950/65 border border-slate-200 dark:border-cyan-500/15 rounded-2xl px-2 py-1.5 my-1 flex-1 min-h-0 flex items-stretch justify-between gap-1.5 transition-all duration-300">
+                <!-- Tachimetro Analogico EV 0-200 Ingrandito con Scia Dinamica -->
+                <div class="speedo-box relative h-full aspect-square flex items-center justify-center shrink-0 self-center min-w-0">
+                    <svg id="speedo-svg" viewBox="0 0 260 260" class="w-full h-full">
+                        <defs>
+                            <linearGradient id="evGaugeGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="#34d399" />
+                                <stop offset="55%" stop-color="#00e5ff" />
+                                <stop offset="100%" stop-color="#f43f5e" />
+                            </linearGradient>
+                            <linearGradient id="needleTrailGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.12" />
+                                <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.92" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="130" cy="130" r="122" fill="currentColor" class="text-white/85 dark:text-slate-900/95" />
+                        <circle cx="130" cy="130" r="122" fill="none" stroke="currentColor" class="text-slate-300 dark:text-cyan-500/25" stroke-width="2" />
+                        <path id="speedo-track" d="" fill="none" stroke="currentColor" class="text-slate-200 dark:text-slate-800" stroke-width="12" stroke-linecap="round" />
+                        <path id="speedo-active" d="" fill="none" stroke="url(#evGaugeGrad)" stroke-width="12" stroke-linecap="round" class="ev-glow" />
+                        <path id="speedo-trail" d="" fill="none" stroke="url(#needleTrailGrad)" stroke-width="15" stroke-linecap="round" class="needle-trail-glow" opacity="0" />
+                        <g id="speedo-ticks"></g>
+                        <g id="speedo-needle" transform="rotate(-135 130 130)">
+                            <polygon points="126,140 134,140 131.8,34 128.2,34" fill="#00e5ff" class="ev-glow" />
+                            <circle cx="130" cy="130" r="12" fill="#05080f" stroke="#00e5ff" stroke-width="3" />
+                            <circle cx="130" cy="130" r="4.5" fill="#f8fafc" />
+                        </g>
+                    </svg>
+                </div>
+
+                <!-- Barra Verticale Alta Quanto il Riquadro: BOOST (sopra) / 0 / REGEN (sotto) -->
+                <div class="h-full flex flex-col items-center justify-between py-0.5 px-1 bg-slate-200/75 dark:bg-slate-900/90 border border-slate-300/80 dark:border-slate-700/80 rounded-xl shrink-0" title="Spinta (BOOST) / Rigenerazione (REGEN)">
+                    <span class="text-[10px] font-mono font-black text-cyan-600 dark:text-cyan-400 leading-none">+</span>
+
+                    <div class="relative flex-1 w-3.5 lg:w-5 my-1 rounded-full bg-slate-300 dark:bg-slate-950 border border-slate-400/50 dark:border-slate-700 overflow-hidden">
+                        <div class="absolute inset-x-0 top-1/2 -translate-y-1/2 h-[2px] bg-slate-500/70 dark:bg-slate-400/70 z-10"></div>
+                        <div id="power-boost-bar" class="absolute inset-x-0 bottom-1/2 bg-gradient-to-t from-cyan-400 to-sky-300 transition-all duration-200" style="height: 0%;"></div>
+                        <div id="power-regen-bar" class="absolute inset-x-0 top-1/2 bg-gradient-to-b from-emerald-400 to-teal-300 transition-all duration-200" style="height: 0%;"></div>
                     </div>
-                    <div id="speed-limit-sign" class="w-12 h-12 lg:w-16 lg:h-16 rounded-full bg-white border-[5px] border-red-600 flex items-center justify-center shadow shrink-0" title="Limite stimato OSM">
-                        <span id="speed-limit" class="text-slate-950 font-black font-mono text-lg lg:text-2xl">--</span>
-                    </div>
+
+                    <span id="power-flow-badge" class="vertical-power-label text-[10px] lg:text-[11px] font-mono font-black tracking-widest uppercase text-slate-700 dark:text-slate-200 py-0.5">COAST</span>
                 </div>
 
-                <div class="flex items-center gap-2.5 bg-slate-100 dark:bg-slate-900/85 border border-slate-200 dark:border-slate-800 rounded-2xl px-2.5 py-1.5 lg:px-3.5 lg:py-2 min-w-0">
-                    <div class="relative w-14 h-14 lg:w-16 lg:h-16 rounded-full border-2 border-slate-300 dark:border-cyan-500/35 flex items-center justify-center shrink-0">
-                        <span class="absolute top-0.5 text-[10px] font-black text-rose-500">N</span>
-                        <span class="absolute bottom-0.5 text-[10px] font-bold text-slate-500">S</span>
-                        <span class="absolute left-1 text-[10px] font-bold text-slate-500">W</span>
-                        <span class="absolute right-1 text-[10px] font-bold text-slate-500">E</span>
-                        <div id="compass-needle" class="w-1.5 h-6 lg:h-7 bg-accentdark dark:bg-accent rounded-full origin-bottom -translate-y-1/2 transition-transform duration-200"></div>
-                        <div class="w-2 h-2 rounded-full bg-slate-950 dark:bg-white z-10"></div>
-                    </div>
-                    <div class="text-xs lg:text-base font-mono leading-tight">
-                        <div class="font-black text-lg lg:text-2xl text-accentdark dark:text-accent"><span id="heading-deg">0°</span> <span id="cardinal-dir">N</span></div>
-                        <div class="text-slate-700 dark:text-slate-200">Alt: <strong id="altitude" class="text-sm lg:text-lg">--</strong> m</div>
-                        <div class="text-slate-700 dark:text-slate-200">Pend: <strong id="slope-val" class="text-sm lg:text-lg">0%</strong></div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="grid grid-cols-3 gap-1.5 lg:gap-2 pt-1.5 border-t border-slate-200 dark:border-slate-800 font-mono shrink-0">
-                <div class="bg-slate-100 dark:bg-slate-900/75 rounded-xl px-2.5 py-1">
-                    <span class="text-[11px] text-slate-500 dark:text-slate-400 block font-sans font-bold leading-none">Ascesa</span>
-                    <strong id="elev-gain" class="sensor-val-fluid text-emerald-700 dark:text-emerald-400">+0m</strong>
-                </div>
-                <div class="bg-slate-100 dark:bg-slate-900/75 rounded-xl px-2.5 py-1">
-                    <span class="text-[11px] text-slate-500 dark:text-slate-400 block font-sans font-bold leading-none">Discesa</span>
-                    <strong id="elev-loss" class="sensor-val-fluid text-amber-700 dark:text-amber-400">-0m</strong>
-                </div>
-                <div class="bg-slate-100 dark:bg-slate-900/75 rounded-xl px-2.5 py-1">
-                    <span class="text-[11px] text-slate-500 dark:text-slate-400 block font-sans font-bold leading-none">Prec. GPS</span>
-                    <strong id="gps-accuracy" class="sensor-val-fluid">--m</strong>
-                </div>
-            </div>
-        </section>
-
-        <!-- 2. TRIP A & TRIP B -->
-        <section class="dashboard-panel bg-lightcard dark:bg-cardbg border border-slate-300 dark:border-cyan-500/20 rounded-2xl p-2.5 lg:p-3.5 flex flex-col justify-between shadow-md min-h-0 overflow-hidden">
-            <div class="flex items-center justify-between gap-2 mb-1 shrink-0">
-                <span class="text-xs lg:text-sm font-black uppercase tracking-wider text-accentdark dark:text-accent">Trip A & Trip B</span>
-                <div class="flex gap-1.5">
-                    <button onclick="resetAllTrip('A')" class="text-xs lg:text-sm font-black px-2.5 py-0.5 rounded-lg bg-slate-200 dark:bg-slate-800 hover:bg-rose-500/20 hover:text-rose-500 transition">Reset A</button>
-                    <button onclick="resetAllTrip('B')" class="text-xs lg:text-sm font-black px-2.5 py-0.5 rounded-lg bg-slate-200 dark:bg-slate-800 hover:bg-rose-500/20 hover:text-rose-500 transition">Reset B</button>
-                    <button onclick="resetAllTrip('ALL')" class="text-xs lg:text-sm font-black px-2.5 py-0.5 rounded-lg bg-rose-500/20 text-rose-700 dark:text-rose-300 hover:bg-rose-500/30 transition">Tutti</button>
-                </div>
-            </div>
-
-            <div id="trips-container" class="grid grid-cols-2 gap-2 flex-1 min-h-0 overflow-hidden"></div>
-        </section>
-
-        <!-- 3. METEO, ARIA & EFFEMERIDI -->
-        <section class="dashboard-panel bg-lightcard dark:bg-cardbg border border-slate-300 dark:border-cyan-500/20 rounded-2xl p-2.5 lg:p-3.5 flex flex-col justify-between shadow-md min-h-0 overflow-hidden">
-            <div class="flex items-center justify-between gap-2 shrink-0">
-                <span class="text-xs lg:text-sm font-black uppercase tracking-wider text-accentdark dark:text-accent">Meteo & Aria</span>
-                <span id="sun-status" class="text-xs lg:text-base font-mono font-black text-amber-700 dark:text-amber-300 truncate">☀️ --:-- · 🌙 --:--</span>
-            </div>
-
-            <div class="flex items-center justify-between gap-2 my-0.5 flex-1 min-h-0">
-                <div class="flex items-center gap-2.5 min-w-0">
-                    <span id="weather-icon" class="text-4xl lg:text-5xl shrink-0">⛅</span>
-                    <div class="min-w-0">
-                        <div class="flex items-baseline gap-2">
-                            <span id="temp" class="hero-temp-fluid font-black font-mono tracking-tight">--°</span>
-                            <span id="feels-like" class="text-sm lg:text-lg font-mono font-black text-slate-600 dark:text-slate-300">Perc. --°</span>
+                <!-- Velocità Digitale + Limite + Soglia Progressiva -->
+                <div class="digital-col flex flex-col items-center justify-center gap-1 px-1 min-w-[82px] lg:min-w-[104px]">
+                    <div class="flex items-center gap-1">
+                        <div id="speed-limit-sign" class="w-10 h-10 lg:w-12 lg:h-12 rounded-full bg-white border-[3.5px] lg:border-[4px] border-red-600 flex items-center justify-center shadow transition shrink-0" title="Limite stimato OSM">
+                            <span id="speed-limit" class="text-slate-950 font-black font-mono text-sm lg:text-xl">--</span>
                         </div>
-                        <div id="weather-desc" class="text-sm lg:text-lg font-extrabold text-slate-700 dark:text-slate-200 capitalize truncate">In attesa...</div>
+                        <span id="over-limit-badge" class="hidden text-xs font-mono font-black px-1.5 py-0.5 rounded-lg bg-rose-500/20 text-rose-500 border border-rose-500/40">+0</span>
+                    </div>
+
+                    <div class="text-center">
+                        <div id="speed" class="speed-digital-fluid font-black font-mono tracking-tight text-slate-950 dark:text-white">0</div>
+                        <div class="text-xs lg:text-base font-mono font-black tracking-[0.14em] uppercase text-accentdark dark:text-accent mt-0.5">KM/H</div>
+                    </div>
+
+                    <button onclick="cycleLimitThreshold()" id="limit-threshold-btn" class="text-[10px] font-mono font-black px-1.5 py-0.5 rounded-lg bg-slate-200/90 dark:bg-slate-800/90 text-slate-700 dark:text-slate-300 border border-slate-300/80 dark:border-slate-700 hover:border-cyan-500/50 transition whitespace-nowrap" title="Clicca per calibrare la soglia di avviso superamento limite OSM">
+                        Soglia +10
+                    </button>
+                </div>
+
+                <!-- Indicatore Discreto G-Force / Dinamica Laterale & Longitudinale -->
+                <div id="gforce-box" class="gforce-col h-full flex flex-col items-center justify-between py-1 px-1 bg-slate-200/55 dark:bg-slate-900/65 border border-slate-300/70 dark:border-slate-800 rounded-xl shrink-0 min-w-[42px] transition-all duration-300 opacity-65" title="Dinamica stimata (Longitudinale G / Laterale L-R)">
+                    <span class="text-[9px] font-mono font-black uppercase tracking-wider text-slate-500 dark:text-slate-400 leading-none">G-DYN</span>
+
+                    <div class="relative w-7 h-7 lg:w-8 lg:h-8 rounded-full bg-slate-300/80 dark:bg-slate-950 border border-slate-400/60 dark:border-slate-700 flex items-center justify-center my-0.5">
+                        <div class="absolute inset-x-1 h-[1px] bg-slate-400/40 dark:bg-slate-700/70"></div>
+                        <div class="absolute inset-y-1 w-[1px] bg-slate-400/40 dark:bg-slate-700/70"></div>
+                        <span id="gforce-dot" class="w-2.5 h-2.5 rounded-full bg-cyan-400 shadow transition-transform duration-200" style="transform: translate(0px, 0px);"></span>
+                    </div>
+
+                    <div class="text-center leading-tight">
+                        <div id="gforce-lon-val" class="text-[10px] font-mono font-black text-slate-700 dark:text-slate-200">0.0g</div>
+                        <div id="gforce-lat-val" class="text-[9px] font-mono font-bold text-slate-500 dark:text-slate-400">0.0L</div>
                     </div>
                 </div>
-                <div class="text-right text-xs lg:text-base font-mono font-black space-y-0.5 shrink-0">
+
+                <!-- Bussola compatta con direzione e gradi in grande evidenza -->
+                <div class="compass-col flex flex-col items-center justify-between h-full py-1 px-1.5 border-l border-slate-200 dark:border-slate-800/90 min-w-[82px] lg:min-w-[104px]">
+                    <div class="text-center leading-none">
+                        <div id="cardinal-dir" class="compass-big-fluid font-mono font-black text-accentdark dark:text-accent">N</div>
+                        <div id="heading-deg" class="text-lg lg:text-3xl font-mono font-black text-slate-900 dark:text-slate-100 mt-0.5">0°</div>
+                    </div>
+
+                    <div class="relative flex-1 w-full flex items-center justify-center min-h-0 my-0.5">
+                        <svg id="compass-svg" viewBox="0 0 200 200" class="compass-box h-full aspect-square">
+                            <circle cx="100" cy="100" r="88" fill="none" stroke="currentColor" class="text-slate-300 dark:text-slate-700" stroke-width="2.5" />
+                            <g id="compass-ticks"></g>
+                            <text x="100" y="26" text-anchor="middle" class="fill-rose-500 font-black text-[19px] font-mono">N</text>
+                            <text x="177" y="107" text-anchor="middle" class="fill-slate-700 dark:text-slate-200 font-black text-[17px] font-mono">E</text>
+                            <text x="100" y="186" text-anchor="middle" class="fill-slate-700 dark:text-slate-200 font-black text-[17px] font-mono">S</text>
+                            <text x="23" y="107" text-anchor="middle" class="fill-slate-700 dark:text-slate-200 font-black text-[17px] font-mono">W</text>
+                            <g id="compass-needle" transform="rotate(0 100 100)">
+                                <polygon points="100,32 108,100 100,92 92,100" fill="#f43f5e" />
+                                <polygon points="100,168 108,100 100,108 92,100" fill="#00e5ff" opacity="0.85" />
+                                <circle cx="100" cy="100" r="8" fill="#0f172a" stroke="#f8fafc" stroke-width="2" />
+                                <circle cx="100" cy="100" r="2.5" fill="#00e5ff" />
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer: Altimetro + Profilo Altimetrico Live (con Reset globale) + Pend / Ascesa / Discesa / GPS -->
+            <div class="grid grid-cols-12 gap-1.5 lg:gap-2 pt-1.5 lg:pt-2 border-t border-slate-200 dark:border-slate-800 font-mono shrink-0 items-stretch">
+                <div class="col-span-6 bg-gradient-to-br from-cyan-500/15 via-slate-100 to-slate-100 dark:from-cyan-500/20 dark:via-slate-900 dark:to-slate-900 border border-cyan-500/35 rounded-xl px-2 py-1.5 flex items-center justify-between gap-1.5 min-w-0">
+                    <div class="min-w-0 shrink-0">
+                        <div class="flex items-center gap-1 text-[11px] lg:text-xs font-sans font-black uppercase tracking-wider text-accentdark dark:text-accent">
+                            <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m8 3 4 8 5-5 5 15H2L8 3z" />
+                            </svg>
+                            <span>Alt.</span>
+                        </div>
+                        <div class="flex items-baseline gap-0.5 mt-0.5">
+                            <strong id="altitude" class="alt-hero-fluid font-black text-slate-950 dark:text-white">--</strong>
+                            <span class="text-xs font-black text-slate-600 dark:text-slate-300">m</span>
+                        </div>
+                    </div>
+
+                    <!-- Mini grafico profilo altimetrico + pulsante Reset globale -->
+                    <div class="flex-1 h-11 lg:h-12 min-w-[74px] bg-white/75 dark:bg-slate-950/80 border border-slate-300/80 dark:border-cyan-500/20 rounded-lg px-1.5 py-1 flex flex-col justify-between overflow-hidden">
+                        <div class="flex items-center justify-between gap-1 text-[9px] lg:text-[10px] font-mono font-bold text-slate-500 dark:text-slate-400 leading-none">
+                            <span id="alt-profile-max" class="truncate">MAX --</span>
+                            <span id="alt-profile-min" class="truncate">MIN --</span>
+                            <button onclick="resetElevationStats()" class="text-[10px] font-sans font-black px-1.5 py-0.5 rounded bg-slate-200 dark:bg-slate-800 text-slate-800 dark:text-slate-200 hover:bg-rose-500/20 hover:text-rose-400 transition shrink-0" title="Azzera ascesa, discesa, pendenza e profilo">Reset</button>
+                        </div>
+                        <svg id="alt-profile-svg" viewBox="0 0 160 34" class="w-full h-6 lg:h-7 overflow-visible">
+                            <defs>
+                                <linearGradient id="altAreaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.45" />
+                                    <stop offset="100%" stop-color="#00e5ff" stop-opacity="0.02" />
+                                </linearGradient>
+                            </defs>
+                            <line x1="0" y1="32" x2="160" y2="32" stroke="currentColor" class="text-slate-300 dark:text-slate-800" stroke-width="1" stroke-dasharray="2 2" />
+                            <polygon id="alt-profile-area" points="0,32 160,32" fill="url(#altAreaGrad)" />
+                            <polyline id="alt-profile-line" points="" fill="none" stroke="#00e5ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                            <circle id="alt-profile-dot" cx="160" cy="16" r="3" fill="#34d399" stroke="#05080f" stroke-width="1.2" opacity="0" />
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Pend, Ascesa e Discesa allineati in orizzontale + GPS -->
+                <div class="col-span-6 grid grid-cols-4 gap-1 lg:gap-1.5 min-w-0">
+                    <div class="bg-slate-100 dark:bg-slate-900/75 rounded-xl px-1.5 py-1.5 flex flex-col justify-between min-w-0">
+                        <span class="text-[11px] lg:text-xs text-slate-600 dark:text-slate-300 block font-sans font-extrabold leading-none truncate">Pend.</span>
+                        <strong id="slope-val" class="sensor-val-fluid font-black truncate block">0%</strong>
+                    </div>
+                    <div class="bg-slate-100 dark:bg-slate-900/75 rounded-xl px-1.5 py-1.5 flex flex-col justify-between min-w-0">
+                        <span class="text-[11px] lg:text-xs text-slate-600 dark:text-slate-300 block font-sans font-extrabold leading-none truncate">Ascesa</span>
+                        <strong id="elev-gain" class="sensor-val-fluid text-emerald-700 dark:text-emerald-400 truncate block">+0m</strong>
+                    </div>
+                    <div class="bg-slate-100 dark:bg-slate-900/75 rounded-xl px-1.5 py-1.5 flex flex-col justify-between min-w-0">
+                        <span class="text-[11px] lg:text-xs text-slate-600 dark:text-slate-300 block font-sans font-extrabold leading-none truncate">Disc.</span>
+                        <strong id="elev-loss" class="sensor-val-fluid text-amber-700 dark:text-amber-400 truncate block">-0m</strong>
+                    </div>
+                    <div class="bg-slate-100 dark:bg-slate-900/75 rounded-xl px-1.5 py-1.5 flex flex-col justify-between min-w-0">
+                        <span class="text-[11px] lg:text-xs text-slate-600 dark:text-slate-300 block font-sans font-extrabold leading-none truncate">GPS</span>
+                        <strong id="gps-accuracy" class="sensor-val-fluid truncate block">--m</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. METEO, ARIA & EFFEMERIDI -->
+        <section id="weather-section" class="section-pad dashboard-panel bg-lightcard dark:bg-cardbg border border-slate-300 dark:border-cyan-500/20 rounded-2xl p-3 lg:p-5 flex flex-col justify-between shadow-md min-h-0 overflow-hidden">
+            <!-- Micro-particelle meteo leggere e disattivabili -->
+            <canvas id="weather-particles-layer" class="absolute inset-0 w-full h-full pointer-events-none z-0 opacity-70 transition-opacity duration-500"></canvas>
+
+            <div class="relative z-10 flex items-center justify-between gap-2 shrink-0">
+                <div class="flex items-center gap-1.5 min-w-0">
+                    <span class="text-xs lg:text-lg font-black uppercase tracking-wider text-accentdark dark:text-accent shrink-0">Meteo & Aria</span>
+                    <span id="road-condition-pill" class="text-[10px] lg:text-xs font-sans font-black px-2 py-0.5 rounded-full bg-cyan-500/15 text-accentdark dark:text-accent border border-cyan-500/30 truncate">Fondo --</span>
+                    <button onclick="toggleWeatherParticles()" id="particles-btn" class="text-[10px] lg:text-xs font-mono font-black px-1.5 py-0.5 rounded-lg bg-slate-200/85 dark:bg-slate-800/85 text-slate-700 dark:text-slate-200 border border-slate-300/80 dark:border-slate-700 hover:border-cyan-500/50 transition shrink-0" title="Attiva/Disattiva micro-particelle meteo">
+                        ✨ FX
+                    </button>
+                </div>
+
+                <div class="flex items-center gap-2 lg:gap-3 min-w-0">
+                    <!-- Widget posizione del giorno grande e chiaro -->
+                    <div class="flex items-center gap-2 bg-slate-100/90 dark:bg-slate-900/90 border border-slate-300/90 dark:border-slate-700/80 rounded-xl px-2.5 py-1 shrink-0" title="Avanzamento del ciclo giorno / notte">
+                        <div class="day-cycle-widget flex flex-col w-28 lg:w-40 gap-1">
+                            <div class="flex items-center justify-between text-[10px] lg:text-xs font-mono font-black leading-none">
+                                <span id="day-cycle-title" class="text-amber-700 dark:text-amber-300 uppercase">Giorno</span>
+                                <span id="day-cycle-pct" class="text-slate-800 dark:text-slate-100">0%</span>
+                            </div>
+                            <div class="relative w-full h-2.5 lg:h-3 rounded-full bg-slate-300 dark:bg-slate-800 overflow-visible flex items-center">
+                                <div id="day-cycle-fill" class="h-full rounded-full bg-gradient-to-r from-amber-400 via-yellow-300 to-orange-500 transition-all duration-500" style="width: 0%;"></div>
+                                <span id="day-cycle-marker" class="absolute -translate-x-1/2 w-3.5 h-3.5 lg:w-4 lg:h-4 rounded-full bg-amber-400 border-2 border-slate-950 dark:border-white shadow transition-all duration-500 flex items-center justify-center text-[8px] lg:text-[9px]" style="left: 0%;">☀️</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Orari alba e tramonto con le iconcine -->
+                    <span id="sun-status" class="text-xs lg:text-lg font-mono font-black text-amber-700 dark:text-amber-300 truncate shrink-0">☀️ --:-- · 🌙 --:--</span>
+                </div>
+            </div>
+
+            <div class="relative z-10 flex items-center justify-between gap-2 my-1 flex-1 min-h-0">
+                <div class="flex items-center gap-2.5 lg:gap-3 min-w-0">
+                    <span id="weather-icon" class="weather-hero-icon text-4xl lg:text-7xl shrink-0">⛅</span>
+                    <div class="min-w-0">
+                        <div class="flex items-baseline gap-1.5 lg:gap-2 flex-wrap">
+                            <span id="temp" class="hero-temp-fluid font-black font-mono tracking-tight">--°</span>
+                            <span id="temp-trend-badge" class="text-xs lg:text-sm font-mono font-black px-1.5 py-0.5 rounded-lg bg-slate-200/80 dark:bg-slate-800/85 text-slate-700 dark:text-slate-300">→ --</span>
+                            <span id="feels-like" class="text-sm lg:text-2xl font-mono font-black text-slate-600 dark:text-slate-300 truncate">Perc. --°</span>
+                        </div>
+                        <div id="weather-desc" class="text-sm lg:text-2xl font-extrabold text-slate-700 dark:text-slate-200 capitalize truncate mt-0.5 lg:mt-1">In attesa...</div>
+                    </div>
+                </div>
+                <div class="text-right text-xs lg:text-xl font-mono font-black space-y-1 shrink-0">
                     <div>Umid: <span id="humidity">--%</span></div>
-                    <div>Press: <span id="press-val">----</span></div>
+                    <div class="flex items-center justify-end gap-1">
+                        <span>Press: <span id="press-val">----</span></span>
+                        <span id="press-trend-badge" class="text-[11px] lg:text-sm px-1 rounded bg-slate-200/80 dark:bg-slate-800/85 text-slate-700 dark:text-slate-300">→</span>
+                    </div>
                     <div>Pioggia: <span id="precip-val">0.0mm</span></div>
                 </div>
             </div>
 
-            <div class="grid grid-cols-3 gap-1.5 lg:gap-2 pt-1.5 border-t border-slate-200 dark:border-slate-800 font-mono shrink-0">
-                <div class="bg-slate-100 dark:bg-slate-900/75 rounded-xl px-2.5 py-1">
-                    <span class="text-[11px] text-slate-500 dark:text-slate-400 block font-sans font-bold leading-none">Vento</span>
-                    <strong id="wind-detail" class="text-sm lg:text-lg font-black truncate block">--</strong>
+            <div class="relative z-10 grid grid-cols-3 gap-1.5 lg:gap-2 pt-1.5 lg:pt-2 border-t border-slate-200 dark:border-slate-800 font-mono shrink-0">
+                <div class="bg-slate-100/90 dark:bg-slate-900/75 rounded-xl px-2 lg:px-3 py-1.5 lg:py-2 min-w-0">
+                    <span class="text-[11px] lg:text-sm text-slate-600 dark:text-slate-300 block font-sans font-extrabold leading-none mb-1">Vento</span>
+                    <strong id="wind-detail" class="text-sm lg:text-2xl font-black truncate block">--</strong>
                 </div>
-                <div class="bg-slate-100 dark:bg-slate-900/75 rounded-xl px-2.5 py-1">
-                    <span class="text-[11px] text-slate-500 dark:text-slate-400 block font-sans font-bold leading-none">Aria EAQI</span>
-                    <strong id="aqi-detail" class="sensor-val-fluid font-black block">--</strong>
+                <div class="bg-slate-100/90 dark:bg-slate-900/75 rounded-xl px-2 lg:px-3 py-1.5 lg:py-2 flex flex-col justify-between min-w-0">
+                    <span class="text-[11px] lg:text-sm text-slate-600 dark:text-slate-300 block font-sans font-extrabold leading-none mb-1">Aria EAQI</span>
+                    <div class="flex items-center gap-1.5 min-w-0">
+                        <strong id="aqi-detail" class="sensor-val-fluid font-black">--</strong>
+                        <span id="aqi-status-pill" class="text-[10px] lg:text-xs font-sans font-black px-1.5 py-0.5 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 truncate">--</span>
+                    </div>
                 </div>
-                <div class="bg-slate-100 dark:bg-slate-900/75 rounded-xl px-2.5 py-1">
-                    <span class="text-[11px] text-slate-500 dark:text-slate-400 block font-sans font-bold leading-none">UV / PM2.5</span>
-                    <strong id="uv-pm-detail" class="text-sm lg:text-lg font-black truncate block">--</strong>
-                </div>
-            </div>
-        </section>
-
-        <!-- 4. DATI SENZA OBD & DIAGNOSTICA API -->
-        <section class="dashboard-panel bg-lightcard dark:bg-cardbg border border-slate-300 dark:border-cyan-500/20 rounded-2xl p-2.5 lg:p-3.5 flex flex-col justify-between shadow-md min-h-0 overflow-hidden">
-            <div class="flex items-center justify-between gap-2 mb-1 shrink-0">
-                <span class="text-xs lg:text-sm font-black uppercase tracking-wider text-accentdark dark:text-accent">Sensori & API Browser</span>
-                <div class="flex items-center gap-1.5">
-                    <span id="ble-status-pill" class="text-xs font-mono font-black px-2.5 py-0.5 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">WebBLE: Check...</span>
-                    <span id="recirc-pill" class="text-xs font-black px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-700 dark:text-emerald-300">Aria OK</span>
-                </div>
-            </div>
-
-            <div class="grid grid-cols-2 grid-rows-2 gap-1.5 lg:gap-2 flex-1 min-h-0 font-mono">
-                <div class="bg-slate-100 dark:bg-slate-900/75 border border-slate-200 dark:border-slate-800 rounded-xl px-2.5 py-1.5 flex flex-col justify-center min-w-0">
-                    <span class="text-[11px] text-slate-500 dark:text-slate-400 font-sans font-bold leading-none">Accel. Long / Lat</span>
-                    <strong id="accel-val" class="sensor-val-fluid font-black mt-0.5 truncate">0.00 / 0.00 g</strong>
-                </div>
-                <div class="bg-slate-100 dark:bg-slate-900/75 border border-slate-200 dark:border-slate-800 rounded-xl px-2.5 py-1.5 flex flex-col justify-center min-w-0">
-                    <span class="text-[11px] text-slate-500 dark:text-slate-400 font-sans font-bold leading-none">Rollio / Beccheggio</span>
-                    <strong id="tilt-val" class="sensor-val-fluid font-black mt-0.5 truncate">0° / 0°</strong>
-                </div>
-                <div class="bg-slate-100 dark:bg-slate-900/75 border border-slate-200 dark:border-slate-800 rounded-xl px-2.5 py-1.5 flex flex-col justify-center min-w-0">
-                    <span class="text-[11px] text-slate-500 dark:text-slate-400 font-sans font-bold leading-none">Sessione / Rete</span>
-                    <strong id="session-net-val" class="text-sm lg:text-lg font-black mt-0.5 truncate">00:00:00 · Online</strong>
-                </div>
-                <div class="bg-slate-100 dark:bg-slate-900/75 border border-slate-200 dark:border-slate-800 rounded-xl px-2.5 py-1.5 flex flex-col justify-center min-w-0">
-                    <span id="api-diag-label" class="text-[11px] text-slate-500 dark:text-slate-400 font-sans font-bold leading-none truncate">API & Coordinate</span>
-                    <strong id="coords" class="text-sm lg:text-base font-black mt-0.5 truncate">--</strong>
+                <div class="bg-slate-100/90 dark:bg-slate-900/75 rounded-xl px-2 lg:px-3 py-1.5 lg:py-2 min-w-0">
+                    <span class="text-[11px] lg:text-sm text-slate-600 dark:text-slate-300 block font-sans font-extrabold leading-none mb-1">UV / PM2.5</span>
+                    <strong id="uv-pm-detail" class="text-sm lg:text-2xl font-black truncate block">--</strong>
                 </div>
             </div>
         </section>
     </main>
 
     <script>
-        // --- DIAGNOSTICA WEB BLUETOOTH & API BROWSER ---
-        (function checkBrowserCapabilities() {
-            const blePill = document.getElementById('ble-status-pill');
-            const diagLabel = document.getElementById('api-diag-label');
-            const hasBle = 'bluetooth' in navigator && typeof navigator.bluetooth?.requestDevice === 'function';
-            const hasMotion = 'DeviceMotionEvent' in window;
-            const hasOrient = 'DeviceOrientationEvent' in window;
+        // --- RILEVAMENTO AUTOMATICO SCHERMO INTERO vs ZONA 2/3 SU MONITOR 15,6" ---
+        function syncViewportMode() {
+            const w = window.innerWidth;
+            const isTwoThirdsOrNarrow = w < 1160;
+            document.body.classList.toggle('compact-23', isTwoThirdsOrNarrow);
+            resizeParticleCanvas();
+        }
+        window.addEventListener('resize', syncViewportMode);
+        if ('ResizeObserver' in window) {
+            new ResizeObserver(syncViewportMode).observe(document.body);
+        }
 
-            if (hasBle) {
-                blePill.innerText = 'WebBLE: OK';
-                blePill.className = 'text-xs font-mono font-black px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-700 dark:text-emerald-300';
-            } else {
-                blePill.innerText = 'WebBLE: No';
-                blePill.className = 'text-xs font-mono font-black px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-700 dark:text-amber-300';
+        // --- COSTRUZIONE TACHIMETRO ANALOGICO EV 0-200 KM/H (NUMERI OGNI 20 KM/H + TACCHE ROSSE 50/90/130) & BUSSOLA ---
+        const SPEEDO_CX = 130;
+        const SPEEDO_CY = 130;
+        const SPEEDO_R = 108;
+        const SPEEDO_START_ANGLE = -135;
+        const SPEEDO_END_ANGLE = 135;
+        const SPEEDO_MAX = 200;
+        const CLASSIC_RED_MARKS = [50, 90, 130];
+
+        let prevNeedleAngle = SPEEDO_START_ANGLE;
+        let trailFadeTimer = null;
+
+        function polarToCartesian(cx, cy, r, angleDeg) {
+            const rad = ((angleDeg - 90) * Math.PI) / 180;
+            return {
+                x: cx + r * Math.cos(rad),
+                y: cy + r * Math.sin(rad)
+            };
+        }
+
+        function describeArc(cx, cy, r, startAngle, endAngle) {
+            const start = polarToCartesian(cx, cy, r, endAngle);
+            const end = polarToCartesian(cx, cy, r, startAngle);
+            const largeArcFlag = endAngle - startAngle <= 180 ? '0' : '1';
+            return ['M', start.x, start.y, 'A', r, r, 0, largeArcFlag, 0, end.x, end.y].join(' ');
+        }
+
+        (function buildGauges() {
+            const trackPath = document.getElementById('speedo-track');
+            const ticksGroup = document.getElementById('speedo-ticks');
+            trackPath.setAttribute('d', describeArc(SPEEDO_CX, SPEEDO_CY, SPEEDO_R, SPEEDO_START_ANGLE, SPEEDO_END_ANGLE));
+
+            for (let v = 0; v <= SPEEDO_MAX; v += 10) {
+                const ratio = v / SPEEDO_MAX;
+                const angle = SPEEDO_START_ANGLE + ratio * (SPEEDO_END_ANGLE - SPEEDO_START_ANGLE);
+                const isLabel20 = v % 20 === 0;
+                const outerR = 102;
+                const innerR = isLabel20 ? 88 : 95;
+                const p1 = polarToCartesian(SPEEDO_CX, SPEEDO_CY, innerR, angle);
+                const p2 = polarToCartesian(SPEEDO_CX, SPEEDO_CY, outerR, angle);
+
+                const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+                line.setAttribute('x1', p1.x);
+                line.setAttribute('y1', p1.y);
+                line.setAttribute('x2', p2.x);
+                line.setAttribute('y2', p2.y);
+                line.setAttribute('stroke', v >= 160 ? '#f43f5e' : (isLabel20 ? '#00e5ff' : 'currentColor'));
+                line.setAttribute('stroke-width', isLabel20 ? '2.6' : '1.4');
+                line.setAttribute('class', (v >= 160 || isLabel20) ? '' : 'text-slate-400 dark:text-slate-500');
+                ticksGroup.appendChild(line);
+
+                if (isLabel20) {
+                    const labelPos = polarToCartesian(SPEEDO_CX, SPEEDO_CY, 67, angle);
+                    const txt = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+                    txt.setAttribute('x', labelPos.x);
+                    txt.setAttribute('y', labelPos.y + 5);
+                    txt.setAttribute('text-anchor', 'middle');
+                    txt.setAttribute('fill', v >= 160 ? '#f43f5e' : 'currentColor');
+                    txt.setAttribute('class', `font-mono font-black text-[16px] ${v >= 160 ? '' : 'text-slate-900 dark:text-white'}`);
+                    txt.textContent = v;
+                    ticksGroup.appendChild(txt);
+                }
             }
 
-            const sensorFlags = [
-                hasMotion ? 'Mot:SI' : 'Mot:NO',
-                hasOrient ? 'Ori:SI' : 'Ori:NO',
-                hasBle ? 'BLE:SI' : 'BLE:NO'
-            ].join(' · ');
-            diagLabel.innerText = `Coord (${sensorFlags})`;
+            // Lineette rosse in stile classico a 50, 90 e 130 km/h
+            CLASSIC_RED_MARKS.forEach((markVal) => {
+                const ratio = markVal / SPEEDO_MAX;
+                const angle = SPEEDO_START_ANGLE + ratio * (SPEEDO_END_ANGLE - SPEEDO_START_ANGLE);
+                const redOuter = polarToCartesian(SPEEDO_CX, SPEEDO_CY, 104, angle);
+                const redInner = polarToCartesian(SPEEDO_CX, SPEEDO_CY, 84, angle);
+
+                const redTick = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+                redTick.setAttribute('x1', redInner.x);
+                redTick.setAttribute('y1', redInner.y);
+                redTick.setAttribute('x2', redOuter.x);
+                redTick.setAttribute('y2', redOuter.y);
+                redTick.setAttribute('stroke', '#ef4444');
+                redTick.setAttribute('stroke-width', '3.4');
+                redTick.setAttribute('stroke-linecap', 'round');
+                ticksGroup.appendChild(redTick);
+            });
+
+            const compassTicks = document.getElementById('compass-ticks');
+            for (let deg = 0; deg < 360; deg += 30) {
+                const isCardinal = deg % 90 === 0;
+                const outerR = 88;
+                const innerR = isCardinal ? 73 : 79;
+                const p1 = polarToCartesian(100, 100, innerR, deg);
+                const p2 = polarToCartesian(100, 100, outerR, deg);
+
+                const tick = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+                tick.setAttribute('x1', p1.x);
+                tick.setAttribute('y1', p1.y);
+                tick.setAttribute('x2', p2.x);
+                tick.setAttribute('y2', p2.y);
+                tick.setAttribute('stroke', deg === 0 ? '#f43f5e' : 'currentColor');
+                tick.setAttribute('stroke-width', isCardinal ? '2.5' : '1.4');
+                tick.setAttribute('class', deg === 0 ? '' : 'text-slate-400 dark:text-slate-500');
+                compassTicks.appendChild(tick);
+            }
         })();
 
-        // --- TEMA AUTO (ALBA/TRAMONTO) / SCURO / CHIARO ---
+        function triggerNeedleTrail(fromAngle, toAngle) {
+            const trailEl = document.getElementById('speedo-trail');
+            if (!trailEl) return;
+            const delta = Math.abs(toAngle - fromAngle);
+            if (delta < 6) return;
+
+            const startA = Math.min(fromAngle, toAngle);
+            const endA = Math.max(fromAngle, toAngle);
+            trailEl.setAttribute('d', describeArc(SPEEDO_CX, SPEEDO_CY, SPEEDO_R, startA, endA));
+            trailEl.setAttribute('opacity', Math.min(0.95, (delta / 45)).toFixed(2));
+
+            if (trailFadeTimer) clearTimeout(trailFadeTimer);
+            trailFadeTimer = setTimeout(() => {
+                trailEl.setAttribute('opacity', '0');
+            }, 340);
+        }
+
+        function updateSpeedometer(kmh) {
+            const clamped = Math.max(0, Math.min(SPEEDO_MAX, kmh));
+            const angle = SPEEDO_START_ANGLE + (clamped / SPEEDO_MAX) * (SPEEDO_END_ANGLE - SPEEDO_START_ANGLE);
+
+            triggerNeedleTrail(prevNeedleAngle, angle);
+            prevNeedleAngle = angle;
+
+            document.getElementById('speedo-needle').setAttribute('transform', `rotate(${angle} ${SPEEDO_CX} ${SPEEDO_CY})`);
+            const activePath = document.getElementById('speedo-active');
+            if (clamped > 0.5) {
+                activePath.setAttribute('d', describeArc(SPEEDO_CX, SPEEDO_CY, SPEEDO_R, SPEEDO_START_ANGLE, angle));
+            } else {
+                activePath.setAttribute('d', '');
+            }
+        }
+
+        // --- MICRO-PARTICELLE METEO LEGGERE & DISATTIVABILI ---
+        let weatherParticlesEnabled = localStorage.getItem('xpeng_weather_particles') !== '0';
+        let activeParticleMode = 'none'; // 'rain' | 'snow' | 'golden' | 'none'
+        let particleItems = [];
+        const pCanvas = document.getElementById('weather-particles-layer');
+        const pCtx = pCanvas ? pCanvas.getContext('2d') : null;
+
+        function updateParticlesButtonUI() {
+            const btn = document.getElementById('particles-btn');
+            if (!btn) return;
+            if (weatherParticlesEnabled) {
+                btn.className = 'text-[10px] lg:text-xs font-mono font-black px-1.5 py-0.5 rounded-lg bg-cyan-500/15 text-accentdark dark:text-accent border border-cyan-500/35 hover:bg-cyan-500/25 transition shrink-0';
+                btn.textContent = '✨ FX';
+            } else {
+                btn.className = 'text-[10px] lg:text-xs font-mono font-black px-1.5 py-0.5 rounded-lg bg-slate-200/80 dark:bg-slate-800/80 text-slate-500 dark:text-slate-400 border border-slate-300/70 dark:border-slate-700 transition shrink-0';
+                btn.textContent = 'FX OFF';
+            }
+        }
+
+        function toggleWeatherParticles() {
+            weatherParticlesEnabled = !weatherParticlesEnabled;
+            localStorage.setItem('xpeng_weather_particles', weatherParticlesEnabled ? '1' : '0');
+            updateParticlesButtonUI();
+            refreshWeatherParticleMode();
+        }
+
+        function resizeParticleCanvas() {
+            const sec = document.getElementById('weather-section');
+            if (!pCanvas || !sec) return;
+            const rect = sec.getBoundingClientRect();
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            pCanvas.width = Math.max(1, Math.floor(rect.width * dpr));
+            pCanvas.height = Math.max(1, Math.floor(rect.height * dpr));
+            if (pCtx) pCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        function refreshWeatherParticleMode() {
+            const state = getDayCycleState();
+            const nearSunEdge = Math.abs(state.nowMin - state.rise) <= 45 || Math.abs(state.nowMin - state.set) <= 45;
+            const isSnow = currentWeatherCode !== null && ((currentWeatherCode >= 71 && currentWeatherCode <= 77) || currentWeatherCode === 85 || currentWeatherCode === 86);
+            const isRain = currentWeatherCode !== null && ((currentWeatherCode >= 51 && currentWeatherCode <= 67) || (currentWeatherCode >= 80 && currentWeatherCode <= 82) || currentWeatherCode >= 95);
+
+            let nextMode = 'none';
+            if (weatherParticlesEnabled) {
+                if (isSnow) nextMode = 'snow';
+                else if (isRain) nextMode = 'rain';
+                else if (nearSunEdge) nextMode = 'golden';
+            }
+
+            if (nextMode !== activeParticleMode) {
+                activeParticleMode = nextMode;
+                particleItems = [];
+                const w = pCanvas ? pCanvas.clientWidth || 400 : 400;
+                const h = pCanvas ? pCanvas.clientHeight || 260 : 260;
+
+                if (activeParticleMode === 'rain') {
+                    for (let i = 0; i < 18; i++) {
+                        particleItems.push({
+                            x: Math.random() * w,
+                            y: Math.random() * h,
+                            len: 7 + Math.random() * 7,
+                            speedY: 3.4 + Math.random() * 2.2,
+                            driftX: -0.7
+                        });
+                    }
+                } else if (activeParticleMode === 'snow') {
+                    for (let i = 0; i < 16; i++) {
+                        particleItems.push({
+                            x: Math.random() * w,
+                            y: Math.random() * h,
+                            r: 1.5 + Math.random() * 2,
+                            speedY: 0.7 + Math.random() * 0.9,
+                            phase: Math.random() * Math.PI * 2
+                        });
+                    }
+                } else if (activeParticleMode === 'golden') {
+                    for (let i = 0; i < 12; i++) {
+                        particleItems.push({
+                            x: Math.random() * w,
+                            y: Math.random() * h,
+                            r: 2 + Math.random() * 2.5,
+                            speedY: -0.25 - Math.random() * 0.35,
+                            phase: Math.random() * Math.PI * 2
+                        });
+                    }
+                }
+            }
+            if (pCanvas) {
+                pCanvas.style.opacity = activeParticleMode === 'none' ? '0' : '0.68';
+            }
+        }
+
+        function stepWeatherParticles() {
+            if (!pCtx || !pCanvas) return;
+            const w = pCanvas.clientWidth || 0;
+            const h = pCanvas.clientHeight || 0;
+            pCtx.clearRect(0, 0, w, h);
+
+            if (activeParticleMode === 'none' || stealthMode || w === 0 || h === 0) {
+                requestAnimationFrame(stepWeatherParticles);
+                return;
+            }
+
+            if (activeParticleMode === 'rain') {
+                pCtx.strokeStyle = 'rgba(56, 189, 248, 0.28)';
+                pCtx.lineWidth = 1.15;
+                pCtx.lineCap = 'round';
+                for (const d of particleItems) {
+                    pCtx.beginPath();
+                    pCtx.moveTo(d.x, d.y);
+                    pCtx.lineTo(d.x + d.driftX * 2.2, d.y + d.len);
+                    pCtx.stroke();
+                    d.x += d.driftX;
+                    d.y += d.speedY;
+                    if (d.y > h) { d.y = -12; d.x = Math.random() * w; }
+                    if (d.x < 0) d.x = w;
+                }
+            } else if (activeParticleMode === 'snow') {
+                pCtx.fillStyle = 'rgba(226, 232, 240, 0.36)';
+                for (const s of particleItems) {
+                    s.phase += 0.03;
+                    const sway = Math.sin(s.phase) * 0.45;
+                    pCtx.beginPath();
+                    pCtx.arc(s.x + sway, s.y, s.r, 0, Math.PI * 2);
+                    pCtx.fill();
+                    s.y += s.speedY;
+                    if (s.y > h) { s.y = -6; s.x = Math.random() * w; }
+                }
+            } else if (activeParticleMode === 'golden') {
+                for (const g of particleItems) {
+                    g.phase += 0.025;
+                    const alpha = 0.12 + (Math.sin(g.phase) + 1) * 0.09;
+                    pCtx.fillStyle = `rgba(251, 191, 36, ${alpha.toFixed(2)})`;
+                    pCtx.beginPath();
+                    pCtx.arc(g.x, g.y, g.r, 0, Math.PI * 2);
+                    pCtx.fill();
+                    g.y += g.speedY;
+                    g.x += Math.cos(g.phase) * 0.25;
+                    if (g.y < -8) { g.y = h + 6; g.x = Math.random() * w; }
+                }
+            }
+
+            requestAnimationFrame(stepWeatherParticles);
+        }
+
+        updateParticlesButtonUI();
+        resizeParticleCanvas();
+        requestAnimationFrame(stepWeatherParticles);
+
+        // --- CICLO GIORNO / NOTTE & TEMA ---
         const THEME_MODES = ['auto', 'dark', 'light'];
         let themeMode = localStorage.getItem('xpeng_theme_mode') || 'auto';
+        let stealthMode = localStorage.getItem('xpeng_stealth_mode') === '1';
         let sunriseMinutes = null;
         let sunsetMinutes = null;
+        let currentWeatherCode = null;
+
+        function applyStealthUI() {
+            document.body.classList.toggle('stealth-mode', stealthMode);
+            const btn = document.getElementById('stealth-btn');
+            if (stealthMode) {
+                btn.className = 'header-btn px-2.5 py-1 rounded-xl text-xs lg:text-base font-black bg-cyan-500/20 text-cyan-300 border border-cyan-400/50 transition';
+                btn.innerText = '🕶️ Stealth ON';
+            } else {
+                btn.className = 'header-btn px-2.5 py-1 rounded-xl text-xs lg:text-base font-black bg-slate-200 dark:bg-slate-800/90 hover:bg-slate-300 dark:hover:bg-slate-700 border border-slate-300 dark:border-slate-700 transition';
+                btn.innerText = '🕶️ Stealth';
+            }
+        }
+
+        function toggleStealthMode() {
+            stealthMode = !stealthMode;
+            localStorage.setItem('xpeng_stealth_mode', stealthMode ? '1' : '0');
+            applyStealthUI();
+        }
 
         function parseHHMMToMinutes(hhmm) {
             if (!hhmm || !hhmm.includes(':')) return null;
@@ -263,16 +777,80 @@
             return h * 60 + m;
         }
 
-        function computeIsDaytime() {
+        function getDayCycleState() {
             const now = new Date();
-            const nowMin = now.getHours() * 60 + now.getMinutes();
-            if (sunriseMinutes !== null && sunsetMinutes !== null) {
-                return nowMin >= sunriseMinutes && nowMin < sunsetMinutes;
-            }
+            const nowMin = now.getHours() * 60 + now.getMinutes() + now.getSeconds() / 60;
             const month = now.getMonth() + 1;
             const defaultRise = (month >= 4 && month <= 9) ? 6 * 60 : 7 * 60 + 30;
             const defaultSet = (month >= 4 && month <= 9) ? 20 * 60 + 30 : 17 * 60 + 15;
-            return nowMin >= defaultRise && nowMin < defaultSet;
+
+            const rise = sunriseMinutes !== null ? sunriseMinutes : defaultRise;
+            const set = sunsetMinutes !== null ? sunsetMinutes : defaultSet;
+
+            const isDay = nowMin >= rise && nowMin < set;
+            if (isDay) {
+                const span = Math.max(60, set - rise);
+                const pct = Math.max(0, Math.min(100, Math.round(((nowMin - rise) / span) * 100)));
+                return { isDay: true, pct, label: 'Giorno', nowMin, rise, set };
+            } else {
+                const nightSpan = Math.max(60, (rise + 1440) - set);
+                const elapsed = nowMin >= set ? (nowMin - set) : ((nowMin + 1440) - set);
+                const pct = Math.max(0, Math.min(100, Math.round((elapsed / nightSpan) * 100)));
+                return { isDay: false, pct, label: 'Notte', nowMin, rise, set };
+            }
+        }
+
+        function computeIsDaytime() {
+            return getDayCycleState().isDay;
+        }
+
+        function updateSolarArcAndAmbient() {
+            const state = getDayCycleState();
+            const titleEl = document.getElementById('day-cycle-title');
+            const pctEl = document.getElementById('day-cycle-pct');
+            const fillEl = document.getElementById('day-cycle-fill');
+            const markerEl = document.getElementById('day-cycle-marker');
+
+            if (titleEl) {
+                titleEl.textContent = state.label;
+                titleEl.className = state.isDay
+                    ? 'text-amber-700 dark:text-amber-300 uppercase'
+                    : 'text-sky-600 dark:text-sky-300 uppercase';
+            }
+            if (pctEl) pctEl.textContent = `${state.pct}%`;
+            if (fillEl) {
+                fillEl.style.width = `${state.pct}%`;
+                fillEl.className = state.isDay
+                    ? 'h-full rounded-full bg-gradient-to-r from-amber-400 via-yellow-300 to-orange-500 transition-all duration-500'
+                    : 'h-full rounded-full bg-gradient-to-r from-indigo-500 via-sky-500 to-cyan-300 transition-all duration-500';
+            }
+            if (markerEl) {
+                markerEl.style.left = `${state.pct}%`;
+                markerEl.textContent = state.isDay ? '☀️' : '🌙';
+                markerEl.className = state.isDay
+                    ? 'absolute -translate-x-1/2 w-3.5 h-3.5 lg:w-4 lg:h-4 rounded-full bg-amber-300 border-2 border-slate-950 dark:border-white shadow transition-all duration-500 flex items-center justify-center text-[8px] lg:text-[9px]'
+                    : 'absolute -translate-x-1/2 w-3.5 h-3.5 lg:w-4 lg:h-4 rounded-full bg-sky-300 border-2 border-slate-950 dark:border-white shadow transition-all duration-500 flex items-center justify-center text-[8px] lg:text-[9px]';
+            }
+
+            const glowEl = document.getElementById('ambient-glow');
+            if (!glowEl) return;
+            const nearSunrise = Math.abs(state.nowMin - state.rise) <= 45;
+            const nearSunset = Math.abs(state.nowMin - state.set) <= 45;
+            const isRain = currentWeatherCode !== null && currentWeatherCode >= 51 && currentWeatherCode <= 67;
+            const isStorm = currentWeatherCode !== null && currentWeatherCode >= 95;
+
+            if (nearSunset || nearSunrise) {
+                glowEl.style.setProperty('--ambient-gradient', 'radial-gradient(circle at 75% 25%, rgba(251, 146, 60, 0.25), rgba(244, 63, 94, 0.11) 42%, transparent 68%)');
+                glowEl.style.setProperty('--ambient-opacity', '0.36');
+            } else if (isStorm || isRain) {
+                glowEl.style.setProperty('--ambient-gradient', 'radial-gradient(circle at 78% 22%, rgba(56, 189, 248, 0.22), rgba(14, 165, 233, 0.08) 45%, transparent 70%)');
+                glowEl.style.setProperty('--ambient-opacity', '0.30');
+            } else {
+                glowEl.style.setProperty('--ambient-gradient', 'radial-gradient(circle at 78% 22%, rgba(0, 229, 255, 0.16), transparent 55%)');
+                glowEl.style.setProperty('--ambient-opacity', '0.24');
+            }
+
+            refreshWeatherParticleMode();
         }
 
         function applyEffectiveTheme() {
@@ -293,6 +871,7 @@
             }
 
             html.classList.toggle('dark', useDark);
+            updateSolarArcAndAmbient();
         }
 
         function cycleThemeMode() {
@@ -302,35 +881,30 @@
             applyEffectiveTheme();
         }
 
+        applyStealthUI();
         applyEffectiveTheme();
-        setInterval(applyEffectiveTheme, 60000);
+        setInterval(applyEffectiveTheme, 30000);
 
-        // --- OROLOGIO, SESSIONE & RETE ---
-        const sessionStart = Date.now();
-        let netLabel = navigator.onLine ? 'Online' : 'Offline';
+        // --- DATA, OROLOGIO & RETE ---
+        function updateClockAndDate() {
+            const now = new Date();
+            document.getElementById('clock').innerText = now.toTimeString().split(' ')[0];
+            const dateStr = now.toLocaleDateString('it-IT', {
+                weekday: 'short',
+                day: 'numeric',
+                month: 'short'
+            }).replace('.', '');
+            document.getElementById('date-display').innerText = dateStr;
+        }
 
         function updateNetworkStatus() {
             const online = navigator.onLine;
             const dot = document.getElementById('net-dot');
-            const conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
-            const type = conn?.effectiveType ? conn.effectiveType.toUpperCase() : '';
-            dot.className = `w-3 h-3 rounded-full shrink-0 ${online ? 'bg-emerald-400 animate-pulse' : 'bg-rose-500'}`;
-            netLabel = online ? (type || 'Online') : 'Offline';
-            renderSessionNet();
+            dot.className = `w-2.5 h-2.5 rounded-full shrink-0 ${online ? 'bg-emerald-400 animate-pulse' : 'bg-rose-500'}`;
         }
 
-        function renderSessionNet() {
-            const s = Math.floor((Date.now() - sessionStart) / 1000);
-            const hh = String(Math.floor(s / 3600)).padStart(2, '0');
-            const mm = String(Math.floor((s % 3600) / 60)).padStart(2, '0');
-            const ss = String(s % 60).padStart(2, '0');
-            document.getElementById('session-net-val').innerText = `${hh}:${mm}:${ss} · ${netLabel}`;
-        }
-
-        setInterval(() => {
-            document.getElementById('clock').innerText = new Date().toTimeString().split(' ')[0];
-            renderSessionNet();
-        }, 1000);
+        updateClockAndDate();
+        setInterval(updateClockAndDate, 1000);
 
         window.addEventListener('online', updateNetworkStatus);
         window.addEventListener('offline', updateNetworkStatus);
@@ -348,110 +922,260 @@
             if (document.visibilityState === 'visible') requestWakeLock();
         });
 
-        // --- TRIP A & TRIP B ---
-        function defaultTrip(id) {
-            return { id, movingSec: 0, stoppedSec: 0, totalSec: 0, distKm: 0, maxSpeed: 0, speedSamplesSum: 0, speedSamplesCount: 0 };
-        }
-        function loadTrip(id) {
-            try {
-                const raw = localStorage.getItem(`xpeng_trip_${id}`);
-                return raw ? { ...defaultTrip(id), ...JSON.parse(raw) } : defaultTrip(id);
-            } catch {
-                return defaultTrip(id);
+        // --- PROFILO ALTIMETRICO IN TEMPO REALE ---
+        const ALT_HISTORY_KEY = 'xpeng_alt_profile_v1';
+        const ALT_MAX_POINTS = 60;
+        let altHistory = [];
+        try {
+            const saved = JSON.parse(localStorage.getItem(ALT_HISTORY_KEY) || '[]');
+            if (Array.isArray(saved)) {
+                altHistory = saved.filter((n) => typeof n === 'number' && !isNaN(n)).slice(-ALT_MAX_POINTS);
             }
-        }
-        const trips = { A: loadTrip('A'), B: loadTrip('B') };
+        } catch {}
 
-        function saveTrip(id) {
-            localStorage.setItem(`xpeng_trip_${id}`, JSON.stringify(trips[id]));
-        }
-        function formatHMS(sec) {
-            const h = Math.floor(sec / 3600);
-            const m = Math.floor((sec % 3600) / 60);
-            const s = Math.floor(sec % 60);
-            if (h > 0) return `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
-            return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
-        }
-        function resetTripField(id, field) {
-            const t = trips[id];
-            if (field === 'moving') t.movingSec = 0;
-            if (field === 'total') t.totalSec = 0;
-            if (field === 'stopped') t.stoppedSec = 0;
-            if (field === 'dist') t.distKm = 0;
-            if (field === 'avg') { t.speedSamplesSum = 0; t.speedSamplesCount = 0; }
-            if (field === 'max') t.maxSpeed = 0;
-            saveTrip(id);
-            renderTrips();
-        }
-        function resetAllTrip(target) {
-            if (target === 'A' || target === 'ALL') { trips.A = defaultTrip('A'); saveTrip('A'); }
-            if (target === 'B' || target === 'ALL') { trips.B = defaultTrip('B'); saveTrip('B'); }
-            renderTrips();
-        }
-        function renderTrips() {
-            const container = document.getElementById('trips-container');
-            container.innerHTML = ['A', 'B'].map(id => {
-                const t = trips[id];
-                const avgSpeed = t.movingSec > 5 && t.distKm > 0.01
-                    ? (t.distKm / (t.movingSec / 3600)).toFixed(1)
-                    : (t.speedSamplesCount > 0 ? (t.speedSamplesSum / t.speedSamplesCount).toFixed(1) : '0.0');
+        function renderElevationProfile() {
+            const lineEl = document.getElementById('alt-profile-line');
+            const areaEl = document.getElementById('alt-profile-area');
+            const dotEl = document.getElementById('alt-profile-dot');
+            const maxEl = document.getElementById('alt-profile-max');
+            const minEl = document.getElementById('alt-profile-min');
+            if (!lineEl || !areaEl || !dotEl || !maxEl || !minEl) return;
 
-                const row = (label, val, field) => `
-                    <div class="flex items-center justify-between py-[1px] border-b border-slate-200/70 dark:border-slate-800/90 last:border-0 gap-1 min-h-0">
-                        <span class="text-xs lg:text-sm font-extrabold text-slate-600 dark:text-slate-300 truncate">${label}</span>
-                        <div class="flex items-center gap-1 shrink-0">
-                            <strong class="trip-val-fluid font-mono font-black">${val}</strong>
-                            <button onclick="resetTripField('${id}','${field}')" title="Azzera ${label}" class="text-xs lg:text-sm font-black px-1.5 py-[1px] rounded bg-slate-200 dark:bg-slate-800 hover:bg-rose-500/20 hover:text-rose-500">↺</button>
-                        </div>
-                    </div>`;
+            if (altHistory.length === 0) {
+                lineEl.setAttribute('points', '');
+                areaEl.setAttribute('points', '0,32 160,32');
+                dotEl.setAttribute('opacity', '0');
+                maxEl.innerText = 'MAX --';
+                minEl.innerText = 'MIN --';
+                return;
+            }
 
-                return `
-                    <div class="bg-slate-100 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 rounded-xl p-2 flex flex-col justify-between min-h-0 min-w-0">
-                        <div class="flex items-center justify-between pb-0.5 border-b border-slate-200 dark:border-slate-800 shrink-0">
-                            <span class="text-sm lg:text-base font-black text-accentdark dark:text-accent">TRIP ${id}</span>
-                            <span class="text-sm lg:text-lg font-mono font-black">${t.distKm.toFixed(1)} km</span>
-                        </div>
-                        <div class="flex-1 flex flex-col justify-evenly min-h-0">
-                            ${row('Marcia', formatHMS(t.movingSec), 'moving')}
-                            ${row('Totale', formatHMS(t.totalSec), 'total')}
-                            ${row('Fermo', formatHMS(t.stoppedSec), 'stopped')}
-                            ${row('Km', t.distKm.toFixed(2), 'dist')}
-                            ${row('Media', avgSpeed, 'avg')}
-                            ${row('Max', Math.round(t.maxSpeed), 'max')}
-                        </div>
-                    </div>`;
-            }).join('');
+            let minV = Math.min(...altHistory);
+            let maxV = Math.max(...altHistory);
+            if (maxV - minV < 4) {
+                minV -= 2;
+                maxV += 2;
+            }
+
+            maxEl.innerText = `MAX ${Math.round(Math.max(...altHistory))}m`;
+            minEl.innerText = `MIN ${Math.round(Math.min(...altHistory))}m`;
+
+            const w = 160;
+            const topY = 4;
+            const bottomY = 31;
+            const span = maxV - minV;
+
+            const coords = altHistory.map((val, idx) => {
+                const x = altHistory.length === 1 ? w : (idx / (ALT_MAX_POINTS - 1)) * w;
+                const norm = (val - minV) / span;
+                const y = bottomY - norm * (bottomY - topY);
+                return { x: Number(x.toFixed(1)), y: Number(y.toFixed(1)) };
+            });
+
+            const pointsStr = coords.map((p) => `${p.x},${p.y}`).join(' ');
+            const firstX = coords[0].x;
+            const last = coords[coords.length - 1];
+            const areaStr = `${firstX},32 ${pointsStr} ${last.x},32`;
+
+            lineEl.setAttribute('points', pointsStr);
+            areaEl.setAttribute('points', areaStr);
+            dotEl.setAttribute('cx', last.x);
+            dotEl.setAttribute('cy', last.y);
+            dotEl.setAttribute('opacity', '1');
         }
-        renderTrips();
 
-        // --- MARCIA & GPS ---
+        function recordAltitudePoint(altMeters) {
+            const rounded = Math.round(altMeters);
+            const lastVal = altHistory.length > 0 ? altHistory[altHistory.length - 1] : null;
+            if (lastVal === null || Math.abs(rounded - lastVal) >= 1 || altHistory.length < 2) {
+                altHistory.push(rounded);
+                if (altHistory.length > ALT_MAX_POINTS) {
+                    altHistory = altHistory.slice(-ALT_MAX_POINTS);
+                }
+                localStorage.setItem(ALT_HISTORY_KEY, JSON.stringify(altHistory));
+            }
+            renderElevationProfile();
+        }
+
+        renderElevationProfile();
+
+        // --- SOGLIA PROGRESSIVA LIMITE OSM, G-FORCE & GPS ---
+        const LIMIT_THRESHOLDS = [10, 15, 5, 0];
+        let limitThreshold = parseInt(localStorage.getItem('xpeng_limit_threshold') || '10', 10);
+        if (!LIMIT_THRESHOLDS.includes(limitThreshold)) limitThreshold = 10;
+
+        function updateThresholdButtonUI() {
+            const btn = document.getElementById('limit-threshold-btn');
+            if (!btn) return;
+            btn.textContent = limitThreshold > 0 ? `Soglia +${limitThreshold}` : 'Soglia OFF';
+        }
+
+        function cycleLimitThreshold() {
+            const idx = LIMIT_THRESHOLDS.indexOf(limitThreshold);
+            limitThreshold = LIMIT_THRESHOLDS[(idx + 1) % LIMIT_THRESHOLDS.length];
+            localStorage.setItem('xpeng_limit_threshold', String(limitThreshold));
+            updateThresholdButtonUI();
+            updateSpeedAndLimitUI(currentSpeed, currentSpeedLimit);
+        }
+
+        updateThresholdButtonUI();
+
         let currentSpeed = 0;
         let currentSpeedLimit = null;
+        let prevSpeed = null;
+        let prevSpeedTime = null;
+        let prevHeading = null;
         let lastLat = null, lastLon = null, lastAlt = null;
         let elevGain = parseFloat(localStorage.getItem('xpeng_elev_gain')) || 0;
         let elevLoss = parseFloat(localStorage.getItem('xpeng_elev_loss')) || 0;
         let lastApiFetch = 0;
         let lastGeoFetch = 0;
 
-        document.getElementById('elev-gain').innerText = `+${Math.round(elevGain)}m`;
-        document.getElementById('elev-loss').innerText = `-${Math.round(elevLoss)}m`;
+        function renderElevationStats() {
+            document.getElementById('elev-gain').innerText = `+${Math.round(elevGain)}m`;
+            document.getElementById('elev-loss').innerText = `-${Math.round(elevLoss)}m`;
+        }
 
-        setInterval(() => {
-            const isMoving = currentSpeed > 2;
-            ['A', 'B'].forEach(id => {
-                const t = trips[id];
-                t.totalSec++;
-                if (isMoving) {
-                    t.movingSec++;
-                    t.speedSamplesSum += currentSpeed;
-                    t.speedSamplesCount++;
+        function resetElevationStats() {
+            elevGain = 0;
+            elevLoss = 0;
+            lastAlt = null;
+            altHistory = [];
+            localStorage.setItem('xpeng_elev_gain', '0');
+            localStorage.setItem('xpeng_elev_loss', '0');
+            localStorage.removeItem(ALT_HISTORY_KEY);
+            document.getElementById('slope-val').innerText = '0%';
+            renderElevationStats();
+            renderElevationProfile();
+        }
+
+        renderElevationStats();
+
+        function updateSpeedAndLimitUI(kmh, limit) {
+            const speedEl = document.getElementById('speed');
+            const signEl = document.getElementById('speed-limit-sign');
+            const badgeEl = document.getElementById('over-limit-badge');
+            const clusterBox = document.getElementById('speed-cluster-box');
+
+            speedEl.innerText = kmh;
+            const diff = limit ? (kmh - limit) : 0;
+            const isOver = Boolean(limit && diff > 0);
+            const isThresholdExceeded = Boolean(limit && limitThreshold > 0 && diff >= limitThreshold);
+
+            clusterBox.classList.remove(
+                'border-rose-500/40',
+                'border-rose-500/80',
+                'ring-2',
+                'ring-rose-500/45',
+                'shadow-[0_0_22px_rgba(244,63,94,0.25)]'
+            );
+
+            if (isOver) {
+                speedEl.className = 'speed-digital-fluid font-black font-mono tracking-tight text-rose-500';
+                signEl.classList.add('limit-alert-pulse');
+                badgeEl.innerText = `+${diff}`;
+                badgeEl.className = 'text-xs font-mono font-black px-1.5 py-0.5 rounded-lg bg-rose-500/20 text-rose-500 border border-rose-500/40 block';
+
+                if (isThresholdExceeded) {
+                    const intensity = Math.min(1, 0.45 + ((diff - limitThreshold) / 20) * 0.55);
+                    clusterBox.classList.add('border-rose-500/80', 'ring-2', 'ring-rose-500/45');
+                    clusterBox.style.boxShadow = `inset 0 0 18px rgba(244, 63, 94, ${(intensity * 0.28).toFixed(2)}), 0 0 22px rgba(244, 63, 94, ${(intensity * 0.34).toFixed(2)})`;
                 } else {
-                    t.stoppedSec++;
+                    clusterBox.classList.add('border-rose-500/40');
+                    clusterBox.style.boxShadow = '';
                 }
-                saveTrip(id);
-            });
-            renderTrips();
-        }, 1000);
+            } else {
+                speedEl.className = 'speed-digital-fluid font-black font-mono tracking-tight text-slate-950 dark:text-white';
+                signEl.classList.remove('limit-alert-pulse');
+                badgeEl.className = 'hidden';
+                clusterBox.style.boxShadow = '';
+            }
+        }
+
+        function updateDynamicsAndPowerFlow(kmh, hdgDeg, nowMs) {
+            const badge = document.getElementById('power-flow-badge');
+            const boostBar = document.getElementById('power-boost-bar');
+            const regenBar = document.getElementById('power-regen-bar');
+            const gBox = document.getElementById('gforce-box');
+            const gDot = document.getElementById('gforce-dot');
+            const gLonEl = document.getElementById('gforce-lon-val');
+            const gLatEl = document.getElementById('gforce-lat-val');
+
+            if (boostBar) boostBar.style.height = '0%';
+            if (regenBar) regenBar.style.height = '0%';
+
+            let lonAccelMs2 = 0;
+            let latAccelMs2 = 0;
+
+            if (prevSpeed !== null && prevSpeedTime !== null) {
+                const dtSec = (nowMs - prevSpeedTime) / 1000;
+                if (dtSec >= 0.35 && dtSec <= 6) {
+                    const vPrevMs = prevSpeed / 3.6;
+                    const vCurrMs = kmh / 3.6;
+                    lonAccelMs2 = (vCurrMs - vPrevMs) / dtSec;
+
+                    if (prevHeading !== null && vCurrMs > 2.5) {
+                        let dHdg = hdgDeg - prevHeading;
+                        if (dHdg > 180) dHdg -= 360;
+                        if (dHdg < -180) dHdg += 360;
+                        const yawRateRad = (dHdg * Math.PI / 180) / dtSec;
+                        latAccelMs2 = vCurrMs * yawRateRad;
+                    }
+
+                    if (badge && boostBar && regenBar) {
+                        if (lonAccelMs2 > 0.35) {
+                            const halfPct = Math.min(50, Math.max(8, Math.round((lonAccelMs2 / 3.2) * 50)));
+                            badge.innerText = 'BOOST';
+                            badge.className = 'vertical-power-label text-[10px] lg:text-[11px] font-mono font-black tracking-widest uppercase text-cyan-600 dark:text-cyan-300 py-0.5';
+                            boostBar.style.height = `${halfPct}%`;
+                        } else if (lonAccelMs2 < -0.35) {
+                            const halfPct = Math.min(50, Math.max(8, Math.round((Math.abs(lonAccelMs2) / 3.2) * 50)));
+                            badge.innerText = 'REGEN';
+                            badge.className = 'vertical-power-label text-[10px] lg:text-[11px] font-mono font-black tracking-widest uppercase text-emerald-600 dark:text-emerald-300 py-0.5';
+                            regenBar.style.height = `${halfPct}%`;
+                        } else {
+                            badge.innerText = kmh > 1 ? 'CRUISE' : 'READY';
+                            badge.className = 'vertical-power-label text-[10px] lg:text-[11px] font-mono font-black tracking-widest uppercase text-slate-600 dark:text-slate-300 py-0.5';
+                        }
+                    }
+                }
+            }
+
+            const gLon = Math.max(-0.9, Math.min(0.9, lonAccelMs2 / 9.80665));
+            const gLat = Math.max(-0.9, Math.min(0.9, latAccelMs2 / 9.80665));
+            const mag = Math.hypot(gLon, gLat);
+            const activeDyn = mag >= 0.05;
+
+            if (gBox) {
+                gBox.classList.toggle('opacity-100', activeDyn);
+                gBox.classList.toggle('opacity-65', !activeDyn);
+                gBox.classList.toggle('border-cyan-500/50', activeDyn);
+            }
+            if (gDot) {
+                const maxOffset = 8;
+                const dx = Math.round(gLat * maxOffset);
+                const dy = Math.round(-gLon * maxOffset);
+                gDot.style.transform = `translate(${dx}px, ${dy}px)`;
+                if (gLon > 0.05) {
+                    gDot.className = 'w-2.5 h-2.5 rounded-full bg-cyan-400 shadow transition-transform duration-200';
+                } else if (gLon < -0.05) {
+                    gDot.className = 'w-2.5 h-2.5 rounded-full bg-emerald-400 shadow transition-transform duration-200';
+                } else {
+                    gDot.className = 'w-2.5 h-2.5 rounded-full bg-amber-400 shadow transition-transform duration-200';
+                }
+            }
+            if (gLonEl) {
+                gLonEl.textContent = `${gLon >= 0 ? '+' : ''}${gLon.toFixed(1)}g`;
+            }
+            if (gLatEl) {
+                const side = Math.abs(gLat) < 0.05 ? 'C' : (gLat > 0 ? 'R' : 'L');
+                gLatEl.textContent = `${Math.abs(gLat).toFixed(1)}${side}`;
+            }
+
+            prevSpeed = kmh;
+            prevHeading = hdgDeg;
+            prevSpeedTime = nowMs;
+        }
 
         function calcDistance(lat1, lon1, lat2, lon2) {
             const R = 6371;
@@ -468,54 +1192,50 @@
 
         if ('geolocation' in navigator) {
             navigator.geolocation.watchPosition((pos) => {
+                const now = Date.now();
                 const { latitude: lat, longitude: lon, speed, altitude: alt, heading, accuracy } = pos.coords;
                 currentSpeed = speed !== null && !isNaN(speed) ? Math.max(0, Math.round(speed * 3.6)) : 0;
+                const hdg = heading !== null && !isNaN(heading) ? Math.round(heading) : 0;
 
-                const speedEl = document.getElementById('speed');
-                speedEl.innerText = currentSpeed;
-                speedEl.className = (currentSpeedLimit && currentSpeed > currentSpeedLimit + 3)
-                    ? 'speed-fluid font-black font-mono tracking-tight text-rose-500'
-                    : 'speed-fluid font-black font-mono tracking-tight';
+                updateSpeedAndLimitUI(currentSpeed, currentSpeedLimit);
+                updateSpeedometer(currentSpeed);
+                updateDynamicsAndPowerFlow(currentSpeed, hdg, now);
 
                 document.getElementById('gps-accuracy').innerText = accuracy ? `±${Math.round(accuracy)}m` : '--';
-                document.getElementById('coords').innerText = `${lat.toFixed(4)}, ${lon.toFixed(4)}`;
+                document.getElementById('coords').innerText = `${lat.toFixed(5)}, ${lon.toFixed(5)}`;
                 document.getElementById('gps-badge').innerText = 'GPS OK';
-                document.getElementById('gps-badge').className = 'text-xs lg:text-sm font-mono font-extrabold px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-500/40';
+                document.getElementById('gps-badge').className = 'header-btn text-xs lg:text-base font-mono font-extrabold px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-500/40';
 
-                const hdg = heading !== null && !isNaN(heading) ? Math.round(heading) : 0;
                 document.getElementById('heading-deg').innerText = `${hdg}°`;
                 document.getElementById('cardinal-dir').innerText = getCardinalShort(hdg);
-                document.getElementById('compass-needle').style.transform = `translateY(-50%) rotate(${hdg}deg)`;
+                document.getElementById('compass-needle').setAttribute('transform', `rotate(${hdg} 100 100)`);
 
                 let stepDist = 0;
                 if (lastLat !== null && lastLon !== null) {
                     const d = calcDistance(lastLat, lastLon, lat, lon);
                     if (d > 0.004 && d < 2) {
                         stepDist = d;
-                        ['A', 'B'].forEach(id => {
-                            trips[id].distKm += d;
-                            if (currentSpeed > trips[id].maxSpeed) trips[id].maxSpeed = currentSpeed;
-                            saveTrip(id);
-                        });
                     }
                 }
                 lastLat = lat;
                 lastLon = lon;
 
                 if (alt !== null && !isNaN(alt)) {
-                    document.getElementById('altitude').innerText = Math.round(alt);
+                    const roundedAlt = Math.round(alt);
+                    document.getElementById('altitude').innerText = roundedAlt;
+                    recordAltitudePoint(roundedAlt);
+
                     if (lastAlt !== null) {
                         const diff = alt - lastAlt;
                         if (Math.abs(diff) >= 2 && Math.abs(diff) < 60) {
                             if (diff > 0) {
                                 elevGain += diff;
                                 localStorage.setItem('xpeng_elev_gain', elevGain);
-                                document.getElementById('elev-gain').innerText = `+${Math.round(elevGain)}m`;
                             } else {
                                 elevLoss += Math.abs(diff);
                                 localStorage.setItem('xpeng_elev_loss', elevLoss);
-                                document.getElementById('elev-loss').innerText = `-${Math.round(elevLoss)}m`;
                             }
+                            renderElevationStats();
                             if (stepDist > 0.02) {
                                 document.getElementById('slope-val').innerText = `${((diff / (stepDist * 1000)) * 100).toFixed(1)}%`;
                             }
@@ -526,7 +1246,6 @@
                     }
                 }
 
-                const now = Date.now();
                 if (now - lastApiFetch > 300000) {
                     lastApiFetch = now;
                     fetchWeatherAndAir(lat, lon);
@@ -537,29 +1256,118 @@
                 }
             }, () => {
                 document.getElementById('gps-badge').innerText = 'GPS Off';
-                document.getElementById('gps-badge').className = 'text-xs lg:text-sm font-mono font-extrabold px-2.5 py-1 rounded-full bg-rose-500/20 text-rose-700 dark:text-rose-300 border border-rose-500/40';
+                document.getElementById('gps-badge').className = 'header-btn text-xs lg:text-base font-mono font-extrabold px-2.5 py-1 rounded-full bg-rose-500/20 text-rose-700 dark:text-rose-300 border border-rose-500/40';
             }, { enableHighAccuracy: true, maximumAge: 1000, timeout: 10000 });
         }
 
-        // --- SENSORI ---
-        window.addEventListener('devicemotion', (e) => {
-            const acc = e.acceleration || e.accelerationIncludingGravity;
-            if (!acc) return;
-            const lonG = ((acc.y || 0) / 9.81).toFixed(2);
-            const latG = ((acc.x || 0) / 9.81).toFixed(2);
-            document.getElementById('accel-val').innerText = `${lonG} / ${latG} g`;
-        });
-        window.addEventListener('deviceorientation', (e) => {
-            if (e.gamma === null || e.beta === null) return;
-            document.getElementById('tilt-val').innerText = `${Math.round(e.gamma)}° / ${Math.round(e.beta)}°`;
-        });
+        // --- SEMAFORO ARIA EAQI ---
+        function applyAqiBadge(aqi) {
+            const pill = document.getElementById('aqi-status-pill');
+            if (!pill) return;
+            if (aqi <= 20) {
+                pill.innerText = 'Ottima';
+                pill.className = 'text-[10px] lg:text-xs font-sans font-black px-1.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-500/40 truncate';
+            } else if (aqi <= 40) {
+                pill.innerText = 'Buona';
+                pill.className = 'text-[10px] lg:text-xs font-sans font-black px-1.5 py-0.5 rounded-full bg-cyan-500/20 text-cyan-700 dark:text-cyan-300 border border-cyan-500/40 truncate';
+            } else if (aqi <= 60) {
+                pill.innerText = 'Moderata';
+                pill.className = 'text-[10px] lg:text-xs font-sans font-black px-1.5 py-0.5 rounded-full bg-amber-500/20 text-amber-700 dark:text-amber-300 border border-amber-500/40 truncate';
+            } else {
+                pill.innerText = 'Scarsa';
+                pill.className = 'text-[10px] lg:text-xs font-sans font-black px-1.5 py-0.5 rounded-full bg-rose-500/20 text-rose-700 dark:text-rose-300 border border-rose-500/40 truncate';
+            }
+        }
+
+        // --- TREND BAROMETRICO/TERMICO & INDICE ASFALTO/VISIBILITÀ/COMFORT ---
+        function findPreviousHourIndex(hourlyTimes) {
+            if (!Array.isArray(hourlyTimes) || hourlyTimes.length < 2) return -1;
+            const now = new Date();
+            const pad = (n) => String(n).padStart(2, '0');
+            const currPrefix = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}T${pad(now.getHours())}`;
+            let idx = hourlyTimes.findIndex((t) => t.startsWith(currPrefix));
+            if (idx > 0) return idx - 1;
+            return -1;
+        }
+
+        function updateWeatherTrendsAndRoadCondition(current, hourly) {
+            const tempBadge = document.getElementById('temp-trend-badge');
+            const pressBadge = document.getElementById('press-trend-badge');
+            const condPill = document.getElementById('road-condition-pill');
+
+            const prevIdx = hourly?.time ? findPreviousHourIndex(hourly.time) : -1;
+            let recentRainSum = current.precipitation || 0;
+
+            if (prevIdx >= 0 && Array.isArray(hourly.temperature_2m) && Array.isArray(hourly.surface_pressure)) {
+                const prevT = hourly.temperature_2m[prevIdx];
+                const prevP = hourly.surface_pressure[prevIdx];
+                if (typeof prevT === 'number' && !isNaN(prevT)) {
+                    const dT = current.temperature_2m - prevT;
+                    if (tempBadge) {
+                        if (dT >= 0.6) {
+                            tempBadge.textContent = `↗ +${dT.toFixed(1)}°`;
+                            tempBadge.className = 'text-xs lg:text-sm font-mono font-black px-1.5 py-0.5 rounded-lg bg-amber-500/20 text-amber-700 dark:text-amber-300';
+                        } else if (dT <= -0.6) {
+                            tempBadge.textContent = `↘ ${dT.toFixed(1)}°`;
+                            tempBadge.className = 'text-xs lg:text-sm font-mono font-black px-1.5 py-0.5 rounded-lg bg-sky-500/20 text-sky-700 dark:text-sky-300';
+                        } else {
+                            tempBadge.textContent = '→ 0.0°';
+                            tempBadge.className = 'text-xs lg:text-sm font-mono font-black px-1.5 py-0.5 rounded-lg bg-slate-200/80 dark:bg-slate-800/85 text-slate-600 dark:text-slate-300';
+                        }
+                    }
+                }
+                if (typeof prevP === 'number' && !isNaN(prevP)) {
+                    const dP = current.surface_pressure - prevP;
+                    if (pressBadge) {
+                        if (dP >= 0.8) {
+                            pressBadge.textContent = `↗ +${dP.toFixed(1)}`;
+                            pressBadge.className = 'text-[11px] lg:text-sm font-mono font-black px-1 rounded bg-emerald-500/20 text-emerald-700 dark:text-emerald-300';
+                        } else if (dP <= -0.8) {
+                            pressBadge.textContent = `↘ ${dP.toFixed(1)}`;
+                            pressBadge.className = 'text-[11px] lg:text-sm font-mono font-black px-1 rounded bg-amber-500/20 text-amber-700 dark:text-amber-300';
+                        } else {
+                            pressBadge.textContent = '→';
+                            pressBadge.className = 'text-[11px] lg:text-sm font-mono font-black px-1 rounded bg-slate-200/80 dark:bg-slate-800/85 text-slate-600 dark:text-slate-300';
+                        }
+                    }
+                }
+                if (Array.isArray(hourly.precipitation)) {
+                    recentRainSum += hourly.precipitation[prevIdx] || 0;
+                }
+            }
+
+            if (condPill) {
+                const code = current.weather_code;
+                const precip = current.precipitation || 0;
+                const hum = current.relative_humidity_2m || 0;
+                const feels = current.apparent_temperature ?? current.temperature_2m;
+
+                if (precip > 0 || (code >= 51 && code <= 67) || (code >= 80 && code <= 82) || code >= 95) {
+                    condPill.textContent = 'Asfalto bagnato';
+                    condPill.className = 'text-[10px] lg:text-xs font-sans font-black px-2 py-0.5 rounded-full bg-sky-500/20 text-sky-700 dark:text-sky-300 border border-sky-500/40 truncate';
+                } else if (code === 45 || code === 48) {
+                    condPill.textContent = 'Visibilità ridotta';
+                    condPill.className = 'text-[10px] lg:text-xs font-sans font-black px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-700 dark:text-amber-300 border border-amber-500/40 truncate';
+                } else if (recentRainSum > 0.2 || hum >= 92) {
+                    condPill.textContent = 'Fondo umido';
+                    condPill.className = 'text-[10px] lg:text-xs font-sans font-black px-2 py-0.5 rounded-full bg-cyan-500/20 text-cyan-700 dark:text-cyan-300 border border-cyan-500/40 truncate';
+                } else if (feels >= 30) {
+                    condPill.textContent = 'Caldo / Afa';
+                    condPill.className = 'text-[10px] lg:text-xs font-sans font-black px-2 py-0.5 rounded-full bg-orange-500/20 text-orange-700 dark:text-orange-300 border border-orange-500/40 truncate';
+                } else {
+                    condPill.textContent = 'Comfort / Asciutto';
+                    condPill.className = 'text-[10px] lg:text-xs font-sans font-black px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-500/40 truncate';
+                }
+            }
+        }
 
         // --- METEO & ARIA ---
         async function fetchWeatherAndAir(lat, lon) {
             try {
-                const wRes = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,apparent_temperature,relative_humidity_2m,surface_pressure,precipitation,weather_code,wind_speed_10m,wind_direction_10m&daily=sunrise,sunset&timezone=auto`);
+                const wRes = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,apparent_temperature,relative_humidity_2m,surface_pressure,precipitation,weather_code,wind_speed_10m,wind_direction_10m&hourly=temperature_2m,surface_pressure,precipitation&daily=sunrise,sunset&timezone=auto`);
                 const w = await wRes.json();
                 if (w?.current) {
+                    currentWeatherCode = w.current.weather_code;
                     document.getElementById('temp').innerText = `${Math.round(w.current.temperature_2m)}°`;
                     document.getElementById('feels-like').innerText = `Perc. ${Math.round(w.current.apparent_temperature)}°`;
                     document.getElementById('humidity').innerText = `${w.current.relative_humidity_2m}%`;
@@ -568,6 +1376,7 @@
                     document.getElementById('wind-detail').innerText = `${Math.round(w.current.wind_speed_10m)} km/h ${getCardinalShort(w.current.wind_direction_10m || 0)}`;
                     document.getElementById('weather-desc').innerText = getWeatherDesc(w.current.weather_code);
                     document.getElementById('weather-icon').innerText = getWeatherIcon(w.current.weather_code);
+                    updateWeatherTrendsAndRoadCondition(w.current, w.hourly);
                 }
                 if (w?.daily?.sunrise?.[0] && w?.daily?.sunset?.[0]) {
                     const sr = w.daily.sunrise[0].split('T')[1];
@@ -576,6 +1385,8 @@
                     sunsetMinutes = parseHHMMToMinutes(ss);
                     document.getElementById('sun-status').innerText = `☀️ ${sr} · 🌙 ${ss}`;
                     applyEffectiveTheme();
+                } else {
+                    refreshWeatherParticleMode();
                 }
 
                 const aRes = await fetch(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lat}&longitude=${lon}&current=european_aqi,pm2_5,uv_index`);
@@ -585,19 +1396,8 @@
                     const uv = (a.current.uv_index ?? 0).toFixed(1);
                     const pm25 = (a.current.pm2_5 ?? 0).toFixed(1);
                     document.getElementById('aqi-detail').innerText = `${aqi}`;
+                    applyAqiBadge(aqi);
                     document.getElementById('uv-pm-detail').innerText = `${uv} / ${pm25}`;
-
-                    const pill = document.getElementById('recirc-pill');
-                    if (aqi <= 40) {
-                        pill.innerText = 'Aria OK';
-                        pill.className = 'text-xs font-black px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-700 dark:text-emerald-300';
-                    } else if (aqi <= 60) {
-                        pill.innerText = 'Filtro Attivo';
-                        pill.className = 'text-xs font-black px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-700 dark:text-amber-300';
-                    } else {
-                        pill.innerText = 'Ricircolo Consigliato';
-                        pill.className = 'text-xs font-black px-2.5 py-0.5 rounded-full bg-rose-500/20 text-rose-700 dark:text-rose-300';
-                    }
                 }
             } catch {}
         }
@@ -630,6 +1430,7 @@
                     currentSpeedLimit = null;
                     document.getElementById('speed-limit').innerText = '--';
                 }
+                updateSpeedAndLimitUI(currentSpeed, currentSpeedLimit);
             } catch {}
         }
 
