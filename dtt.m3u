@@ -24,7 +24,7 @@ https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTINF:-1 tvg-id="TV8.it" tvg-chno="8" tvg-logo="https://i.imgur.com/xvoHVOU.png",TV8
 https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11223/tv8web/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556
 
-#EXTINF:-1 tvg-id="NOVE.it" tvg-chno="9" tvg-logo="https://i.imgur.com/Hp723RU.png",Nove
+#EXTINF:-1 tvg-id="Nove.it" tvg-chno="9" tvg-logo="https://i.imgur.com/Hp723RU.png",Nove
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
 
 #EXTINF:-1 tvg-id="eTVRete7.it" tvg-chno="10" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/refs/heads/main/logos/it/%C3%A8tvrete7.svg",èTV Rete 7
@@ -75,7 +75,7 @@ https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747002&output=7&forc
 #EXTINF:-1 tvg-id="RaiPremium5025.it" tvg-chno="25" tvg-logo="https://i.imgur.com/RKI4nFy.png",Rai Premium
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746992&output=7&forceUserAgent=rainet/4.0.5
 
-#EXTINF:-1 tvg-id="cielo.it" tvg-chno="26" tvg-logo="https://i.imgur.com/cPluF03.png",Cielo
+#EXTINF:-1 tvg-id="Cielo.it" tvg-chno="26" tvg-logo="https://i.imgur.com/cPluF03.png",Cielo
 https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11219/cieloweb/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556
 
 #EXTINF:-1 tvg-id="27Twentyseven.it" tvg-chno="27" tvg-logo="https://i.imgur.com/y2PdPCK.png",Twentyseven
@@ -115,7 +115,7 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 #EXTINF:-1 tvg-id="GIALLO.it" tvg-chno="38" tvg-logo="https://i.imgur.com/0PIRwZS.png",Giallo
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8
 
-#EXTINF:-1 tvg-id="TOPcrime.it" tvg-chno="39" tvg-logo="https://i.imgur.com/RFIwv9O.png",Top Crime
+#EXTINF:-1 tvg-id="TOPcrimeHD168.it" tvg-chno="39" tvg-logo="https://i.imgur.com/RFIwv9O.png",Top Crime
 https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8
 
 #EXTINF:-1 tvg-id="Boing.it" tvg-chno="40" tvg-logo="https://i.imgur.com/niSlrqT.png",Boing
@@ -127,7 +127,7 @@ https://d1pmpe0hs35ka5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTINF:-1 tvg-id="RaiGulp.it" tvg-chno="42" tvg-logo="https://i.imgur.com/lu1DPVb.png",Rai Gulp
 https://raigulp3-live.akamaized.net/hls/live/2018015/raigulp3/raigulp3/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RaiYoyo.it" tvg-chno="43" tvg-logo="https://i.imgur.com/DRSa3ys.png",Rai YoYo
+#EXTINF:-1 tvg-id="RaiYoyo5043.it" tvg-chno="43" tvg-logo="https://i.imgur.com/DRSa3ys.png",Rai YoYo
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746899&output=7&forceUserAgent=rainet/4.0.5
 
 #EXTINF:-1 tvg-id="Frisbee.it" tvg-chno="44" tvg-logo="https://i.imgur.com/9y1zIAe.png",Frisbee
@@ -139,7 +139,7 @@ https://live02-seg.msf.cdn.mediaset.net/live/ch-kb/kb-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="CARTOONITO.it" tvg-chno="46" tvg-logo="https://i.imgur.com/oK2DcDJ.png",Cartoonito
 https://live02-seg.msf.cdn.mediaset.net/live/ch-la/la-clr.isml/index.m3u8
 
-#EXTINF:-1 tvg-id="Super!.it" tvg-chno="47" tvg-logo="https://i.imgur.com/1124YEp.png",Super!
+#EXTINF:-1 tvg-id="Super.it" tvg-chno="47" tvg-logo="https://i.imgur.com/1124YEp.png",Super!
 https://streamcdng5-495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RaiNews.it" tvg-chno="48" tvg-logo="https://i.imgur.com/gdzGwB6.png",Rai News 24
@@ -151,7 +151,7 @@ https://live02-seg.msf.cdn.mediaset.net/live/ch-i2/i2-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="SkyTG24.it" tvg-chno="50" tvg-logo="https://i.imgur.com/q4d3Dah.png",Sky TG24
 https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/12221/web/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556
 
-#EXTINF:-1 tvg-id="TgCom24.it" tvg-chno="51" tvg-logo="https://i.imgur.com/xautVD8.png",TGCOM 24
+#EXTINF:-1 tvg-id="TGCom.it" tvg-chno="51" tvg-logo="https://i.imgur.com/xautVD8.png",TGCOM 24
 https://live02-seg.msf.cdn.mediaset.net/live/ch-kf/kf-clr.isml/index.m3u8
 
 #EXTINF:-1 tvg-id="DMAX.it" tvg-chno="52" tvg-logo="https://i.imgur.com/dmEmRX7.png",DMAX
@@ -166,16 +166,16 @@ https://d3k8wzt41aflvx.cloudfront.net/RAIStoria/Live.m3u8
 #EXTINF:-1 tvg-id="MediasetExtra.it" tvg-chno="55" tvg-logo="https://i.imgur.com/mM8lopo.png",Mediaset Extra
 https://live02-seg.msf.cdn.mediaset.net/live/ch-kq/kq-clr.isml/index.m3u8
 
-#EXTINF:-1 tvg-id="HGTV.it" tvg-chno="56" tvg-logo="https://i.imgur.com/emLNC0U.png",HGTV
+#EXTINF:-1 tvg-id="HGTVHomeAndGarden.it" tvg-chno="56" tvg-logo="https://i.imgur.com/emLNC0U.png",HGTV
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
 
 #EXTINF:-1 tvg-id="RaiScuola.it" tvg-chno="57" tvg-logo="https://i.imgur.com/tmtJW6s.png",Rai Scuola
 https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
 
-#EXTINF:-1 tvg-id="RAISport.it" tvg-chno="58" tvg-logo="https://i.imgur.com/xsGljsb.png",Rai Sport
+#EXTINF:-1 tvg-id="RAISport227.it" tvg-chno="58" tvg-logo="https://i.imgur.com/xsGljsb.png",Rai Sport
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=7&forceUserAgent=rainet/4.0.5
 
-#EXTINF:-1 tvg-id="Turbo.it" tvg-chno="59" tvg-logo="https://i.imgur.com/TjjVjV0.png",Turbo
+#EXTINF:-1 tvg-id="MotorTrend.it" tvg-chno="59" tvg-logo="https://i.imgur.com/TjjVjV0.png",Motor Trend
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
 
 #EXTINF:-1 tvg-id="Sportitalia.it" tvg-chno="60" tvg-logo="https://i.imgur.com/hu56Ya5.png",Sportitalia Plus
@@ -184,7 +184,7 @@ https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TravelTV.it" tvg-chno="61" tvg-logo="https://i.imgur.com/aXAUyLN.png",Travel TV
 https://stream61.goldtv.it/live/61_travel/playlist.m3u8
 
-#EXTINF:-1 tvg-id="DonnaTV.it" tvg-chno="62" tvg-logo="https://i.imgur.com/Aa1Abme.png",Donna TV
+#EXTINF:-1 tvg-id="DonnaTv.it" tvg-chno="62" tvg-logo="https://i.imgur.com/Aa1Abme.png",Donna TV
 https://streaming.softwarecreation.it/DonnaTv/DonnaTv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="IlSole24OreTV.it" tvg-chno="63" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/refs/heads/main/logos/it/ilsole24oretv.png",Il Sole 24 Ore Video
@@ -196,10 +196,10 @@ https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c
 #EXTINF:-1 tvg-id="AlmaTV.it" tvg-chno="65" tvg-logo="https://i.imgur.com/Y8JiDwN.png",Alma TV
 https://streaming.softwarecreation.it/AlmaTv/AlmaTv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Radio105TV.it" tvg-chno="66" tvg-logo="https://i.imgur.com/3NiLKvj.png",Radio 105 TV
+#EXTINF:-1 tvg-id="Radio105.it" tvg-chno="66" tvg-logo="https://i.imgur.com/3NiLKvj.png",Radio 105 TV
 https://live02-seg.msr.cdn.mediaset.net/live/ch-ec/ec-clr.isml/index.m3u8
 
-#EXTINF:-1 tvg-id="R101TV.it" tvg-chno="67" tvg-logo="https://i.imgur.com/mWeEa9T.png",R101 TV
+#EXTINF:-1 tvg-id="R101tv.it" tvg-chno="67" tvg-logo="https://i.imgur.com/mWeEa9T.png",R101 TV
 https://live02-seg.msr.cdn.mediaset.net/live/ch-er/er-clr.isml/index.m3u8
 
 #EXTINF:-1 tvg-id="BOMChannel.it" tvg-chno="68" tvg-logo="https://raw.githubusercontent.com/ZapprTV/channels/refs/heads/main/logos/it/lagrandeitalia.png",BOM Channel
@@ -214,7 +214,7 @@ https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
 #EXTINF:-1 tvg-id="RadioKissKissTV.it" tvg-chno="71" tvg-logo="https://i.imgur.com/UTStxDW.png",Radio Kiss Kiss TV
 https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RaiRadio2Visual.it" tvg-chno="72" tvg-logo="https://i.imgur.com/nVBet0h.png",Rai Radio 2 Visual
+#EXTINF:-1 tvg-id="RaiRadio2.it" tvg-chno="72" tvg-logo="https://i.imgur.com/nVBet0h.png",Rai Radio 2 Visual
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=5674080&output=7&forceUserAgent=raiplayappletv
 
 #EXTINF:-1 tvg-id="RTL1025Traffic.it" tvg-chno="73" tvg-logo="https://i.imgur.com/GH7byqm.jpeg",RTL 102.5 Traffic
