@@ -1,23 +1,27 @@
 from datetime import datetime
+import gzip
 import json
 import urllib.request
 import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
 
-DTT_XML_URL = "https://iptv-epg.org/files/epg-it.xml"
+DTT_XML_URL = "https://www.open-epg.com/files/italy.xml.gz"
 DTT_OUTPUT_FILE = "epg_dtt.json"
 
 ROME_TZ = ZoneInfo("Europe/Rome")
 
 
 def fetch_xml_root(url: str) -> ET.Element:
-    print(f"Scaricamento EPG da: {url}")
+    print(f"Scaricamento EPG compresso da: {url}")
     req = urllib.request.Request(
         url,
         headers={"User-Agent": "Mozilla/5.0"}
     )
     with urllib.request.urlopen(req, timeout=60) as resp:
-        xml_bytes = resp.read()
+        compressed_bytes = resp.read()
+
+    print("Decompressione archivio .gz...")
+    xml_bytes = gzip.decompress(compressed_bytes)
 
     print("Analisi del file XML...")
     return ET.fromstring(xml_bytes)
