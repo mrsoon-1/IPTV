@@ -342,14 +342,14 @@
 </head>
 <body>
 
-  <div id="app-container">
+  <div id="app-container" class="pinned">
     <div id="drawer-menu" class="open">
       <div class="drawer-header">
         <span class="drawer-title">Canali DTT</span>
         <span id="digital-clock" title="Ora attuale">00:00:00</span>
         <div class="header-actions">
           <button class="ui-btn" id="help-btn" title="Istruzioni">❓</button>
-          <button class="ui-btn pin-btn" id="pin-btn" title="Blocca/Sblocca barra">📌</button>
+          <button class="ui-btn pin-btn active" id="pin-btn" title="Blocca/Sblocca barra">📌</button>
         </div>
       </div>
       <div class="controls-stack">
@@ -450,8 +450,7 @@
     let channels = [], channelElements = [];
     let currentIndex = -1;
     let closeTimer = null, holdTimer = null, osdTimer = null;
-    let isPinned = false, isTouchDevice = false;
-    let initialDrawerOpen = true;
+    let isPinned = true, isTouchDevice = false;
     let onlyFavorites = false;
     let dttAvailable = true;
 
@@ -507,7 +506,6 @@
 
     $('pin-btn').onclick = () => {
       isPinned = !isPinned;
-      if (isPinned) initialDrawerOpen = false;
       appContainer.classList.toggle('pinned', isPinned);
       pinBtn.classList.toggle('active', isPinned);
       if (isPinned) {
@@ -548,7 +546,6 @@
 
     function closeDrawerInstant() {
       if (isPinned) return;
-      initialDrawerOpen = false;
       clearTimeout(closeTimer);
       clearTimeout(holdTimer);
       appContainer.classList.remove('pinned');
@@ -558,7 +555,6 @@
 
     function unpinAndCloseDrawer() {
       isPinned = false;
-      initialDrawerOpen = false;
       clearTimeout(closeTimer);
       clearTimeout(holdTimer);
       appContainer.classList.remove('pinned');
@@ -567,7 +563,7 @@
     }
 
     function startTouchCloseTimer() {
-      if (isPinned || initialDrawerOpen || !isTouchDevice) return;
+      if (isPinned || !isTouchDevice) return;
       clearTimeout(closeTimer);
       closeTimer = setTimeout(closeDrawerInstant, 4000);
     }
@@ -585,7 +581,7 @@
     touchZone.addEventListener('touchcancel', () => clearTimeout(holdTimer));
 
     drawerMenu.addEventListener('mouseleave', () => {
-      if (!isPinned && !initialDrawerOpen && !isTouchDevice) {
+      if (!isPinned && !isTouchDevice) {
         clearTimeout(closeTimer);
         closeTimer = setTimeout(closeDrawerInstant, 1000);
       }
@@ -690,7 +686,7 @@
 
     container.addEventListener('click', e => {
       if (drawerMenu.contains(e.target) || e.target === touchZone) return;
-      if (!isPinned && !initialDrawerOpen && drawerMenu.classList.contains('open')) closeDrawerInstant();
+      if (!isPinned && drawerMenu.classList.contains('open')) closeDrawerInstant();
     });
 
     container.addEventListener('dblclick', e => {
@@ -968,7 +964,6 @@
     function selectAndPlay(index) {
       if (index < 0 || index >= channels.length) return;
       currentIndex = index;
-      initialDrawerOpen = false;
       welcomeMsg.style.display = 'none';
 
       channelElements.forEach((el, i) => {
