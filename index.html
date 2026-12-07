@@ -91,9 +91,11 @@ body {
     gap: 8px;
 }
 
-.btn-row .link-btn {
+.btn-row .link-btn,
+.btn-row form {
     flex: 1 1 calc(50% - 8px);
     min-width: 130px;
+    margin: 0;
 }
 
 /* BOTTONI SECONDARI PIÙ COMPATTI */
@@ -206,15 +208,18 @@ body {
     <div class="card">
         <h2>Altri Player Web</h2>
         <div class="btn-row">
-            <a href="https://web4player.com/" class="link-btn">
-                <button class="btn-small">▶️ Web4Player</button>
-            </a>
+            <form method="post" action="https://web4player.com/submit.php">
+                <input type="hidden" name="lang" value="en">
+                <input type="hidden" name="type" value="m3u">
+                <input type="hidden" name="m3u" value="https://raw.githubusercontent.com/mrsoon-1/IPTV/refs/heads/main/dtt.m3u">
+                <button type="submit" class="btn-small">▶️ Web4Player</button>
+            </form>
 
             <a href="https://mrsoon-1.github.io/IPTV/x-m3u-player.html" class="link-btn">
                 <button class="btn-small">▶️ X-M3U Player</button>
             </a>
 
-            <a href="https://mrsoon-1.github.io/IPTV/stefano-tv.html" class="link-btn">
+            <a href="https://mrsoon-1.github.io/IPTV/tv.html" class="link-btn">
                 <button class="btn-small">▶️ La Tv di Stefano</button>
             </a>
 
