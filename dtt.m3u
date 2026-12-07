@@ -1,12 +1,12 @@
 #EXTM3U tvg-name="Lista TV Stefano"
 
-#EXTINF:-1 tvg-id="Rai1.it" tvg-chno="1" tvg-logo="https://i.imgur.com/CAx7yRm.png",Rai 1
+#EXTINF:-1 tvg-id="Rai1HD101.it" tvg-chno="1" tvg-logo="https://i.imgur.com/CAx7yRm.png",Rai 1
 https://d3k8wzt41aflvx.cloudfront.net/RAI1/Live.m3u8
 
-#EXTINF:-1 tvg-id="Rai2.it" tvg-chno="2" tvg-logo="https://i.imgur.com/zA0PTcs.png",Rai 2
-https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8
+#EXTINF:-1 tvg-id="Rai2HD102.it" tvg-chno="2" tvg-logo="https://i.imgur.com/zA0PTcs.png",Rai 2
+https://tvit.leicaflorianrobert.dev/rai/rai-2/stream.m3u8
 
-#EXTINF:-1 tvg-id="Rai3.it" tvg-chno="3" tvg-logo="https://i.imgur.com/9kuQCIi.png",Rai 3
+#EXTINF:-1 tvg-id="Rai3HD103.it" tvg-chno="3" tvg-logo="https://i.imgur.com/9kuQCIi.png",Rai 3
 https://d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8
 
 #EXTINF:-1 tvg-id="Rete4.it" tvg-chno="4" tvg-logo="https://i.imgur.com/GWx2Fkl.png",Rete 4
@@ -60,19 +60,19 @@ https://livetr.teleromagna.it/mia/live/playlist.m3u8
 #EXTINF:-1 tvg-id="20Mediaset.it" tvg-chno="20" tvg-logo="https://i.imgur.com/It13jwX.png",20 Mediaset
 https://live02-seg.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/index.m3u8
 
-#EXTINF:-1 tvg-id="Rai4.it" tvg-chno="21" tvg-logo="https://i.imgur.com/XFkZRfv.png",Rai 4
+#EXTINF:-1 tvg-id="Rai45021.it" tvg-chno="21" tvg-logo="https://i.imgur.com/XFkZRfv.png",Rai 4
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746966&output=7&forceUserAgent=rainet/4.0.5
 
 #EXTINF:-1 tvg-id="Iris.it" tvg-chno="22" tvg-logo="https://i.imgur.com/Ixz1BY3.png",Iris
 https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/index.m3u8
 
-#EXTINF:-1 tvg-id="Rai5.it" tvg-chno="23" tvg-logo="https://i.imgur.com/Leu2zTO.png",Rai 5
+#EXTINF:-1 tvg-id="Rai55023.it" tvg-chno="23" tvg-logo="https://i.imgur.com/Leu2zTO.png",Rai 5
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=395276&output=7&forceUserAgent=rainet/4.0.5
 
 #EXTINF:-1 tvg-id="RaiMovie.it" tvg-chno="24" tvg-logo="https://i.imgur.com/RKpO8CE.png",Rai Movie
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747002&output=7&forceUserAgent=rainet/4.0.5
 
-#EXTINF:-1 tvg-id="RaiPremium.it" tvg-chno="25" tvg-logo="https://i.imgur.com/RKI4nFy.png",Rai Premium
+#EXTINF:-1 tvg-id="RaiPremium5025.it" tvg-chno="25" tvg-logo="https://i.imgur.com/RKI4nFy.png",Rai Premium
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746992&output=7&forceUserAgent=rainet/4.0.5
 
 #EXTINF:-1 tvg-id="Cielo.it" tvg-chno="26" tvg-logo="https://i.imgur.com/cPluF03.png",Cielo
@@ -127,7 +127,7 @@ https://d1pmpe0hs35ka5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTINF:-1 tvg-id="RaiGulp.it" tvg-chno="42" tvg-logo="https://i.imgur.com/lu1DPVb.png",Rai Gulp
 https://raigulp3-live.akamaized.net/hls/live/2018015/raigulp3/raigulp3/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RaiYoyo.it" tvg-chno="43" tvg-logo="https://i.imgur.com/DRSa3ys.png",Rai YoYo
+#EXTINF:-1 tvg-id="RaiYoyo5043.it" tvg-chno="43" tvg-logo="https://i.imgur.com/DRSa3ys.png",Rai YoYo
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746899&output=7&forceUserAgent=rainet/4.0.5
 
 #EXTINF:-1 tvg-id="Frisbee.it" tvg-chno="44" tvg-logo="https://i.imgur.com/9y1zIAe.png",Frisbee
@@ -172,7 +172,7 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 #EXTINF:-1 tvg-id="RaiScuola.it" tvg-chno="57" tvg-logo="https://i.imgur.com/tmtJW6s.png",Rai Scuola
 https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
 
-#EXTINF:-1 tvg-id="RAISport.it" tvg-chno="58" tvg-logo="https://i.imgur.com/xsGljsb.png",Rai Sport
+#EXTINF:-1 tvg-id="RAISport227.it" tvg-chno="58" tvg-logo="https://i.imgur.com/xsGljsb.png",Rai Sport
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=7&forceUserAgent=rainet/4.0.5
 
 #EXTINF:-1 tvg-id="MotorTrend.it" tvg-chno="59" tvg-logo="https://i.imgur.com/TjjVjV0.png",Discovery Turbo
