@@ -4,7 +4,7 @@
 https://d3k8wzt41aflvx.cloudfront.net/RAI1/Live.m3u8
 
 #EXTINF:-1 tvg-id="Rai2HD102.it" tvg-chno="2" tvg-logo="https://i.imgur.com/zA0PTcs.png",Rai 2
-https://tvit.leicaflorianrobert.dev/rai/rai-2/stream.m3u8
+https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8
 
 #EXTINF:-1 tvg-id="Rai3HD103.it" tvg-chno="3" tvg-logo="https://i.imgur.com/9kuQCIi.png",Rai 3
 https://d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8
