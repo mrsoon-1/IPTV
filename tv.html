@@ -201,34 +201,66 @@
     .controls-stack {
       display: flex;
       flex-direction: column;
-      gap: 6px;
-      padding: 8px 12px 10px;
+      gap: 8px;
+      padding: 9px 12px 11px;
       background: rgba(15, 15, 15, 0.55);
       border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     }
 
     .filter-bar {
       display: flex;
-      gap: 5px;
+      gap: 8px;
     }
 
     .filter-tab {
-      flex: 1;
-      padding: 6px 6px;
-      border-radius: 6px;
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      background: rgba(0, 0, 0, 0.55);
-      color: #bbb;
-      font-size: 12px;
+      flex: 1 1 0;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(255, 255, 255, 0.08);
+      color: #e6e6e6;
+      font-size: 13.5px;
       font-weight: bold;
       cursor: pointer;
       white-space: nowrap;
+      touch-action: manipulation;
       transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
     }
 
     .filter-tab.active {
       background: #007acc;
-      border-color: #0099ff;
+      border-color: #33adff;
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(0, 122, 204, 0.35);
+    }
+
+    .group-buttons-bar {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 5px;
+    }
+
+    .group-btn {
+      width: 100%;
+      padding: 7px 4px;
+      border-radius: 7px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(0, 0, 0, 0.55);
+      color: #bbb;
+      font-size: 11.5px;
+      font-weight: bold;
+      cursor: pointer;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      text-align: center;
+      touch-action: manipulation;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .group-btn.active {
+      background: rgba(77, 166, 255, 0.24);
+      border-color: #4da6ff;
       color: #fff;
     }
 
@@ -357,6 +389,7 @@
           <button type="button" class="filter-tab active" id="filter-all">Tutti</button>
           <button type="button" class="filter-tab" id="filter-favs">★ Preferiti</button>
         </div>
+        <div class="group-buttons-bar" id="group-buttons"></div>
       </div>
       <div id="list">Caricamento...</div>
     </div>
@@ -395,6 +428,35 @@
     const M3U_DTT_URL = "https://raw.githubusercontent.com/mrsoon-1/IPTV/refs/heads/main/tv_dtt.m3u";
     const EPG_DTT_URL = "https://raw.githubusercontent.com/mrsoon-1/IPTV/refs/heads/main/epg_dtt.json";
     const FAVS_STORAGE_KEY = "iptv_stefano_favorites_v1";
+    const MUSIC_GROUP_KEY = "__MUSIC__";
+
+    const MUSIC_CHANNEL_IDS = new Set([
+      "RTL1025.it",
+      "Radio105.it",
+      "R101tv.it",
+      "DeejayTV.it",
+      "RadioItaliaTV.it",
+      "RadioKissKissTV.it",
+      "RaiRadio2.it",
+      "RTL1025Traffic.it",
+      "RADIOFRECCIA.it",
+      "RdsSocialTv.it",
+      "RadioZetaTV.it"
+    ]);
+
+    const MUSIC_CHANNEL_NAMES = new Set([
+      "rtl 102.5",
+      "radio 105 tv",
+      "r101 tv",
+      "deejay tv",
+      "radio italia tv",
+      "radio kiss kiss tv",
+      "rai radio 2 visual",
+      "rtl 102.5 traffic",
+      "radio freccia",
+      "rds social tv",
+      "radio zeta tv"
+    ]);
 
     const $ = id => document.getElementById(id);
     const video = $('video');
@@ -402,6 +464,7 @@
     const digitalClockEl = $('digital-clock');
     const filterAllBtn = $('filter-all');
     const filterFavsBtn = $('filter-favs');
+    const groupButtonsEl = $('group-buttons');
     const appContainer = $('app-container');
     const container = $('player-container');
     const drawerMenu = $('drawer-menu');
@@ -452,7 +515,15 @@
     let closeTimer = null, holdTimer = null, osdTimer = null;
     let isPinned = true, isTouchDevice = false;
     let onlyFavorites = false;
+    let selectedGroup = null;
     let dttAvailable = true;
+
+    function normalizeGroupName(rawGroup) {
+      const cleaned = (rawGroup || '').trim();
+      if (!cleaned) return '';
+      if (cleaned.toLowerCase() === 'varie') return 'Altro';
+      return cleaned;
+    }
 
     function loadFavorites() {
       try {
@@ -479,6 +550,14 @@
 
     function isChannelFavorite(ch) {
       return favorites.has(getChannelKey(ch));
+    }
+
+    function isMusicChannel(ch) {
+      if (!ch) return false;
+      if (ch.group && ch.group.toLowerCase() === 'musica') return true;
+      if (ch.tvgId && MUSIC_CHANNEL_IDS.has(ch.tvgId)) return true;
+      if (ch.name && MUSIC_CHANNEL_NAMES.has(ch.name.trim().toLowerCase())) return true;
+      return false;
     }
 
     window.addEventListener('touchstart', () => { isTouchDevice = true; }, { once: true });
@@ -606,18 +685,106 @@
       }
     }, { passive: true });
 
-    function setFavoriteFilter(favOnly) {
-      onlyFavorites = favOnly;
-      filterAllBtn.classList.toggle('active', !onlyFavorites);
+    function updateFilterUI() {
+      filterAllBtn.classList.toggle('active', !onlyFavorites && !selectedGroup);
       filterFavsBtn.classList.toggle('active', onlyFavorites);
-      applyChannelFilter();
+      groupButtonsEl.querySelectorAll('.group-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.group === selectedGroup);
+      });
     }
 
-    filterAllBtn.addEventListener('click', () => setFavoriteFilter(false));
-    filterFavsBtn.addEventListener('click', () => setFavoriteFilter(true));
+    function renderGroupButtons(channelList) {
+      const seenGroups = new Set();
+      let hasMusic = false;
+
+      for (const ch of channelList) {
+        if (ch.group && ch.group.toLowerCase() !== 'musica') {
+          seenGroups.add(ch.group);
+        }
+        if (isMusicChannel(ch)) {
+          hasMusic = true;
+        }
+      }
+
+      if (selectedGroup && selectedGroup !== MUSIC_GROUP_KEY && !seenGroups.has(selectedGroup)) {
+        selectedGroup = null;
+      }
+      if (selectedGroup === MUSIC_GROUP_KEY && !hasMusic) {
+        selectedGroup = null;
+      }
+
+      const items = [...seenGroups].map(groupName => ({
+        key: groupName,
+        label: groupName,
+        title: groupName
+      }));
+
+      if (hasMusic) {
+        items.push({
+          key: MUSIC_GROUP_KEY,
+          label: '♪ Musica',
+          title: '♪ Musica'
+        });
+      }
+
+      const cols = 4;
+      const totalSlots = Math.max(cols * 2, Math.ceil(items.length / cols) * cols);
+
+      groupButtonsEl.style.gridTemplateColumns = `repeat(${cols}, minmax(0, 1fr))`;
+      groupButtonsEl.innerHTML = '';
+
+      for (let i = 0; i < totalSlots; i++) {
+        const entry = items[i];
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'group-btn';
+        if (entry) {
+          btn.dataset.group = entry.key;
+          btn.textContent = entry.label;
+          btn.title = entry.title;
+        } else {
+          btn.disabled = true;
+          btn.textContent = '';
+          btn.style.visibility = 'hidden';
+          btn.setAttribute('aria-hidden', 'true');
+        }
+        groupButtonsEl.appendChild(btn);
+      }
+
+      updateFilterUI();
+    }
+
+    filterAllBtn.addEventListener('click', () => {
+      onlyFavorites = false;
+      selectedGroup = null;
+      updateFilterUI();
+      applyChannelFilter();
+    });
+
+    filterFavsBtn.addEventListener('click', () => {
+      onlyFavorites = !onlyFavorites;
+      updateFilterUI();
+      applyChannelFilter();
+    });
+
+    groupButtonsEl.addEventListener('click', e => {
+      const btn = e.target.closest('.group-btn');
+      if (!btn || btn.disabled) return;
+      const clickedGroup = btn.dataset.group;
+      selectedGroup = (selectedGroup === clickedGroup) ? null : clickedGroup;
+      updateFilterUI();
+      applyChannelFilter();
+    });
 
     function matchesActiveFilters(ch) {
-      return !onlyFavorites || isChannelFavorite(ch);
+      const favOk = !onlyFavorites || isChannelFavorite(ch);
+      let groupOk = true;
+      if (selectedGroup === MUSIC_GROUP_KEY) {
+        groupOk = isMusicChannel(ch);
+      } else if (selectedGroup) {
+        groupOk = ch.group === selectedGroup;
+      }
+      return favOk && groupOk;
     }
 
     function applyChannelFilter() {
@@ -632,11 +799,16 @@
 
       let emptyMsg = listEl.querySelector('.empty-filter-msg');
       if (visibleCount === 0) {
+        const groupLabel = selectedGroup === MUSIC_GROUP_KEY ? '♪ Musica' : selectedGroup;
         let text;
         if (!dttAvailable) {
-          text = "File dtt.m3u non trovato o non raggiungibile.";
+          text = "File tv_dtt.m3u non trovato o non raggiungibile.";
+        } else if (onlyFavorites && groupLabel) {
+          text = `Nessun canale preferito nel gruppo "${groupLabel}".`;
         } else if (onlyFavorites) {
           text = "Nessun canale DTT tra i preferiti.";
+        } else if (groupLabel) {
+          text = `Nessun canale nel gruppo "${groupLabel}".`;
         } else {
           text = "Nessun canale DTT disponibile.";
         }
@@ -872,12 +1044,14 @@
           const chno = ((line.match(/tvg-chno="([^"]+)"/) || [])[1] || '').trim();
           const tvgId = ((line.match(/tvg-id="([^"]+)"/) || [])[1] || '').trim();
           const channelId = ((line.match(/channel-id="([^"]+)"/) || [])[1] || '').trim();
+          const group = normalizeGroupName((line.match(/group-title="([^"]+)"/) || [])[1] || '');
           const lookupId = tvgId || channelId;
           cur = {
             name,
             logo,
             chno,
             tvgId: lookupId,
+            group,
             programs: (lookupId && epgDict && epgDict[lookupId]) ? epgDict[lookupId] : []
           };
         } else if (!line.startsWith('#') && cur) {
@@ -920,8 +1094,10 @@
     .then(([dttRes, epgDtt]) => {
       dttAvailable = dttRes.ok;
       channels = parseM3U(dttRes.text, epgDtt);
+      renderGroupButtons(channels);
 
       const frag = document.createDocumentFragment();
+      channelElements = [];
       channels.forEach((ch, index) => {
         const epgData = getActiveProgramData(ch.programs);
         ch.currentProgramTitle = epgData.title;
