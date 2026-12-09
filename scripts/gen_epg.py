@@ -7,7 +7,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
 
-DTT_XML_URL = "https://www.open-epg.com/files/italy.xml.gz"
+DTT_XML_URL = "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
 DTT_OUTPUT_FILE = "epg_dtt.json"
 
 ROME_TZ = ZoneInfo("Europe/Rome")
