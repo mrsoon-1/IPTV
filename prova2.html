@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Connessione OBD Infotainment</title>
+    <style>
+        :root {
+            --bg: #121212;
+            --card: #1e1e1e;
+            --text: #e0e0e0;
+            --accent: #00e676;
+            --warn: #ffab00;
+            --err: #ff5252;
+            --btn: #2979ff;
+        }
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        h1 { margin: 0 0 8px 0; font-size: 1.4rem; }
+        .card {
+            background: var(--card);
+            padding: 16px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+        }
+        .status-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 0;
+            border-bottom: 1px solid #333;
+            font-size: 1.1rem;
+        }
+        .status-row:last-child { border-bottom: none; }
+        .badge {
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+        .ok { background: rgba(0, 230, 118, 0.2); color: var(--accent); }
+        .no { background: rgba(255, 82, 82, 0.2); color: var(--err); }
+        .controls {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+        button {
+            background: var(--btn);
+            color: white;
+            border: none;
+            padding: 16px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+        button:disabled {
+            background: #444;
+            color: #888;
+            cursor: not-allowed;
+        }
+        button:active:not(:disabled) { opacity: 0.8; }
+        #cmdControls {
+            display: none;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-top: 12px;
+        }
+        .cmd-btn { background: #37474f; font-size: 1rem; padding: 12px; }
+        #log {
+            background: #000;
+            color: #00e676;
+            font-family: monospace;
+            font-size: 0.95rem;
+            padding: 12px;
+            border-radius: 8px;
+            height: 220px;
+            overflow-y: auto;
+            white-space: pre-wrap;
+            border: 1px solid #333;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Diagnostica Supporto Browser OBD</h1>
+        <div class="status-row">
+            <span>Contesto Sicuro (HTTPS):</span>
+            <span id="statusHttps" class="badge">Verifica...</span>
+        </div>
+        <div class="status-row">
+            <span>Web Serial API (Bluetooth Classic / SPP):</span>
+            <span id="statusSerial" class="badge">Verifica...</span>
+        </div>
+        <div class="status-row">
+            <span>Web Bluetooth API (BLE 4.0+):</span>
+            <span id="statusBle" class="badge">Verifica...</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="controls">
+            <button id="btnSerial" onclick="connectSerial()">1. Connetti via Serial (SPP)</button>
+            <button id="btnBle" onclick="connectBle()">2. Connetti via BLE</button>
+        </div>
+
+        <div id="cmdControls">
+            <button class="cmd-btn" onclick="sendCommand('ATZ')">Reset (ATZ)</button>
+            <button class="cmd-btn" onclick="sendCommand('ATI')">Info Chip (ATI)</button>
+            <button class="cmd-btn" onclick="sendCommand('ATRV')">Voltaggio (ATRV)</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <div style="display:flex; justify-content:space-between; margin-bottom:8px;">
+            <strong>Log Comunicazione:</strong>
+            <span style="color:#888; cursor:pointer;" onclick="document.getElementById('log').textContent=''">Pulisci</span>
+        </div>
+        <div id="log">Pronto.\n</div>
+    </div>
+
+    <script>
+        const logEl = document.getElementById('log');
+        let serialPort = null;
+        let serialWriter = null;
+        let bleCharacteristic = null;
+
+        function log(msg) {
+            const time = new Date().toLocaleTimeString();
+            logEl.textContent += `[${time}] ${msg}\n`;
+            logEl.scrollTop = logEl.scrollHeight;
+        }
+
+        // 1. Check iniziale capacità browser
+        window.addEventListener('DOMContentLoaded', () => {
+            const isHttps = window.isSecureContext;
+            setBadge('statusHttps', isHttps);
+            if (!isHttps) log("ATTENZIONE: Serve HTTPS per accedere a Bluetooth/Serial.");
+
+            const hasSerial = 'serial' in navigator;
+            setBadge('statusSerial', hasSerial);
+            document.getElementById('btnSerial').disabled = !hasSerial;
+
+            const hasBle = 'bluetooth' in navigator;
+            setBadge('statusBle', hasBle);
+            document.getElementById('btnBle').disabled = !hasBle;
+
+            log(`User Agent: ${navigator.userAgent}`);
+        });
+
+        function setBadge(id, supported) {
+            const el = document.getElementById(id);
+            el.textContent = supported ? 'SUPPORTATO' : 'NON SUPPORTATO';
+            el.className = 'badge ' + (supported ? 'ok' : 'no');
+        }
+
+        // 2. Connessione Web Serial (ideale per OBDLink LX / Bluetooth Classic già associato)
+        async function connectSerial() {
+            try {
+                log("Richiesta porta seriale Bluetooth...");
+                serialPort = await navigator.serial.requestPort();
+                await serialPort.open({ baudRate: 115200 });
+                log("Porta seriale aperta con successo (115200 baud)!");
+
+                const textEncoder = new TextEncoderStream();
+                textEncoder.readable.pipeTo(serialPort.writable);
+                serialWriter = textEncoder.writable.getWriter();
+
+                document.getElementById('cmdControls').style.display = 'grid';
+                readSerialLoop();
+            } catch (err) {
+                log(`Errore Serial: ${err.message}`);
+            }
+        }
+
+        async function readSerialLoop() {
+            const textDecoder = new TextDecoderStream();
+            serialPort.readable.pipeTo(textDecoder.writable);
+            const reader = textDecoder.readable.getReader();
+            try {
+                while (true) {
+                    const { value, done } = await reader.read();
+                    if (done) break;
+                    if (value) log(`RX: ${value.replace(/\r/g, ' ').trim()}`);
+                }
+            } catch (err) {
+                log(`Errore lettura: ${err.message}`);
+            }
+        }
+
+        // 3. Connessione Web Bluetooth (per adattatori BLE)
+        async function connectBle() {
+            try {
+                log("Scansione dispositivi BLE...");
+                const device = await navigator.bluetooth.requestDevice({
+                    acceptAllDevices: true,
+                    optionalServices: [
+                        '0000fff0-0000-1000-8000-00805f9b34fb', // Standard ELM327 BLE
+                        '0000ffe0-0000-1000-8000-00805f9b34fb', // HM-10 / Cloni
+                        'e7810a71-73ae-499d-8c15-faa9aef0c3f2'  // Nordic / Vgate
+                    ]
+                });
+                log(`Trovato: ${device.name || 'Dispositivo senza nome'}`);
+                const server = await device.gatt.connect();
+                log("Connesso al server GATT!");
+
+                const services = await server.getPrimaryServices();
+                for (const service of services) {
+                    const chars = await service.getCharacteristics();
+                    for (const c of chars) {
+                        if (c.properties.notify) {
+                            await c.startNotifications();
+                            c.addEventListener('characteristicvaluechanged', e => {
+                                const val = new TextDecoder().decode(e.target.value);
+                                log(`RX: ${val.trim()}`);
+                            });
+                        }
+                        if (c.properties.write || c.properties.writeWithoutResponse) {
+                            bleCharacteristic = c;
+                        }
+                    }
+                }
+                if (bleCharacteristic) {
+                    log("Canale scrittura BLE pronto.");
+                    document.getElementById('cmdControls').style.display = 'grid';
+                } else {
+                    log("Nessuna caratteristica scrivibile trovata.");
+                }
+            } catch (err) {
+                log(`Errore BLE: ${err.message}`);
+            }
+        }
+
+        // 4. Invio comandi AT di prova
+        async function sendCommand(cmd) {
+            log(`TX: ${cmd}`);
+            const payload = cmd + '\r';
+            try {
+                if (serialWriter) {
+                    await serialWriter.write(payload);
+                } else if (bleCharacteristic) {
+                    const encoder = new TextEncoder();
+                    await bleCharacteristic.writeValue(encoder.encode(payload));
+                }
+            } catch (err) {
+                log(`Errore invio: ${err.message}`);
+            }
+        }
+    </script>
+</body>
+</html>
