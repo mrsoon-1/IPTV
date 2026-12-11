@@ -114,12 +114,12 @@
             line-height: 1;
         }
         .alt-hero-fluid {
-            font-size: clamp(2.15rem, 4.7vh, 3.35rem);
+            font-size: clamp(1.75rem, 3.8vh, 2.65rem);
             line-height: 0.95;
         }
         .sensor-val-fluid {
-            font-size: clamp(1.05rem, 2.25vh, 1.48rem);
-            line-height: 1.1;
+            font-size: clamp(0.85rem, 1.7vh, 1.12rem);
+            line-height: 1.15;
         }
         .ambient-glow-layer {
             position: fixed;
@@ -130,12 +130,46 @@
             background: var(--ambient-gradient, radial-gradient(circle at 78% 22%, rgba(0, 229, 255, 0.16), transparent 55%));
             transition: opacity 0.6s ease, background 1.2s ease;
         }
-        body.stealth-mode .ambient-glow-layer,
-        body.stealth-mode #weather-particles-layer {
+        body.stealth-mode .ambient-glow-layer {
             opacity: 0 !important;
         }
-        body.stealth-mode .dashboard-panel,
-        body.stealth-mode .futuristic-speed-pod {
+        body.stealth-mode #weather-particles-layer {
+            opacity: 0.36 !important;
+            filter: brightness(0.62) saturate(0.75) !important;
+        }
+        /* In tema chiaro manteniamo una modalità stealth scura attenuata ma ben leggibile */
+        html:not(.dark) body.stealth-mode {
+            background-color: #1e293b !important;
+            color: #f8fafc !important;
+            filter: brightness(0.92) contrast(0.98);
+        }
+        html:not(.dark) body.stealth-mode .dashboard-panel,
+        html:not(.dark) body.stealth-mode .futuristic-speed-pod {
+            background-color: rgba(15, 23, 42, 0.92) !important;
+            background-image: none !important;
+            border-color: rgba(148, 163, 184, 0.45) !important;
+            color: #f8fafc !important;
+            box-shadow: none !important;
+        }
+        html:not(.dark) body.stealth-mode #speed,
+        html:not(.dark) body.stealth-mode #speed-limit,
+        html:not(.dark) body.stealth-mode #location-name,
+        html:not(.dark) body.stealth-mode #header-sub,
+        html:not(.dark) body.stealth-mode #weather-desc,
+        html:not(.dark) body.stealth-mode #feels-like,
+        html:not(.dark) body.stealth-mode #temp,
+        html:not(.dark) body.stealth-mode strong {
+            color: #f8fafc !important;
+        }
+        html:not(.dark) body.stealth-mode #speed-limit-sign {
+            background-color: #f8fafc !important;
+            border-color: #ef4444 !important;
+        }
+        html:not(.dark) body.stealth-mode #speed-limit {
+            color: #0f172a !important;
+        }
+        html.dark body.stealth-mode .dashboard-panel,
+        html.dark body.stealth-mode .futuristic-speed-pod {
             background-color: #04070d !important;
             background-image: none !important;
             border-color: rgba(51, 65, 85, 0.45) !important;
@@ -143,14 +177,14 @@
         }
         body.stealth-mode .hud-frame::before,
         body.stealth-mode .hud-frame::after {
-            border-color: rgba(56, 189, 248, 0.3) !important;
+            border-color: rgba(56, 189, 248, 0.35) !important;
         }
         body.stealth-mode .ev-glow,
         body.stealth-mode .speed-fluid {
             filter: none !important;
             text-shadow: none !important;
         }
-        body.stealth-mode {
+        html.dark body.stealth-mode {
             filter: brightness(0.76) contrast(0.94);
         }
         .ev-glow {
@@ -187,23 +221,27 @@ header button,#gps-badge{min-height:52px;min-width:52px;font-size:1rem!important
 #speed-dig-col button[onclick="resetMaxSpeed()"]{width:52px;height:52px}
 button[onclick="resetElevationStats()"]{padding:8px 12px!important}
 button:focus-visible{outline:3px solid #00e5ff;outline-offset:2px}
-/* Gerarchia: via l'accessorio */
-#date-display,[title^="Avanzamento"],#road-pill,#coords,div:has(>div>#road-pill){display:none!important}
+/* Gerarchia: via l'accessorio ma rimettiamo le coordinate in basso a destra in modo pulito */
+#date-display,[title^="Avanzamento"],#road-pill,div:has(>div>#road-pill){display:none!important}
 #clock-sec{display:none}
 #location-name{font-size:clamp(1.1rem,2.8vh,1.6rem)!important}
 #header-sub{font-size:clamp(1rem,2.4vh,1.35rem)!important}
+#coords{display:inline-flex!important;align-items:center;font-size:clamp(0.78rem,1.5vh,0.95rem)!important;padding:2px 10px!important;max-width:100%;white-space:nowrap}
 /* Limite stradale ben visibile */
 #speed-dig-col{width:clamp(140px,13vw,200px);justify-content:space-between}
 #speed-limit-sign{width:clamp(56px,9vh,88px)!important;height:clamp(56px,9vh,88px)!important;border-width:6px!important}
 #speed-limit{font-size:clamp(1.3rem,3.5vh,2.1rem)!important}
 #over-limit-badge{font-size:1.1rem!important}
 #speed-dig-col{position:relative}
-/* Testi minimi leggibili a colpo d'occhio */
-main [class*="text-[9px]"],main [class*="text-[10px]"],main [class*="text-[11px]"]{font-size:13px!important}
-#weather-section .sensor-val-fluid,#wind-detail{font-size:clamp(1.25rem,3.2vh,1.9rem)!important}
-#temp{font-size:clamp(3rem,10vh,6rem)!important}
-#weather-desc,#feels-like{font-size:clamp(1rem,2.5vh,1.4rem)!important}
-#road-condition-pill,#ice-alert-pill,#frost-alert-pill{font-size:1.05rem!important;padding:6px 14px!important}
+/* Testi minimi equilibrati senza troncamenti */
+main [class*="text-[9px]"],main [class*="text-[10px]"],main [class*="text-[11px]"]{font-size:11px!important;line-height:1.15!important}
+main .sensor-val-fluid{font-size:clamp(0.85rem,1.75vh,1.15rem)!important;line-height:1.15!important}
+#weather-section #wind-detail{font-size:clamp(0.88rem,1.8vh,1.18rem)!important;line-height:1.15!important}
+#aqi-detail{font-size:clamp(0.85rem,1.75vh,1.12rem)!important}
+#aqi-status-pill{font-size:clamp(0.72rem,1.45vh,0.92rem)!important;padding:2px 6px!important;overflow:visible!important;text-overflow:clip!important;white-space:nowrap!important}
+#temp{font-size:clamp(2.2rem,6.5vh,3.8rem)!important;line-height:1!important}
+#weather-desc,#feels-like{font-size:clamp(0.85rem,1.8vh,1.1rem)!important;line-height:1.2!important}
+#road-condition-pill,#ice-alert-pill,#frost-alert-pill{font-size:0.85rem!important;padding:4px 10px!important}
 @media (orientation:landscape) and (min-width:900px){
  main{grid-template-columns:repeat(12,minmax(0,1fr))!important}
  main>section:first-child{grid-column:span 8/span 8!important}
@@ -212,6 +250,10 @@ main [class*="text-[9px]"],main [class*="text-[10px]"],main [class*="text-[11px]
 /* G-DYN sempre visibile: si ridimensiona invece di sparire */
 #gforce-box{display:flex!important}
 #gforce-pad{width:clamp(64px,14vh,112px)!important;height:clamp(64px,14vh,112px)!important}
+
+#alt-curve-box{flex:0.55 1 76px!important;max-width:148px!important}
+#uv-pm-detail{overflow:visible!important;text-overflow:clip!important;font-size:clamp(0.76rem,1.45vh,0.96rem)!important}
+#gps-badge{gap:6px;white-space:nowrap;padding-inline:12px!important;backdrop-filter:blur(8px);box-shadow:inset 0 1px 0 rgba(255,255,255,0.14),0 4px 12px rgba(0,0,0,0.22)}
 </style>
 </head>
 <body class="bg-lightbg dark:bg-darkbg cyber-grid-bg text-slate-950 dark:text-slate-50 h-dvh w-screen overflow-hidden flex flex-col justify-between p-2 gap-2 select-none transition-colors duration-200">
@@ -261,14 +303,17 @@ main [class*="text-[9px]"],main [class*="text-[10px]"],main [class*="text-[11px]
                     <span class="text-xs lg:text-sm font-black uppercase tracking-widest text-accentdark dark:text-accent shrink-0">◈ Marcia</span>
                     <span id="road-pill" class="text-xs lg:text-base font-mono font-black px-3 py-0.5 rounded-xl bg-slate-100 dark:bg-slate-950/90 border border-slate-200 dark:border-cyan-500/25 text-slate-900 dark:text-cyan-100 truncate">--</span>
                 </div>
-                <span id="coords" class="text-xs lg:text-sm font-mono font-black px-2.5 py-0.5 rounded-xl bg-cyan-500/10 text-accentdark dark:text-accent border border-cyan-500/30 shrink-0">--</span>
+                
             </div>
 
             <!-- CLUSTER CENTRALE FUTURISTICO: ANALOGICO + POD DIGITALE + STRUMENTI LATERALI -->
             <div id="speed-cluster-box" class="bg-slate-100/75 dark:bg-slate-950/70 border border-slate-200 dark:border-cyan-500/20 rounded-2xl p-2 my-1 flex-1 min-h-0 flex items-stretch justify-between gap-2 transition-all duration-300 overflow-hidden">
 
-                <!-- Tachimetro Analogico EV 0-200 -->
-                <div id="speedo-wrap" class="relative flex-[1.35_1_0%] min-w-[125px] h-full flex items-center justify-center self-center overflow-hidden">
+                <!-- Tachimetro Analogico EV 0-200 + Coordinate per esteso in alto -->
+                <div id="speedo-wrap" class="relative flex-[1.35_1_0%] min-w-[150px] h-full flex flex-col items-center justify-center self-center overflow-hidden">
+                    <div class="w-full flex justify-center shrink-0 mb-1 z-10">
+                        <span id="coords" class="font-mono font-black text-accentdark dark:text-accent bg-white/85 dark:bg-slate-950/90 border border-cyan-500/35 rounded-xl px-3 py-0.5 shadow-sm">--</span>
+                    </div>
                     <div id="speedo-sizer" class="relative aspect-square flex items-center justify-center transition-[width,height] duration-150" style="width: 220px; height: 220px;">
                         <svg id="speedo-svg" viewBox="0 0 260 260" class="w-full h-full">
                             <defs>
@@ -406,29 +451,29 @@ main [class*="text-[9px]"],main [class*="text-[10px]"],main [class*="text-[11px]
                 </div>
             </div>
 
-            <!-- SEZIONE ALTITUDINE + PROFILO ALTIMETRICO + PENDENZA/DISLIVELLI -->
-            <div class="grid grid-cols-12 gap-1.5 lg:gap-2 pt-1.5 border-t border-slate-200 dark:border-cyan-500/20 font-mono shrink-0 items-stretch min-w-0">
-                <div class="col-span-12 sm:col-span-7 bg-gradient-to-br from-cyan-500/15 via-slate-100 to-slate-100 dark:from-cyan-500/20 dark:via-slate-950/90 dark:to-slate-900 border border-cyan-500/45 rounded-xl px-3 py-1.5 flex items-center justify-between gap-2.5 min-w-0">
+            <!-- SEZIONE ALTITUDINE + CURVA RIDOTTA + PENDENZA/ASCESA/DISCESA ALLINEATI -->
+            <div class="flex flex-wrap sm:flex-nowrap items-stretch gap-1.5 lg:gap-2 pt-1.5 border-t border-slate-200 dark:border-cyan-500/20 font-mono shrink-0 min-w-0">
+                <div class="flex-1 min-w-0 bg-gradient-to-br from-cyan-500/15 via-slate-100 to-slate-100 dark:from-cyan-500/20 dark:via-slate-950/90 dark:to-slate-900 border border-cyan-500/45 rounded-xl px-2.5 py-1 flex items-center justify-between gap-2 min-w-0">
                     <div class="min-w-0 shrink-0">
-                        <div class="flex items-center gap-1.5 text-xs lg:text-sm font-sans font-black uppercase tracking-wider text-accentdark dark:text-accent">
-                            <svg class="w-4 h-4 lg:w-5 lg:h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                        <div class="flex items-center gap-1 text-[11px] lg:text-xs font-sans font-black uppercase tracking-wider text-accentdark dark:text-accent">
+                            <svg class="w-3.5 h-3.5 lg:w-4 lg:h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="m8 3 4 8 5-5 5 15H2L8 3z" />
                             </svg>
                             <span>Altitudine</span>
                         </div>
-                        <div class="flex items-baseline gap-1.5 mt-0.5">
+                        <div class="flex items-baseline gap-1 mt-0.5">
                             <strong id="altitude" class="alt-hero-fluid font-black text-slate-950 dark:text-white tracking-tight">--</strong>
-                            <span class="text-base lg:text-xl font-black text-accentdark dark:text-accent">m</span>
+                            <span class="text-sm lg:text-base font-black text-accentdark dark:text-accent">m</span>
                         </div>
                     </div>
 
-                    <div class="flex-1 h-14 min-w-[105px] bg-white/85 dark:bg-slate-950/95 border border-slate-300/80 dark:border-cyan-500/30 rounded-lg px-2 py-1 flex flex-col justify-between overflow-hidden">
-                        <div class="flex items-center justify-between gap-1 text-xs font-mono font-black text-slate-700 dark:text-slate-200 leading-none">
+                    <div id="alt-curve-box" class="flex-[0.65_1_88px] max-w-[165px] h-11 lg:h-12 bg-white/85 dark:bg-slate-950/95 border border-slate-300/80 dark:border-cyan-500/30 rounded-lg px-1.5 py-0.5 flex flex-col justify-between overflow-hidden">
+                        <div class="flex items-center justify-between gap-1 text-[10px] font-mono font-black text-slate-700 dark:text-slate-200 leading-none">
                             <span id="alt-profile-max" class="truncate">MAX --</span>
                             <span id="alt-profile-min" class="truncate">MIN --</span>
-                            <button onclick="resetElevationStats()" class="text-xs font-sans font-black px-2 py-0.5 rounded bg-slate-200 dark:bg-slate-800 text-slate-800 dark:text-slate-100 hover:bg-rose-500/20 hover:text-rose-400 transition shrink-0" title="Azzera ascesa, discesa, pendenza e profilo">Reset</button>
+                            <button onclick="resetElevationStats()" class="text-[10px] font-sans font-black px-1.5 py-0.5 rounded bg-slate-200 dark:bg-slate-800 text-slate-800 dark:text-slate-100 hover:bg-rose-500/20 hover:text-rose-400 transition shrink-0" title="Azzera ascesa, discesa, pendenza e profilo">Reset</button>
                         </div>
-                        <svg id="alt-profile-svg" viewBox="0 0 160 34" class="w-full h-8 overflow-visible">
+                        <svg id="alt-profile-svg" viewBox="0 0 160 34" class="w-full h-6 lg:h-7 overflow-visible">
                             <defs>
                                 <linearGradient id="altAreaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
                                     <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.48" />
@@ -443,22 +488,18 @@ main [class*="text-[9px]"],main [class*="text-[10px]"],main [class*="text-[11px]
                     </div>
                 </div>
 
-                <div class="col-span-12 sm:col-span-5 grid grid-cols-4 gap-1.5 min-w-0">
-                    <div class="bg-slate-100 dark:bg-slate-950/80 border border-slate-200/80 dark:border-slate-800 rounded-xl px-1.5 py-1 flex flex-col justify-between min-w-0">
-                        <span class="text-[11px] text-slate-600 dark:text-slate-300 block font-sans font-extrabold leading-none">Pend.</span>
-                        <strong id="slope-val" class="sensor-val-fluid font-black truncate block">0%</strong>
+                <div class="grid grid-cols-3 gap-1.5 shrink-0 items-stretch">
+                    <div class="bg-slate-100 dark:bg-slate-950/80 border border-slate-200/80 dark:border-slate-800 rounded-xl px-2 py-1 flex flex-col justify-between min-w-[58px]">
+                        <span class="text-[10px] text-slate-600 dark:text-slate-300 block font-sans font-extrabold leading-tight">Pend.</span>
+                        <strong id="slope-val" class="sensor-val-fluid font-black block whitespace-nowrap">0%</strong>
                     </div>
-                    <div class="bg-slate-100 dark:bg-slate-950/80 border border-slate-200/80 dark:border-slate-800 rounded-xl px-1.5 py-1 flex flex-col justify-between min-w-0">
-                        <span class="text-[11px] text-slate-600 dark:text-slate-300 block font-sans font-extrabold leading-none">Ascesa</span>
-                        <strong id="elev-gain" class="sensor-val-fluid text-emerald-700 dark:text-emerald-400 truncate block">+0m</strong>
+                    <div class="bg-slate-100 dark:bg-slate-950/80 border border-slate-200/80 dark:border-slate-800 rounded-xl px-2 py-1 flex flex-col justify-between min-w-[66px]">
+                        <span class="text-[10px] text-slate-600 dark:text-slate-300 block font-sans font-extrabold leading-tight">Ascesa</span>
+                        <strong id="elev-gain" class="sensor-val-fluid text-emerald-700 dark:text-emerald-400 block whitespace-nowrap">+0m</strong>
                     </div>
-                    <div class="bg-slate-100 dark:bg-slate-950/80 border border-slate-200/80 dark:border-slate-800 rounded-xl px-1.5 py-1 flex flex-col justify-between min-w-0">
-                        <span class="text-[11px] text-slate-600 dark:text-slate-300 block font-sans font-extrabold leading-none">Disc.</span>
-                        <strong id="elev-loss" class="sensor-val-fluid text-amber-700 dark:text-amber-400 truncate block">-0m</strong>
-                    </div>
-                    <div class="bg-slate-100 dark:bg-slate-950/80 border border-slate-200/80 dark:border-slate-800 rounded-xl px-1.5 py-1 flex flex-col justify-between min-w-0">
-                        <span class="text-[11px] text-slate-600 dark:text-slate-300 block font-sans font-extrabold leading-none">GPS</span>
-                        <strong id="gps-accuracy" class="sensor-val-fluid font-black truncate block">--m</strong>
+                    <div class="bg-slate-100 dark:bg-slate-950/80 border border-slate-200/80 dark:border-slate-800 rounded-xl px-2 py-1 flex flex-col justify-between min-w-[64px]">
+                        <span class="text-[10px] text-slate-600 dark:text-slate-300 block font-sans font-extrabold leading-tight">Disc.</span>
+                        <strong id="elev-loss" class="sensor-val-fluid text-amber-700 dark:text-amber-400 block whitespace-nowrap">-0m</strong>
                     </div>
                 </div>
             </div>
@@ -501,7 +542,7 @@ main [class*="text-[9px]"],main [class*="text-[10px]"],main [class*="text-[11px]
                                 <span id="temp" class="hero-temp-fluid font-black font-mono tracking-tight">--°</span>
                                 <span id="temp-trend-badge" class="text-xs font-mono font-black px-2 py-0.5 rounded-lg bg-slate-200/80 dark:bg-slate-800/85 text-slate-700 dark:text-slate-300">→ --</span>
                             </div>
-                            <div id="weather-desc" class="text-sm lg:text-base font-extrabold text-slate-700 dark:text-cyan-100 capitalize truncate mt-0.5">In attesa...</div>
+                            <div id="weather-desc" class="text-xs lg:text-sm font-extrabold text-slate-700 dark:text-cyan-100 capitalize leading-tight mt-0.5">In attesa...</div>
                         </div>
                     </div>
                     <div class="text-right shrink-0 font-mono">
@@ -515,11 +556,11 @@ main [class*="text-[9px]"],main [class*="text-[10px]"],main [class*="text-[11px]
                         <span class="text-[11px] text-slate-600 dark:text-slate-300 block font-sans font-extrabold leading-none">Umidità</span>
                         <strong id="humidity" class="sensor-val-fluid font-black mt-0.5 block">--%</strong>
                     </div>
-                    <div class="bg-slate-100/90 dark:bg-slate-950/80 border border-slate-200/80 dark:border-slate-800 rounded-xl px-2.5 py-1.5">
-                        <span class="text-[11px] text-slate-600 dark:text-slate-300 block font-sans font-extrabold leading-none">Pressione</span>
-                        <div class="flex items-center gap-1 mt-0.5">
-                            <strong id="press-val" class="sensor-val-fluid font-black">----</strong>
-                            <span id="press-trend-badge" class="text-[10px] font-black px-1 py-0.2 rounded bg-slate-200/80 dark:bg-slate-800/85 text-slate-700 dark:text-slate-300">→</span>
+                    <div class="bg-slate-100/90 dark:bg-slate-950/80 border border-slate-200/80 dark:border-slate-800 rounded-xl px-2 py-1.5 min-w-0">
+                        <span class="text-[10px] text-slate-600 dark:text-slate-300 block font-sans font-extrabold leading-tight">Pressione</span>
+                        <div class="flex items-center gap-1.5 mt-0.5 min-w-0">
+                            <strong id="press-val" class="sensor-val-fluid font-black whitespace-nowrap">----</strong>
+                            <span id="press-trend-badge" class="text-xs font-black px-1.5 py-0.5 rounded bg-slate-200/80 dark:bg-slate-800/85 text-slate-700 dark:text-slate-300 whitespace-nowrap shrink-0">→</span>
                         </div>
                     </div>
                     <div class="bg-slate-100/90 dark:bg-slate-950/80 border border-slate-200/80 dark:border-slate-800 rounded-xl px-2.5 py-1.5">
@@ -534,16 +575,16 @@ main [class*="text-[9px]"],main [class*="text-[10px]"],main [class*="text-[11px]
                     <span class="text-[11px] text-slate-600 dark:text-slate-300 block font-sans font-extrabold leading-none mb-0.5">Vento</span>
                     <strong id="wind-detail" class="text-sm lg:text-base font-black truncate block">--</strong>
                 </div>
-                <div class="bg-slate-100/90 dark:bg-slate-950/80 border border-slate-200/80 dark:border-slate-800 rounded-xl px-2.5 py-1.5 flex flex-col justify-between min-w-0">
+                <div class="bg-slate-100/90 dark:bg-slate-950/80 border border-slate-200/80 dark:border-slate-800 rounded-xl px-2 py-1.5 flex flex-col justify-between min-w-0">
                     <span class="text-[11px] text-slate-600 dark:text-slate-300 block font-sans font-extrabold leading-none mb-0.5">Aria EAQI</span>
-                    <div class="flex items-center gap-1 min-w-0">
-                        <strong id="aqi-detail" class="sensor-val-fluid font-black">--</strong>
-                        <span id="aqi-status-pill" class="text-[10px] font-sans font-black px-1.5 py-0.5 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 truncate">--</span>
+                    <div class="flex items-center justify-start gap-1.5 min-w-0">
+                        <strong id="aqi-detail" class="sensor-val-fluid font-black shrink-0">--</strong>
+                        <span id="aqi-status-pill" class="text-[10px] font-sans font-black px-1.5 py-0.5 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 whitespace-nowrap">--</span>
                     </div>
                 </div>
                 <div class="bg-slate-100/90 dark:bg-slate-950/80 border border-slate-200/80 dark:border-slate-800 rounded-xl px-2.5 py-1.5 min-w-0">
                     <span class="text-[11px] text-slate-600 dark:text-slate-300 block font-sans font-extrabold leading-none mb-0.5">UV / PM2.5</span>
-                    <strong id="uv-pm-detail" class="text-sm lg:text-base font-black truncate block">--</strong>
+                    <strong id="uv-pm-detail" class="text-xs sm:text-sm lg:text-[clamp(0.78rem,1.45vh,0.98rem)] font-black whitespace-nowrap leading-tight block">--</strong>
                 </div>
             </div>
         </section>
@@ -555,16 +596,18 @@ main [class*="text-[9px]"],main [class*="text-[10px]"],main [class*="text-[11px]
             const box = document.getElementById('speed-cluster-box');
             const wrap = document.getElementById('speedo-wrap');
             const sizer = document.getElementById('speedo-sizer');
+            const coordsEl = document.getElementById('coords');
             if (!box || !wrap || !sizer) return;
 
             const boxRect = box.getBoundingClientRect();
             const wrapRect = wrap.getBoundingClientRect();
             if (boxRect.height <= 0) return;
 
-            const availH = Math.max(120, boxRect.height - 10);
-            const availW = wrapRect.width > 0 ? Math.max(120, wrapRect.width - 6) : availH;
+            const coordsH = coordsEl ? (coordsEl.parentElement?.getBoundingClientRect().height || 26) : 26;
+            const availH = Math.max(110, boxRect.height - coordsH - 14);
+            const availW = wrapRect.width > 0 ? Math.max(110, wrapRect.width - 8) : availH;
 
-            const targetSize = Math.max(120, Math.min(availH, availW));
+            const targetSize = Math.max(110, Math.min(availH, availW));
             sizer.style.width = `${Math.round(targetSize)}px`;
             sizer.style.height = `${Math.round(targetSize)}px`;
         }
@@ -1082,6 +1125,12 @@ main [class*="text-[9px]"],main [class*="text-[10px]"],main [class*="text-[11px]
                 localStorage.setItem(ALT_HISTORY_KEY, JSON.stringify(altHistory));
             }
             renderElevationProfile();
+        try {
+            const cachedCoords = localStorage.getItem('xpeng_last_coords');
+            if (cachedCoords) {
+                document.querySelectorAll('#coords').forEach((el) => { el.innerText = cachedCoords; });
+            }
+        } catch {}
         }
 
         renderElevationProfile();
@@ -1332,9 +1381,13 @@ main [class*="text-[9px]"],main [class*="text-[10px]"],main [class*="text-[11px]
                 updateSpeedometer(currentSpeed);
                 updateDynamicsAndPowerFlow(currentSpeed, hdg, now);
 
-                document.getElementById('gps-accuracy').innerText = accuracy ? `±${Math.round(accuracy)}m` : '--';
-                document.getElementById('coords').innerText = `${lat.toFixed(4)}, ${lon.toFixed(4)}`;
-                document.getElementById('gps-badge').innerText = 'GPS OK';
+                const accText = accuracy ? `±${Math.round(accuracy)}m` : '';
+                const coordsText = `Lat ${lat.toFixed(5)}° · Lon ${lon.toFixed(5)}°`;
+                document.querySelectorAll('#coords').forEach((el) => { el.innerText = coordsText; });
+                try { localStorage.setItem('xpeng_last_coords', coordsText); } catch {}
+                document.getElementById('gps-badge').innerHTML = accText
+                    ? `<span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]"></span><span>GPS</span><span class="px-1.5 py-0.5 rounded-md bg-emerald-950/70 text-emerald-200 border border-emerald-400/30 text-xs">${accText}</span></span>`
+                    : `<span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]"></span><span>GPS</span></span>`;
                 document.getElementById('gps-badge').className = 'text-xs lg:text-sm font-mono font-extrabold px-2.5 py-1 rounded-xl bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-500/40';
 
                 document.getElementById('heading-deg').innerText = `${hdg}°`;
@@ -1451,14 +1504,14 @@ main [class*="text-[9px]"],main [class*="text-[10px]"],main [class*="text-[11px]
                     const dT = current.temperature_2m - prevT;
                     if (tempBadge) {
                         if (dT >= 0.6) {
-                            tempBadge.textContent = `↗ +${dT.toFixed(1)}°`;
-                            tempBadge.className = 'text-xs font-mono font-black px-2 py-0.5 rounded-lg bg-amber-500/20 text-amber-700 dark:text-amber-300';
+                            tempBadge.innerHTML = `<span class="text-lg leading-none font-black">↗</span><span>+${dT.toFixed(1)}°</span>`;
+                            tempBadge.className = 'text-xs font-mono font-black px-2 py-0.5 rounded-lg inline-flex items-center gap-1 bg-amber-500/20 text-amber-700 dark:text-amber-300';
                         } else if (dT <= -0.6) {
-                            tempBadge.textContent = `↘ ${dT.toFixed(1)}°`;
-                            tempBadge.className = 'text-xs font-mono font-black px-2 py-0.5 rounded-lg bg-sky-500/20 text-sky-700 dark:text-sky-300';
+                            tempBadge.innerHTML = `<span class="text-lg leading-none font-black">↘</span><span>${dT.toFixed(1)}°</span>`;
+                            tempBadge.className = 'text-xs font-mono font-black px-2 py-0.5 rounded-lg inline-flex items-center gap-1 bg-sky-500/20 text-sky-700 dark:text-sky-300';
                         } else {
-                            tempBadge.textContent = '→ 0.0°';
-                            tempBadge.className = 'text-xs font-mono font-black px-2 py-0.5 rounded-lg bg-slate-200/80 dark:bg-slate-800/85 text-slate-600 dark:text-slate-300';
+                            tempBadge.innerHTML = `<span class="text-lg leading-none font-black">→</span><span>0.0°</span>`;
+                            tempBadge.className = 'text-xs font-mono font-black px-2 py-0.5 rounded-lg inline-flex items-center gap-1 bg-slate-200/80 dark:bg-slate-800/85 text-slate-600 dark:text-slate-300';
                         }
                     }
                 }
@@ -1466,14 +1519,14 @@ main [class*="text-[9px]"],main [class*="text-[10px]"],main [class*="text-[11px]
                     const dP = current.surface_pressure - prevP;
                     if (pressBadge) {
                         if (dP >= 0.8) {
-                            pressBadge.textContent = `↗ +${dP.toFixed(1)}`;
-                            pressBadge.className = 'text-[10px] font-mono font-black px-1 py-0.5 rounded bg-emerald-500/20 text-emerald-700 dark:text-emerald-300';
+                            pressBadge.innerHTML = `<span class="text-base leading-none font-black">↗</span><span>+${dP.toFixed(1)}</span>`;
+                            pressBadge.className = 'text-xs font-mono font-black px-1.5 py-0.5 rounded inline-flex items-center gap-0.5 bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 shrink-0';
                         } else if (dP <= -0.8) {
-                            pressBadge.textContent = `↘ ${dP.toFixed(1)}`;
-                            pressBadge.className = 'text-[10px] font-mono font-black px-1 py-0.5 rounded bg-amber-500/20 text-amber-700 dark:text-amber-300';
+                            pressBadge.innerHTML = `<span class="text-base leading-none font-black">↘</span><span>${dP.toFixed(1)}</span>`;
+                            pressBadge.className = 'text-xs font-mono font-black px-1.5 py-0.5 rounded inline-flex items-center gap-0.5 bg-amber-500/20 text-amber-700 dark:text-amber-300 shrink-0';
                         } else {
-                            pressBadge.textContent = '→';
-                            pressBadge.className = 'text-[10px] font-mono font-black px-1 py-0.5 rounded bg-slate-200/80 dark:bg-slate-800/85 text-slate-600 dark:text-slate-300';
+                            pressBadge.innerHTML = `<span class="text-base leading-none font-black">→</span>`;
+                            pressBadge.className = 'text-xs font-mono font-black px-1.5 py-0.5 rounded inline-flex items-center bg-slate-200/80 dark:bg-slate-800/85 text-slate-600 dark:text-slate-300 shrink-0';
                         }
                     }
                 }
@@ -1614,7 +1667,7 @@ function cloud(x,y,r,c){g.fillStyle=c;g.beginPath();
 refreshWeatherParticleMode=function(){cv.style.opacity='1';};
 stepWeatherParticles=function(now){
  requestAnimationFrame(stepWeatherParticles);
- if(now-last<33||stealthMode)return;
+ if(now-last<33)return;
  if(!still)t+=Math.min(.1,(now-last)/1000);
  last=now;
  const w=box.clientWidth,h=box.clientHeight,d=Math.min(devicePixelRatio||1,2);
@@ -1664,7 +1717,7 @@ temp.after(feels); feels.style.whiteSpace='nowrap';
 const sun=document.getElementById('sun-status'), col=sun.parentElement;
 col.style.cssText='display:flex;align-items:center;gap:8px;text-align:left';
 const cv=document.createElement('canvas'); cv.width=cv.height=160;
-cv.style.cssText='width:clamp(72px,12vh,112px);aspect-ratio:1;flex:none';
+cv.style.cssText='width:clamp(56px,9.5vh,84px);aspect-ratio:1;flex:none';
 cv.title='Parte del pianeta in luce e in ombra adesso';
 col.prepend(cv); sun.style.whiteSpace='pre-line'; sun.style.lineHeight='1.8';
 const split=()=>{if(sun.textContent.includes(' · '))sun.textContent=sun.textContent.replace(' · ','\n');};
