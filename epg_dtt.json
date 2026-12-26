@@ -1,26 +1,6 @@
 {
   "Sky.Uno.it": [
     {
-      "start": "2026-12-26T15:25:00+01:00",
-      "stop": "2026-12-26T16:40:00+01:00",
-      "title": "MasterChef Italia"
-    },
-    {
-      "start": "2026-12-26T16:40:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "MasterChef Italia"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:50:00+01:00",
-      "title": "Pete Wicks: Per amore dei cani 1^TV"
-    },
-    {
-      "start": "2026-12-26T18:50:00+01:00",
-      "stop": "2026-12-26T19:55:00+01:00",
-      "title": "Alessandro Borghese - 4 Ristoranti"
-    },
-    {
       "start": "2026-12-26T19:55:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
       "title": "Alessandro Borghese - 4 Ristoranti"
@@ -342,31 +322,6 @@
     }
   ],
   "Sky.Uno.+.it": [
-    {
-      "start": "2026-12-26T15:05:00+01:00",
-      "stop": "2026-12-26T16:25:00+01:00",
-      "title": "Alessandro Borghese - 4 Ristoranti"
-    },
-    {
-      "start": "2026-12-26T16:25:00+01:00",
-      "stop": "2026-12-26T17:40:00+01:00",
-      "title": "MasterChef Italia"
-    },
-    {
-      "start": "2026-12-26T17:40:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "MasterChef Italia"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:50:00+01:00",
-      "title": "Pete Wicks: Per amore dei cani 1^TV"
-    },
-    {
-      "start": "2026-12-26T19:50:00+01:00",
-      "stop": "2026-12-26T20:55:00+01:00",
-      "title": "Alessandro Borghese - 4 Ristoranti"
-    },
     {
       "start": "2026-12-26T20:55:00+01:00",
       "stop": "2026-12-26T22:15:00+01:00",
@@ -690,31 +645,6 @@
   ],
   "Sky.Uno.+..it": [
     {
-      "start": "2026-12-26T14:45:00+01:00",
-      "stop": "2026-12-26T16:05:00+01:00",
-      "title": "Alessandro Borghese - 4 Ristoranti"
-    },
-    {
-      "start": "2026-12-26T16:05:00+01:00",
-      "stop": "2026-12-26T17:20:00+01:00",
-      "title": "MasterChef Italia"
-    },
-    {
-      "start": "2026-12-26T17:20:00+01:00",
-      "stop": "2026-12-26T18:40:00+01:00",
-      "title": "MasterChef Italia"
-    },
-    {
-      "start": "2026-12-26T18:40:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "Pete Wicks: Per amore dei cani 1^TV"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T20:35:00+01:00",
-      "title": "Alessandro Borghese - 4 Ristoranti"
-    },
-    {
       "start": "2026-12-26T20:35:00+01:00",
       "stop": "2026-12-26T21:55:00+01:00",
       "title": "Alessandro Borghese - 4 Ristoranti"
@@ -881,31 +811,6 @@
     }
   ],
   "Sky.Atlantic.it": [
-    {
-      "start": "2026-12-26T15:20:00+01:00",
-      "stop": "2026-12-26T16:10:00+01:00",
-      "title": "Billy the Kid"
-    },
-    {
-      "start": "2026-12-26T16:10:00+01:00",
-      "stop": "2026-12-26T17:05:00+01:00",
-      "title": "King & Conqueror"
-    },
-    {
-      "start": "2026-12-26T17:05:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "King & Conqueror"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T19:20:00+01:00",
-      "title": "House of the Dragon"
-    },
-    {
-      "start": "2026-12-26T19:20:00+01:00",
-      "stop": "2026-12-26T20:15:00+01:00",
-      "title": "The Day of the Jackal"
-    },
     {
       "start": "2026-12-26T20:15:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
@@ -1248,36 +1153,6 @@
     }
   ],
   "Sky.Serie.it": [
-    {
-      "start": "2026-12-26T15:00:00+01:00",
-      "stop": "2026-12-26T15:55:00+01:00",
-      "title": "The Gilded Age"
-    },
-    {
-      "start": "2026-12-26T15:55:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "The Gilded Age"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:45:00+01:00",
-      "title": "Chicago Med"
-    },
-    {
-      "start": "2026-12-26T17:45:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Chicago Fire"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T19:20:00+01:00",
-      "title": "Chicago P.D."
-    },
-    {
-      "start": "2026-12-26T19:20:00+01:00",
-      "stop": "2026-12-26T20:15:00+01:00",
-      "title": "War: Il divorzio del secolo"
-    },
     {
       "start": "2026-12-26T20:15:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
@@ -1666,26 +1541,6 @@
   ],
   "Sky.Investigation.it": [
     {
-      "start": "2026-12-26T14:40:00+01:00",
-      "stop": "2026-12-26T16:20:00+01:00",
-      "title": "Delitti in Paradiso"
-    },
-    {
-      "start": "2026-12-26T16:20:00+01:00",
-      "stop": "2026-12-26T17:55:00+01:00",
-      "title": "Delitti in Paradiso"
-    },
-    {
-      "start": "2026-12-26T17:55:00+01:00",
-      "stop": "2026-12-26T19:35:00+01:00",
-      "title": "Delitti in Paradiso"
-    },
-    {
-      "start": "2026-12-26T19:35:00+01:00",
-      "stop": "2026-12-26T20:25:00+01:00",
-      "title": "Law & Order: Special Victims Unit"
-    },
-    {
       "start": "2026-12-26T20:25:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
       "title": "Law & Order: Special Victims Unit"
@@ -1987,41 +1842,6 @@
     }
   ],
   "Sky.Crime.it": [
-    {
-      "start": "2026-12-26T15:20:00+01:00",
-      "stop": "2026-12-26T16:15:00+01:00",
-      "title": "Killer a circuito chiuso"
-    },
-    {
-      "start": "2026-12-26T16:15:00+01:00",
-      "stop": "2026-12-26T17:35:00+01:00",
-      "title": "Come avvelenare tuo marito"
-    },
-    {
-      "start": "2026-12-26T17:35:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Picchiato da mia moglie"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T19:25:00+01:00",
-      "title": "Picchiato da mia moglie"
-    },
-    {
-      "start": "2026-12-26T19:25:00+01:00",
-      "stop": "2026-12-26T19:50:00+01:00",
-      "title": "Genitori da incubo"
-    },
-    {
-      "start": "2026-12-26T19:50:00+01:00",
-      "stop": "2026-12-26T20:20:00+01:00",
-      "title": "Genitori da incubo"
-    },
-    {
-      "start": "2026-12-26T20:20:00+01:00",
-      "stop": "2026-12-26T20:45:00+01:00",
-      "title": "Vicini da incubo"
-    },
     {
       "start": "2026-12-26T20:45:00+01:00",
       "stop": "2026-12-26T21:10:00+01:00",
@@ -2390,36 +2210,6 @@
   ],
   "Sky.Arte.it": [
     {
-      "start": "2026-12-26T15:15:00+01:00",
-      "stop": "2026-12-26T15:45:00+01:00",
-      "title": "Alfabeto Universale: I dieci..."
-    },
-    {
-      "start": "2026-12-26T15:45:00+01:00",
-      "stop": "2026-12-26T16:45:00+01:00",
-      "title": "Viva Tondelli - Uno Scrittore Delle Nostre Parti"
-    },
-    {
-      "start": "2026-12-26T16:45:00+01:00",
-      "stop": "2026-12-26T17:15:00+01:00",
-      "title": "Gli immortali: Artisti per sempre"
-    },
-    {
-      "start": "2026-12-26T17:15:00+01:00",
-      "stop": "2026-12-26T17:50:00+01:00",
-      "title": "Gli immortali: Artisti per sempre"
-    },
-    {
-      "start": "2026-12-26T17:50:00+01:00",
-      "stop": "2026-12-26T19:15:00+01:00",
-      "title": "Umberto Eco: La biblioteca del mondo"
-    },
-    {
-      "start": "2026-12-26T19:15:00+01:00",
-      "stop": "2026-12-26T20:25:00+01:00",
-      "title": "Cremonini: Amateur Forever"
-    },
-    {
       "start": "2026-12-26T20:25:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
       "title": "33 giri Italian masters"
@@ -2741,41 +2531,6 @@
     }
   ],
   "Sky.Documentaries.it": [
-    {
-      "start": "2026-12-26T15:20:00+01:00",
-      "stop": "2026-12-26T15:45:00+01:00",
-      "title": "Gli anni 90"
-    },
-    {
-      "start": "2026-12-26T15:45:00+01:00",
-      "stop": "2026-12-26T16:15:00+01:00",
-      "title": "Gli anni 90"
-    },
-    {
-      "start": "2026-12-26T16:15:00+01:00",
-      "stop": "2026-12-26T16:40:00+01:00",
-      "title": "Gli anni 90"
-    },
-    {
-      "start": "2026-12-26T16:40:00+01:00",
-      "stop": "2026-12-26T17:40:00+01:00",
-      "title": "Marilyn: C'era una volta Hollywood"
-    },
-    {
-      "start": "2026-12-26T17:40:00+01:00",
-      "stop": "2026-12-26T18:40:00+01:00",
-      "title": "Marilyn: C'era una volta Hollywood"
-    },
-    {
-      "start": "2026-12-26T18:40:00+01:00",
-      "stop": "2026-12-26T19:45:00+01:00",
-      "title": "Marilyn: C'era una volta Hollywood"
-    },
-    {
-      "start": "2026-12-26T19:45:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "Surviving Earth"
-    },
     {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
@@ -3104,41 +2859,6 @@
   ],
   "Sky.Documentaries.+1.it": [
     {
-      "start": "2026-12-26T15:20:00+01:00",
-      "stop": "2026-12-26T16:20:00+01:00",
-      "title": "I segreti della guerra fredda"
-    },
-    {
-      "start": "2026-12-26T16:20:00+01:00",
-      "stop": "2026-12-26T16:45:00+01:00",
-      "title": "Gli anni 90"
-    },
-    {
-      "start": "2026-12-26T16:45:00+01:00",
-      "stop": "2026-12-26T17:15:00+01:00",
-      "title": "Gli anni 90"
-    },
-    {
-      "start": "2026-12-26T17:15:00+01:00",
-      "stop": "2026-12-26T17:40:00+01:00",
-      "title": "Gli anni 90"
-    },
-    {
-      "start": "2026-12-26T17:40:00+01:00",
-      "stop": "2026-12-26T18:40:00+01:00",
-      "title": "Marilyn: C'era una volta Hollywood"
-    },
-    {
-      "start": "2026-12-26T18:40:00+01:00",
-      "stop": "2026-12-26T19:40:00+01:00",
-      "title": "Marilyn: C'era una volta Hollywood"
-    },
-    {
-      "start": "2026-12-26T19:40:00+01:00",
-      "stop": "2026-12-26T20:45:00+01:00",
-      "title": "Marilyn: C'era una volta Hollywood"
-    },
-    {
       "start": "2026-12-26T20:45:00+01:00",
       "stop": "2026-12-26T21:30:00+01:00",
       "title": "Surviving Earth"
@@ -3465,31 +3185,6 @@
     }
   ],
   "Sky.Nature.it": [
-    {
-      "start": "2026-12-26T15:40:00+01:00",
-      "stop": "2026-12-26T16:40:00+01:00",
-      "title": "Cina - Antico regno animale"
-    },
-    {
-      "start": "2026-12-26T16:40:00+01:00",
-      "stop": "2026-12-26T17:40:00+01:00",
-      "title": "Cina - Antico regno animale"
-    },
-    {
-      "start": "2026-12-26T17:40:00+01:00",
-      "stop": "2026-12-26T18:40:00+01:00",
-      "title": "Cina - Antico regno animale"
-    },
-    {
-      "start": "2026-12-26T18:40:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "Trekking estremi"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T20:15:00+01:00",
-      "title": "Trekking estremi"
-    },
     {
       "start": "2026-12-26T20:15:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
@@ -3818,26 +3513,6 @@
   ],
   "TV8.HD.it": [
     {
-      "start": "2026-12-26T15:35:00+01:00",
-      "stop": "2026-12-26T17:20:00+01:00",
-      "title": "Quel piccolo grande miracolo di Natale"
-    },
-    {
-      "start": "2026-12-26T17:20:00+01:00",
-      "stop": "2026-12-26T19:05:00+01:00",
-      "title": "Un Natale a colori"
-    },
-    {
-      "start": "2026-12-26T19:05:00+01:00",
-      "stop": "2026-12-26T19:10:00+01:00",
-      "title": "Foodish"
-    },
-    {
-      "start": "2026-12-26T19:10:00+01:00",
-      "stop": "2026-12-26T20:15:00+01:00",
-      "title": "Foodish"
-    },
-    {
       "start": "2026-12-26T20:15:00+01:00",
       "stop": "2026-12-26T21:40:00+01:00",
       "title": "Alessandro Borghese - 4 Ristoranti"
@@ -4129,46 +3804,6 @@
     }
   ],
   "Comedy.Central.it": [
-    {
-      "start": "2026-12-26T15:40:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Most Ridiculous"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:25:00+01:00",
-      "title": "Most Ridiculous"
-    },
-    {
-      "start": "2026-12-26T16:25:00+01:00",
-      "stop": "2026-12-26T16:50:00+01:00",
-      "title": "Most Ridiculous"
-    },
-    {
-      "start": "2026-12-26T16:50:00+01:00",
-      "stop": "2026-12-26T17:15:00+01:00",
-      "title": "Most Ridiculous"
-    },
-    {
-      "start": "2026-12-26T17:15:00+01:00",
-      "stop": "2026-12-26T19:10:00+01:00",
-      "title": "Maurizio Battista: Qualcosa non mi quadra"
-    },
-    {
-      "start": "2026-12-26T19:10:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Comedy Central Presents"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:25:00+01:00",
-      "title": "The Exes"
-    },
-    {
-      "start": "2026-12-26T20:25:00+01:00",
-      "stop": "2026-12-26T20:50:00+01:00",
-      "title": "The Exes"
-    },
     {
       "start": "2026-12-26T20:50:00+01:00",
       "stop": "2026-12-26T21:10:00+01:00",
@@ -4797,41 +4432,6 @@
   ],
   "MTV.HD.it": [
     {
-      "start": "2026-12-26T15:20:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Catfish: False Identita'"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:45:00+01:00",
-      "title": "Catfish: False Identita'"
-    },
-    {
-      "start": "2026-12-26T16:45:00+01:00",
-      "stop": "2026-12-26T17:30:00+01:00",
-      "title": "Catfish: False Identita'"
-    },
-    {
-      "start": "2026-12-26T17:30:00+01:00",
-      "stop": "2026-12-26T18:15:00+01:00",
-      "title": "Catfish: False Identita'"
-    },
-    {
-      "start": "2026-12-26T18:15:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Catfish: False Identita'"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:45:00+01:00",
-      "title": "Catfish: False Identita'"
-    },
-    {
-      "start": "2026-12-26T19:45:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "Catfish: False Identita'"
-    },
-    {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
       "title": "Catfish: False Identita'"
@@ -5248,56 +4848,6 @@
     }
   ],
   "Gambero.Rosso.HD.it": [
-    {
-      "start": "2026-12-26T15:30:00+01:00",
-      "stop": "2026-12-26T16:05:00+01:00",
-      "title": "Oltre il mare: il mio viaggio in Toscana"
-    },
-    {
-      "start": "2026-12-26T16:05:00+01:00",
-      "stop": "2026-12-26T16:35:00+01:00",
-      "title": "Cheese Hunters"
-    },
-    {
-      "start": "2026-12-26T16:35:00+01:00",
-      "stop": "2026-12-26T17:05:00+01:00",
-      "title": "AB...Cheese"
-    },
-    {
-      "start": "2026-12-26T17:05:00+01:00",
-      "stop": "2026-12-26T17:35:00+01:00",
-      "title": "L'appartam3nto - Stag. 3 Ep. 10 - Brunch"
-    },
-    {
-      "start": "2026-12-26T17:35:00+01:00",
-      "stop": "2026-12-26T18:05:00+01:00",
-      "title": "La sfida circolare - Stag. 1 Ep. 10 - Anguilla"
-    },
-    {
-      "start": "2026-12-26T18:05:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Le grandi famiglie del vino"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T19:05:00+01:00",
-      "title": "Con le mani in pasta"
-    },
-    {
-      "start": "2026-12-26T19:05:00+01:00",
-      "stop": "2026-12-26T19:35:00+01:00",
-      "title": "Giorgione Natale e quale"
-    },
-    {
-      "start": "2026-12-26T19:35:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Cosi' lontani cosi' vicini"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "Questa terra e' la mia terra"
-    },
     {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -5906,31 +5456,6 @@
   ],
   "Classica.HD.it": [
     {
-      "start": "2026-12-26T13:50:00+01:00",
-      "stop": "2026-12-26T15:55:00+01:00",
-      "title": "C.Wheeldon - Il racconto d'inverno"
-    },
-    {
-      "start": "2026-12-26T15:55:00+01:00",
-      "stop": "2026-12-26T17:50:00+01:00",
-      "title": "Cajkovskij - Iolanta"
-    },
-    {
-      "start": "2026-12-26T17:50:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Mestiere Teatro: Serena Gamberoni"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T19:40:00+01:00",
-      "title": "Giovanni Gavazzeni racconta..."
-    },
-    {
-      "start": "2026-12-26T19:40:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "Bach - Oratorio di Natale (V e VI parte)"
-    },
-    {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T21:20:00+01:00",
       "title": "Almanacco di Bellezza"
@@ -6172,36 +5697,6 @@
     }
   ],
   "cielo.it": [
-    {
-      "start": "2026-12-26T14:00:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Now you see me - I maghi del crimine"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:55:00+01:00",
-      "title": "Cucine da incubo"
-    },
-    {
-      "start": "2026-12-26T16:55:00+01:00",
-      "stop": "2026-12-26T17:55:00+01:00",
-      "title": "Cucine da incubo"
-    },
-    {
-      "start": "2026-12-26T17:55:00+01:00",
-      "stop": "2026-12-26T18:55:00+01:00",
-      "title": "Cucine da incubo"
-    },
-    {
-      "start": "2026-12-26T18:55:00+01:00",
-      "stop": "2026-12-26T19:40:00+01:00",
-      "title": "Cucine da incubo"
-    },
-    {
-      "start": "2026-12-26T19:40:00+01:00",
-      "stop": "2026-12-26T20:25:00+01:00",
-      "title": "Airport Security: Madrid"
-    },
     {
       "start": "2026-12-26T20:25:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
@@ -6560,16 +6055,6 @@
   ],
   "Sky.Cinema.Uno.it": [
     {
-      "start": "2026-12-26T14:55:00+01:00",
-      "stop": "2026-12-26T17:10:00+01:00",
-      "title": "Michael"
-    },
-    {
-      "start": "2026-12-26T17:10:00+01:00",
-      "stop": "2026-12-26T18:50:00+01:00",
-      "title": "I delitti del Barlume: In altissimo mare"
-    },
-    {
       "start": "2026-12-26T18:50:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
       "title": "Robin Hood principe dei ladri"
@@ -6727,21 +6212,6 @@
   ],
   "Sky.Cinema.Uno.+24.it": [
     {
-      "start": "2026-12-26T13:50:00+01:00",
-      "stop": "2026-12-26T15:45:00+01:00",
-      "title": "The Plane"
-    },
-    {
-      "start": "2026-12-26T15:45:00+01:00",
-      "stop": "2026-12-26T17:40:00+01:00",
-      "title": "Il diavolo veste Prada"
-    },
-    {
-      "start": "2026-12-26T17:40:00+01:00",
-      "stop": "2026-12-26T19:25:00+01:00",
-      "title": "Attacco al potere 2"
-    },
-    {
       "start": "2026-12-26T19:25:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
       "title": "Tutti tranne te"
@@ -6894,16 +6364,6 @@
   ],
   "Sky.Cinema.Due.it": [
     {
-      "start": "2026-12-26T13:20:00+01:00",
-      "stop": "2026-12-26T15:50:00+01:00",
-      "title": "L'ultimo Samurai"
-    },
-    {
-      "start": "2026-12-26T15:50:00+01:00",
-      "stop": "2026-12-26T19:05:00+01:00",
-      "title": "Titanic"
-    },
-    {
       "start": "2026-12-26T19:05:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
       "title": "Challengers"
@@ -7050,16 +6510,6 @@
     }
   ],
   "Sky.Cinema.Collection.it": [
-    {
-      "start": "2026-12-26T13:10:00+01:00",
-      "stop": "2026-12-26T17:35:00+01:00",
-      "title": "L'amore non va in vacanza"
-    },
-    {
-      "start": "2026-12-26T17:35:00+01:00",
-      "stop": "2026-12-26T19:25:00+01:00",
-      "title": "Willy Wonka e la fabbrica di cioccolato"
-    },
     {
       "start": "2026-12-26T19:25:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
@@ -7237,16 +6687,6 @@
     }
   ],
   "Sky.Cinema.Family.it": [
-    {
-      "start": "2026-12-26T15:10:00+01:00",
-      "stop": "2026-12-26T17:05:00+01:00",
-      "title": "E.T. L'extra-terrestre"
-    },
-    {
-      "start": "2026-12-26T17:05:00+01:00",
-      "stop": "2026-12-26T19:05:00+01:00",
-      "title": "Ender's Game"
-    },
     {
       "start": "2026-12-26T19:05:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -7430,16 +6870,6 @@
   ],
   "Sky.Cinema.Action.it": [
     {
-      "start": "2026-12-26T15:15:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Salt"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T19:05:00+01:00",
-      "title": "Anna"
-    },
-    {
       "start": "2026-12-26T19:05:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
       "title": "The Equalizer 3 - Senza tregua"
@@ -7596,16 +7026,6 @@
     }
   ],
   "Sky.Cinema.Suspense.it": [
-    {
-      "start": "2026-12-26T14:25:00+01:00",
-      "stop": "2026-12-26T16:15:00+01:00",
-      "title": "Firewall - Accesso negato"
-    },
-    {
-      "start": "2026-12-26T16:15:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Cena con delitto - Knives Out"
-    },
     {
       "start": "2026-12-26T18:30:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -7769,16 +7189,6 @@
   ],
   "Sky.Cinema.Romance.it": [
     {
-      "start": "2026-12-26T15:10:00+01:00",
-      "stop": "2026-12-26T16:55:00+01:00",
-      "title": "Prendiamoci una pausa"
-    },
-    {
-      "start": "2026-12-26T16:55:00+01:00",
-      "stop": "2026-12-26T18:40:00+01:00",
-      "title": "La casa sul lago del tempo"
-    },
-    {
       "start": "2026-12-26T18:40:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
       "title": "Song Sung Blue - Una melodia d'amore"
@@ -7926,16 +7336,6 @@
   ],
   "Sky.Cinema.Drama.it": [
     {
-      "start": "2026-12-26T14:25:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "Il maestro"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "A.I. - Intelligenza Artificiale"
-    },
-    {
       "start": "2026-12-26T19:00:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
       "title": "The Impossible"
@@ -8082,16 +7482,6 @@
     }
   ],
   "Sky.Cinema.Comedy.it": [
-    {
-      "start": "2026-12-26T15:30:00+01:00",
-      "stop": "2026-12-26T17:25:00+01:00",
-      "title": "Cosi' e' la vita"
-    },
-    {
-      "start": "2026-12-26T17:25:00+01:00",
-      "stop": "2026-12-26T19:15:00+01:00",
-      "title": "Tre uomini e una gamba"
-    },
     {
       "start": "2026-12-26T19:15:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -8269,31 +7659,6 @@
     }
   ],
   "Sky.Sport.Uno.it": [
-    {
-      "start": "2026-12-26T15:40:00+01:00",
-      "stop": "2026-12-26T15:55:00+01:00",
-      "title": "Programmazione non disponibile"
-    },
-    {
-      "start": "2026-12-26T15:55:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "17ga Diretta Gol"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:35:00+01:00",
-      "title": "Liverpool, Football and Music"
-    },
-    {
-      "start": "2026-12-26T18:35:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "Storie di Natale"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T19:50:00+01:00",
-      "title": "Prepartita"
-    },
     {
       "start": "2026-12-26T19:50:00+01:00",
       "stop": "2026-12-26T22:00:00+01:00",
@@ -8662,36 +8027,6 @@
   ],
   "Sky.Sport.Calcio.it": [
     {
-      "start": "2026-12-26T15:30:00+01:00",
-      "stop": "2026-12-26T15:55:00+01:00",
-      "title": "Liverpool, Football and Music"
-    },
-    {
-      "start": "2026-12-26T15:55:00+01:00",
-      "stop": "2026-12-26T17:55:00+01:00",
-      "title": "Tottenham - Bournemouth"
-    },
-    {
-      "start": "2026-12-26T17:55:00+01:00",
-      "stop": "2026-12-26T18:10:00+01:00",
-      "title": "Claudio Marchisio"
-    },
-    {
-      "start": "2026-12-26T18:10:00+01:00",
-      "stop": "2026-12-26T18:25:00+01:00",
-      "title": "Programmazione non disponibile"
-    },
-    {
-      "start": "2026-12-26T18:25:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "Hull City - Liverpool"
-    },
-    {
-      "start": "2026-12-26T20:30:00+01:00",
-      "stop": "2026-12-26T20:55:00+01:00",
-      "title": "Liverpool, Football and Music"
-    },
-    {
       "start": "2026-12-26T20:55:00+01:00",
       "stop": "2026-12-26T23:00:00+01:00",
       "title": "Newcastle - Manchester City"
@@ -8954,26 +8289,6 @@
   ],
   "Sky.Sport.Tennis.it": [
     {
-      "start": "2026-12-26T12:30:00+01:00",
-      "stop": "2026-12-26T16:45:00+01:00",
-      "title": "Sinner - Zverev Finale Singolare Maschile"
-    },
-    {
-      "start": "2026-12-26T16:45:00+01:00",
-      "stop": "2026-12-26T19:40:00+01:00",
-      "title": "Sinner - Fritz"
-    },
-    {
-      "start": "2026-12-26T19:40:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Top 20 Colpi 2026 21/12/2026"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:55:00+01:00",
-      "title": "Aces: I numeri 1 del tennis"
-    },
-    {
       "start": "2026-12-26T20:55:00+01:00",
       "stop": "2026-12-26T21:55:00+01:00",
       "title": "Aces: I numeri 1 del tennis"
@@ -9166,31 +8481,6 @@
   ],
   "Sky.Sport.Golf.it": [
     {
-      "start": "2026-12-26T13:25:00+01:00",
-      "stop": "2026-12-26T16:20:00+01:00",
-      "title": "Alfred Dunhill Links Championship: Giorno 4"
-    },
-    {
-      "start": "2026-12-26T16:20:00+01:00",
-      "stop": "2026-12-26T16:50:00+01:00",
-      "title": "Alps Tour Grand Final 2026"
-    },
-    {
-      "start": "2026-12-26T16:50:00+01:00",
-      "stop": "2026-12-26T19:55:00+01:00",
-      "title": "Rolex Grand Final: Giorno 4"
-    },
-    {
-      "start": "2026-12-26T19:55:00+01:00",
-      "stop": "2026-12-26T20:25:00+01:00",
-      "title": "Speciale Golf European Buccellati..."
-    },
-    {
-      "start": "2026-12-26T20:25:00+01:00",
-      "stop": "2026-12-26T20:45:00+01:00",
-      "title": "Mauritius Open"
-    },
-    {
       "start": "2026-12-26T20:45:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
       "title": "Nedbank Golf Challenge"
@@ -9317,46 +8607,6 @@
     }
   ],
   "Sky.Sport.F1.it": [
-    {
-      "start": "2026-12-26T15:00:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "GP Azerbaijan: Gara"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:45:00+01:00",
-      "title": "Inside The Team"
-    },
-    {
-      "start": "2026-12-26T16:45:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Kampione: L'intervista"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "GP San Paolo: Gara"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Kimi Antonelli - From Here: Imola"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:25:00+01:00",
-      "title": "Le origini"
-    },
-    {
-      "start": "2026-12-26T19:25:00+01:00",
-      "stop": "2026-12-26T19:55:00+01:00",
-      "title": "Rookie"
-    },
-    {
-      "start": "2026-12-26T19:55:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "Kampione"
-    },
     {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
@@ -9754,41 +9004,6 @@
     }
   ],
   "Sky.Sport.MotoGP.it": [
-    {
-      "start": "2026-12-26T14:55:00+01:00",
-      "stop": "2026-12-26T16:40:00+01:00",
-      "title": "1a Giornata"
-    },
-    {
-      "start": "2026-12-26T16:40:00+01:00",
-      "stop": "2026-12-26T17:10:00+01:00",
-      "title": "Un anno di MotoGP"
-    },
-    {
-      "start": "2026-12-26T17:10:00+01:00",
-      "stop": "2026-12-26T17:55:00+01:00",
-      "title": "Marquez 10"
-    },
-    {
-      "start": "2026-12-26T17:55:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Vado Al Maximo"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Americana"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "Pregara e Sprint"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "La gara"
-    },
     {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -10197,36 +9412,6 @@
   ],
   "Sky.Sport.NBA.it": [
     {
-      "start": "2026-12-26T14:00:00+01:00",
-      "stop": "2026-12-26T15:55:00+01:00",
-      "title": "Los Angeles Lakers - Philadelphia 76ers"
-    },
-    {
-      "start": "2026-12-26T15:55:00+01:00",
-      "stop": "2026-12-26T16:25:00+01:00",
-      "title": "Ep.10"
-    },
-    {
-      "start": "2026-12-26T16:25:00+01:00",
-      "stop": "2026-12-26T18:20:00+01:00",
-      "title": "Minnesota Timberwolves - Oklahoma City Thunder"
-    },
-    {
-      "start": "2026-12-26T18:20:00+01:00",
-      "stop": "2026-12-26T18:40:00+01:00",
-      "title": "Oltre La Maglia: 100 Anni Di Virtus Bologna"
-    },
-    {
-      "start": "2026-12-26T18:40:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "Più di una promessa - Il viaggio Di Luigi Suigo"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T19:50:00+01:00",
-      "title": "Prepartita"
-    },
-    {
       "start": "2026-12-26T19:50:00+01:00",
       "stop": "2026-12-26T22:00:00+01:00",
       "title": "Virtus Bologna - Derthona Basket"
@@ -10473,46 +9658,6 @@
     }
   ],
   "Sky.Sport.Max.it": [
-    {
-      "start": "2026-12-26T14:10:00+01:00",
-      "stop": "2026-12-26T16:10:00+01:00",
-      "title": "Giampiero Boniperti: L'unica cosa che conta"
-    },
-    {
-      "start": "2026-12-26T16:10:00+01:00",
-      "stop": "2026-12-26T17:05:00+01:00",
-      "title": "Storie di Natale"
-    },
-    {
-      "start": "2026-12-26T17:05:00+01:00",
-      "stop": "2026-12-26T18:05:00+01:00",
-      "title": "Speciale Natale"
-    },
-    {
-      "start": "2026-12-26T18:05:00+01:00",
-      "stop": "2026-12-26T18:25:00+01:00",
-      "title": "Toyota: a casa dei Campioni del Mondo Rally"
-    },
-    {
-      "start": "2026-12-26T18:25:00+01:00",
-      "stop": "2026-12-26T18:50:00+01:00",
-      "title": "Speciale Il 2026 Atletica Leggera"
-    },
-    {
-      "start": "2026-12-26T18:50:00+01:00",
-      "stop": "2026-12-26T19:20:00+01:00",
-      "title": "Ian Thorpe - Stile Libero"
-    },
-    {
-      "start": "2026-12-26T19:20:00+01:00",
-      "stop": "2026-12-26T19:40:00+01:00",
-      "title": "Ep.9"
-    },
-    {
-      "start": "2026-12-26T19:40:00+01:00",
-      "stop": "2026-12-26T20:35:00+01:00",
-      "title": "Speciali Boat Show - Speciale Natale"
-    },
     {
       "start": "2026-12-26T20:35:00+01:00",
       "stop": "2026-12-26T21:45:00+01:00",
@@ -10846,61 +9991,6 @@
   ],
   "Sky.Sport.Arena.it": [
     {
-      "start": "2026-12-26T15:35:00+01:00",
-      "stop": "2026-12-26T15:55:00+01:00",
-      "title": "Larissa, Una Stagione Da..."
-    },
-    {
-      "start": "2026-12-26T15:55:00+01:00",
-      "stop": "2026-12-26T16:10:00+01:00",
-      "title": "Gimbo, Il Campione Di Tutto"
-    },
-    {
-      "start": "2026-12-26T16:10:00+01:00",
-      "stop": "2026-12-26T16:25:00+01:00",
-      "title": "Pogi Is Back"
-    },
-    {
-      "start": "2026-12-26T16:25:00+01:00",
-      "stop": "2026-12-26T16:55:00+01:00",
-      "title": "Nicolo' Martinenghi, Oltre L'oro..."
-    },
-    {
-      "start": "2026-12-26T16:55:00+01:00",
-      "stop": "2026-12-26T17:10:00+01:00",
-      "title": "Simona Quadarella, La Forza Dell'acqua"
-    },
-    {
-      "start": "2026-12-26T17:10:00+01:00",
-      "stop": "2026-12-26T17:25:00+01:00",
-      "title": "Chiara Pellacani: Un Tuffo Nella Storia"
-    },
-    {
-      "start": "2026-12-26T17:25:00+01:00",
-      "stop": "2026-12-26T17:40:00+01:00",
-      "title": "Ep.9"
-    },
-    {
-      "start": "2026-12-26T17:40:00+01:00",
-      "stop": "2026-12-26T18:10:00+01:00",
-      "title": "Ian Thorpe - Stile Libero"
-    },
-    {
-      "start": "2026-12-26T18:10:00+01:00",
-      "stop": "2026-12-26T19:10:00+01:00",
-      "title": "Speciali Boat Show - Speciale Natale"
-    },
-    {
-      "start": "2026-12-26T19:10:00+01:00",
-      "stop": "2026-12-26T20:10:00+01:00",
-      "title": "Speciale Natale"
-    },
-    {
-      "start": "2026-12-26T20:10:00+01:00",
-      "stop": "2026-12-26T20:55:00+01:00",
-      "title": "Mascalzone Latino 26/12/2026"
-    },
-    {
       "start": "2026-12-26T20:55:00+01:00",
       "stop": "2026-12-26T22:50:00+01:00",
       "title": "Los Angeles Lakers - Philadelphia 76ers"
@@ -11207,31 +10297,6 @@
     }
   ],
   "Sky.Adventure.it": [
-    {
-      "start": "2026-12-26T13:20:00+01:00",
-      "stop": "2026-12-26T15:45:00+01:00",
-      "title": "Lego Masters Australia: Natale"
-    },
-    {
-      "start": "2026-12-26T15:45:00+01:00",
-      "stop": "2026-12-26T16:55:00+01:00",
-      "title": "Sud America: Terre estreme"
-    },
-    {
-      "start": "2026-12-26T16:55:00+01:00",
-      "stop": "2026-12-26T17:55:00+01:00",
-      "title": "Sud America: Terre estreme"
-    },
-    {
-      "start": "2026-12-26T17:55:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Scandinavia: Frontiera Artica"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T20:10:00+01:00",
-      "title": "Scandinavia: Frontiera Artica"
-    },
     {
       "start": "2026-12-26T20:10:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
@@ -11625,36 +10690,6 @@
   ],
   "Sky.Sport.Mix.it": [
     {
-      "start": "2026-12-26T15:00:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Buffa&Tortu Ricordano Livio Berruti"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Zebre - Benetton Rugby"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Il Toro Di Mondonico"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T18:45:00+01:00",
-      "title": "Chiara Pellacani"
-    },
-    {
-      "start": "2026-12-26T18:45:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Ep.32"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Lippi"
-    },
-    {
       "start": "2026-12-26T20:00:00+01:00",
       "stop": "2026-12-26T22:15:00+01:00",
       "title": "Dunshanbe 2a Giornata"
@@ -11876,26 +10911,6 @@
     }
   ],
   "Sky.Sport.Legend.it": [
-    {
-      "start": "2026-12-26T14:45:00+01:00",
-      "stop": "2026-12-26T17:30:00+01:00",
-      "title": "Volley Femminile Cev Champions League 2020/2021 - Stag. -3 - Conegliano - Istanbul. Finale"
-    },
-    {
-      "start": "2026-12-26T17:30:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Ayrton Senna: La leggenda"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T20:15:00+01:00",
-      "title": "Inter - Lazio 1998"
-    },
-    {
-      "start": "2026-12-26T20:15:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "Game, Set, Fabio. L'ultimo Wimbledon"
-    },
     {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T21:05:00+01:00",
@@ -12169,11 +11184,6 @@
   ],
   "SuperTennis.HD.it": [
     {
-      "start": "2026-12-26T12:00:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "News"
-    },
-    {
       "start": "2026-12-26T18:00:00+01:00",
       "stop": "2026-12-27T00:00:00+01:00",
       "title": "News"
@@ -12220,31 +11230,6 @@
     }
   ],
   "Sky.Sport.4K.it": [
-    {
-      "start": "2026-12-26T15:25:00+01:00",
-      "stop": "2026-12-26T15:55:00+01:00",
-      "title": "Borussia Dortmund - Inter"
-    },
-    {
-      "start": "2026-12-26T15:55:00+01:00",
-      "stop": "2026-12-26T17:55:00+01:00",
-      "title": "Tottenham - Bournemouth"
-    },
-    {
-      "start": "2026-12-26T17:55:00+01:00",
-      "stop": "2026-12-26T18:25:00+01:00",
-      "title": "Napoli - Club Bruges"
-    },
-    {
-      "start": "2026-12-26T18:25:00+01:00",
-      "stop": "2026-12-26T20:25:00+01:00",
-      "title": "Hull City - Liverpool"
-    },
-    {
-      "start": "2026-12-26T20:25:00+01:00",
-      "stop": "2026-12-26T20:55:00+01:00",
-      "title": "Hapoel Beer Sheva - Juventus"
-    },
     {
       "start": "2026-12-26T20:55:00+01:00",
       "stop": "2026-12-26T23:00:00+01:00",
@@ -12413,11 +11398,6 @@
   ],
   "EQUtv.it": [
     {
-      "start": "2026-12-26T13:15:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Diretta Corse"
-    },
-    {
       "start": "2026-12-26T19:00:00+01:00",
       "stop": "2026-12-27T00:30:00+01:00",
       "title": "Race Play"
@@ -12484,41 +11464,6 @@
     }
   ],
   "Horse.TV.HD.it": [
-    {
-      "start": "2026-12-26T15:00:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Rixforder High Goal Cup 2020"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "The Polo Show 2020 2021"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "CHIO Aachen 2019"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Knokke Hippique Highlights 2019"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Event Rider Masters 2019"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Horse Academy Pro 1"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "FEI Equestrian World 1"
-    },
     {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -12927,46 +11872,6 @@
   ],
   "ACI.Sport.Tv.it": [
     {
-      "start": "2026-12-26T15:42:30+01:00",
-      "stop": "2026-12-26T15:55:05+01:00",
-      "title": "Un anno di motorsport italiano"
-    },
-    {
-      "start": "2026-12-26T15:55:05+01:00",
-      "stop": "2026-12-26T16:19:17+01:00",
-      "title": "Ruote nella Storia"
-    },
-    {
-      "start": "2026-12-26T16:19:17+01:00",
-      "stop": "2026-12-26T16:29:52+01:00",
-      "title": "Speciale Stage Karting 2026"
-    },
-    {
-      "start": "2026-12-26T16:29:52+01:00",
-      "stop": "2026-12-26T16:48:25+01:00",
-      "title": "Inside ACI Racing Weekend (Finale)"
-    },
-    {
-      "start": "2026-12-26T16:48:25+01:00",
-      "stop": "2026-12-26T18:06:40+01:00",
-      "title": "GT Cup - Monza - G1"
-    },
-    {
-      "start": "2026-12-26T18:06:40+01:00",
-      "stop": "2026-12-26T18:38:50+01:00",
-      "title": "Revival ACi Sport since 2012"
-    },
-    {
-      "start": "2026-12-26T18:38:50+01:00",
-      "stop": "2026-12-26T19:18:56+01:00",
-      "title": "CIAR - Rallye Sanremo - SS11"
-    },
-    {
-      "start": "2026-12-26T19:18:56+01:00",
-      "stop": "2026-12-26T20:40:18+01:00",
-      "title": "GT Cup - Monza - G2"
-    },
-    {
       "start": "2026-12-26T20:40:18+01:00",
       "stop": "2026-12-26T23:45:26+01:00",
       "title": "CI Esport Hyper GT - Le Mans"
@@ -13178,16 +12083,6 @@
     }
   ],
   "Milan.TV.it": [
-    {
-      "start": "2026-12-26T15:25:00+01:00",
-      "stop": "2026-12-26T17:10:00+01:00",
-      "title": "Ac Milan 2026/27"
-    },
-    {
-      "start": "2026-12-26T17:10:00+01:00",
-      "stop": "2026-12-26T18:55:00+01:00",
-      "title": "Ac Milan 2026/27"
-    },
     {
       "start": "2026-12-26T18:55:00+01:00",
       "stop": "2026-12-26T21:05:00+01:00",
@@ -13682,56 +12577,6 @@
     }
   ],
   "CACCIA.e.Pesca.it": [
-    {
-      "start": "2026-12-26T15:30:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "I vagabondi della pesca in apnea 5"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:10:00+01:00",
-      "title": "Esame di caccia 1"
-    },
-    {
-      "start": "2026-12-26T16:10:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "Esame di caccia 1"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Colombaccio 4 Seasons"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Parliamo di caccia: 2026, il bilancio"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "I signori delle rocce 2"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Cuore d'armaiolo"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "Nel regno della bestia nera 1"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T20:05:00+01:00",
-      "title": "La nostra Africa"
-    },
-    {
-      "start": "2026-12-26T20:05:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "Manuale di ricarica 2.0 1"
-    },
     {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T21:30:00+01:00",
@@ -14265,46 +13110,6 @@
   ],
   "Caccia.e.PESCA.it": [
     {
-      "start": "2026-12-26T15:30:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Mondo sommerso 1"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "Speciale Trout Area 1"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Bim Bum Bam"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:30:00+01:00",
-      "title": "Blue Sardinia 4 - Stag. 4 Ep. 3 - A pesca sui relitti. 2a parte"
-    },
-    {
-      "start": "2026-12-26T17:30:00+01:00",
-      "stop": "2026-12-26T18:05:00+01:00",
-      "title": "In mare dalla riva 2"
-    },
-    {
-      "start": "2026-12-26T18:05:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Lenze tese con Mauro Pitorri 2"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "Wild Fishing Expedition"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "Passione fiume 1"
-    },
-    {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
       "title": "Lombardia: acqua, cultura e sapori 1"
@@ -14792,31 +13597,6 @@
   ],
   "History.it": [
     {
-      "start": "2026-12-26T15:10:00+01:00",
-      "stop": "2026-12-26T16:20:00+01:00",
-      "title": "Sandro Pertini - Il Presidente degli italiani"
-    },
-    {
-      "start": "2026-12-26T16:20:00+01:00",
-      "stop": "2026-12-26T17:10:00+01:00",
-      "title": "Etiopia 1936"
-    },
-    {
-      "start": "2026-12-26T17:10:00+01:00",
-      "stop": "2026-12-26T18:45:00+01:00",
-      "title": "Hitler e Mussolini - Gli anni degli incontri"
-    },
-    {
-      "start": "2026-12-26T18:45:00+01:00",
-      "stop": "2026-12-26T19:35:00+01:00",
-      "title": "Affari al buio"
-    },
-    {
-      "start": "2026-12-26T19:35:00+01:00",
-      "stop": "2026-12-26T20:25:00+01:00",
-      "title": "Enigmi Alieni"
-    },
-    {
       "start": "2026-12-26T20:25:00+01:00",
       "stop": "2026-12-26T21:10:00+01:00",
       "title": "Speciale Natale"
@@ -15123,61 +13903,6 @@
     }
   ],
   "VALUE.24.TV.it": [
-    {
-      "start": "2026-12-26T15:41:36+01:00",
-      "stop": "2026-12-26T16:08:26+01:00",
-      "title": "Business Show"
-    },
-    {
-      "start": "2026-12-26T16:08:26+01:00",
-      "stop": "2026-12-26T16:29:12+01:00",
-      "title": "Carte in Tavola"
-    },
-    {
-      "start": "2026-12-26T16:29:12+01:00",
-      "stop": "2026-12-26T17:15:43+01:00",
-      "title": "The Skills Forum"
-    },
-    {
-      "start": "2026-12-26T17:15:43+01:00",
-      "stop": "2026-12-26T18:18:44+01:00",
-      "title": "The Skills Forum"
-    },
-    {
-      "start": "2026-12-26T18:18:44+01:00",
-      "stop": "2026-12-26T18:42:44+01:00",
-      "title": "Zeus"
-    },
-    {
-      "start": "2026-12-26T18:42:44+01:00",
-      "stop": "2026-12-26T19:00:57+01:00",
-      "title": "Carte in Tavola"
-    },
-    {
-      "start": "2026-12-26T19:00:57+01:00",
-      "stop": "2026-12-26T19:12:27+01:00",
-      "title": "Il Bivio"
-    },
-    {
-      "start": "2026-12-26T19:12:27+01:00",
-      "stop": "2026-12-26T19:20:05+01:00",
-      "title": "PMI STORIES"
-    },
-    {
-      "start": "2026-12-26T19:20:05+01:00",
-      "stop": "2026-12-26T19:40:52+01:00",
-      "title": "Carte in Tavola"
-    },
-    {
-      "start": "2026-12-26T19:40:52+01:00",
-      "stop": "2026-12-26T20:15:03+01:00",
-      "title": "Rinascimento Digitale"
-    },
-    {
-      "start": "2026-12-26T20:15:03+01:00",
-      "stop": "2026-12-26T20:42:22+01:00",
-      "title": "Speciale Salone del Risparmio"
-    },
     {
       "start": "2026-12-26T20:42:22+01:00",
       "stop": "2026-12-26T21:11:54+01:00",
@@ -16016,76 +14741,6 @@
   ],
   "Sky.TG24.it": [
     {
-      "start": "2026-12-26T15:30:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Drive Club"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "Sky TG25"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T16:50:00+01:00",
-      "title": "TG24 mezz'ora"
-    },
-    {
-      "start": "2026-12-26T16:50:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Sky Meteo24"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:30:00+01:00",
-      "title": "TG24 mezz'ora"
-    },
-    {
-      "start": "2026-12-26T17:30:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "TG24 mezz'ora"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:25:00+01:00",
-      "title": "TG24 mezz'ora"
-    },
-    {
-      "start": "2026-12-26T18:25:00+01:00",
-      "stop": "2026-12-26T18:55:00+01:00",
-      "title": "Manovra: domande e risposte"
-    },
-    {
-      "start": "2026-12-26T18:55:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "TG24 Preview"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "TG24 mezz'ora"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T19:55:00+01:00",
-      "title": "TG24 mezz'ora"
-    },
-    {
-      "start": "2026-12-26T19:55:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "TG24 Preview"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "Ore 20"
-    },
-    {
-      "start": "2026-12-26T20:30:00+01:00",
-      "stop": "2026-12-26T20:50:00+01:00",
-      "title": "Ore 20"
-    },
-    {
       "start": "2026-12-26T20:50:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
       "title": "Extra Time"
@@ -16788,21 +15443,6 @@
   ],
   "Class.CNBC.it": [
     {
-      "start": "2026-12-26T15:36:00+01:00",
-      "stop": "2026-12-26T16:19:00+01:00",
-      "title": "Missione Risparmio private banking"
-    },
-    {
-      "start": "2026-12-26T16:19:00+01:00",
-      "stop": "2026-12-26T17:45:00+01:00",
-      "title": "Outlook 2027 Webinar dei direttori"
-    },
-    {
-      "start": "2026-12-26T17:45:00+01:00",
-      "stop": "2026-12-26T17:56:00+01:00",
-      "title": "Visioni Made in Italy Simest"
-    },
-    {
       "start": "2026-12-26T17:56:00+01:00",
       "stop": "2026-12-26T21:29:00+01:00",
       "title": "Festival delle assicurazioni"
@@ -17249,71 +15889,6 @@
     }
   ],
   "TRM.h24.it": [
-    {
-      "start": "2026-12-26T15:30:00+01:00",
-      "stop": "2026-12-26T15:45:00+01:00",
-      "title": "TG"
-    },
-    {
-      "start": "2026-12-26T15:45:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Approfondimento"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "TG"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T17:30:00+01:00",
-      "title": "Focus"
-    },
-    {
-      "start": "2026-12-26T17:30:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Passi di speranza"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:15:00+01:00",
-      "title": "TG"
-    },
-    {
-      "start": "2026-12-26T18:15:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Approfondimento"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T18:45:00+01:00",
-      "title": "TG"
-    },
-    {
-      "start": "2026-12-26T18:45:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Approfondimento"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:15:00+01:00",
-      "title": "TG"
-    },
-    {
-      "start": "2026-12-26T19:15:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "Approfondimento"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T19:45:00+01:00",
-      "title": "TG"
-    },
-    {
-      "start": "2026-12-26T19:45:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Approfondimento"
-    },
     {
       "start": "2026-12-26T20:00:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -18072,46 +16647,6 @@
   ],
   "San.Marino.RTV.it": [
     {
-      "start": "2026-12-26T14:50:00+01:00",
-      "stop": "2026-12-26T16:55:00+01:00",
-      "title": "Arezzo - San Marino Academy"
-    },
-    {
-      "start": "2026-12-26T16:55:00+01:00",
-      "stop": "2026-12-26T17:20:00+01:00",
-      "title": "Bakugan"
-    },
-    {
-      "start": "2026-12-26T17:20:00+01:00",
-      "stop": "2026-12-26T17:45:00+01:00",
-      "title": "Stadium"
-    },
-    {
-      "start": "2026-12-26T17:45:00+01:00",
-      "stop": "2026-12-26T19:15:00+01:00",
-      "title": "Concorso Renata Tebaldi 2026"
-    },
-    {
-      "start": "2026-12-26T19:15:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "12 Minuti Con"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T19:45:00+01:00",
-      "title": "TG SAN MARINO"
-    },
-    {
-      "start": "2026-12-26T19:45:00+01:00",
-      "stop": "2026-12-26T19:50:00+01:00",
-      "title": "Meteo Rtv"
-    },
-    {
-      "start": "2026-12-26T19:50:00+01:00",
-      "stop": "2026-12-26T20:50:00+01:00",
-      "title": "Concerti di Natale IMS"
-    },
-    {
       "start": "2026-12-26T20:50:00+01:00",
       "stop": "2026-12-26T21:30:00+01:00",
       "title": "Soundwaves"
@@ -18413,121 +16948,6 @@
     }
   ],
   "Euronews.it": [
-    {
-      "start": "2026-12-26T15:35:00+01:00",
-      "stop": "2026-12-26T15:47:00+01:00",
-      "title": "News"
-    },
-    {
-      "start": "2026-12-26T15:47:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Made in europe"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:12:00+01:00",
-      "title": "5 Minutes"
-    },
-    {
-      "start": "2026-12-26T16:12:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "The Ring"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T16:35:00+01:00",
-      "title": "5 Minutes"
-    },
-    {
-      "start": "2026-12-26T16:35:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "The Ring"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:12:00+01:00",
-      "title": "5 Minutes"
-    },
-    {
-      "start": "2026-12-26T17:12:00+01:00",
-      "stop": "2026-12-26T17:30:00+01:00",
-      "title": "News"
-    },
-    {
-      "start": "2026-12-26T17:30:00+01:00",
-      "stop": "2026-12-26T17:35:00+01:00",
-      "title": "5 Minutes"
-    },
-    {
-      "start": "2026-12-26T17:35:00+01:00",
-      "stop": "2026-12-26T17:47:00+01:00",
-      "title": "News"
-    },
-    {
-      "start": "2026-12-26T17:47:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Made in europe"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:12:00+01:00",
-      "title": "5 Minutes"
-    },
-    {
-      "start": "2026-12-26T18:12:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "The Ring"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T18:35:00+01:00",
-      "title": "5 Minutes"
-    },
-    {
-      "start": "2026-12-26T18:35:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "The Ring"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:12:00+01:00",
-      "title": "5 Minutes"
-    },
-    {
-      "start": "2026-12-26T19:12:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "News"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T19:35:00+01:00",
-      "title": "5 Minutes"
-    },
-    {
-      "start": "2026-12-26T19:35:00+01:00",
-      "stop": "2026-12-26T19:47:00+01:00",
-      "title": "News"
-    },
-    {
-      "start": "2026-12-26T19:47:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Made in europe"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:12:00+01:00",
-      "title": "5 Minutes"
-    },
-    {
-      "start": "2026-12-26T20:12:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "The Ring"
-    },
-    {
-      "start": "2026-12-26T20:30:00+01:00",
-      "stop": "2026-12-26T20:35:00+01:00",
-      "title": "5 Minutes"
-    },
     {
       "start": "2026-12-26T20:35:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -19746,56 +18166,6 @@
   ],
   "Sky.News.it": [
     {
-      "start": "2026-12-26T15:30:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Sky News Today"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "Sky News Today"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Sky News Today"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:30:00+01:00",
-      "title": "Sky News Today"
-    },
-    {
-      "start": "2026-12-26T17:30:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Sky News Today"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "News Hour with Jonathan Samuels"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "News Hour with Jonathan Samuels"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "News Hour with Jonathan Samuels"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "News Hour with Jonathan Samuels"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "Sky News"
-    },
-    {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
       "title": "The Cathy Newman Show"
@@ -20258,21 +18628,6 @@
   ],
   "Fox.News.it": [
     {
-      "start": "2026-12-26T12:00:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Fox & Friends Weekend"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Host Mike Emanuel"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Host Rich Edson"
-    },
-    {
       "start": "2026-12-26T20:00:00+01:00",
       "stop": "2026-12-26T23:00:00+01:00",
       "title": "Host Paul Gigot"
@@ -20479,41 +18834,6 @@
     }
   ],
   "CNN.Intl..it": [
-    {
-      "start": "2026-12-26T15:00:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Smerconish"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "CNN Creators"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Inside Africa"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "The Amanpour Hour"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "World Sport"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Quest's World of Wonder"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Smerconish"
-    },
     {
       "start": "2026-12-26T20:00:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -20927,36 +19247,6 @@
   ],
   "Fox.Business.it": [
     {
-      "start": "2026-12-26T15:00:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Fox Business in Depth: Path to Prosperity"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "Power Players"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Barron's Round Table"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Kudlow Weekend"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Small Car Big Dreams"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Pace Car Racecar"
-    },
-    {
       "start": "2026-12-26T20:00:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
       "title": "Carlo Goes Full Monte"
@@ -21343,46 +19633,6 @@
     }
   ],
   "CNBC.HD.it": [
-    {
-      "start": "2026-12-26T15:00:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Abu Dhabi Desert Challenge"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "The Tech Download"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Leaders Playbook"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "American Greed"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Managing Middle East"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "CNBC Meets"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "Executive Decisions"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Leaders Playbook"
-    },
     {
       "start": "2026-12-26T20:00:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -21866,46 +20116,6 @@
   ],
   "Bloomberg.it": [
     {
-      "start": "2026-12-26T13:00:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Bloomberg This Weekend"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Bloomberg Wall Street Week"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:30:00+01:00",
-      "title": "The Mishal Husain Show"
-    },
-    {
-      "start": "2026-12-26T17:30:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "The David Rubenstein Show"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Bloomberg Next Africa"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Best of Bloomberg Women, Money..."
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "LEADERS with Francine Lacqua"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "The David Rubenstein Show"
-    },
-    {
       "start": "2026-12-26T20:00:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
       "title": "Post Credits"
@@ -22287,96 +20497,6 @@
     }
   ],
   "France.24.English.HD.it": [
-    {
-      "start": "2026-12-26T15:30:00+01:00",
-      "stop": "2026-12-26T15:46:00+01:00",
-      "title": "News"
-    },
-    {
-      "start": "2026-12-26T15:46:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "French Connections Plus"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:16:00+01:00",
-      "title": "News"
-    },
-    {
-      "start": "2026-12-26T16:16:00+01:00",
-      "stop": "2026-12-26T16:21:00+01:00",
-      "title": "Entre Nous"
-    },
-    {
-      "start": "2026-12-26T16:21:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "Focus"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T16:46:00+01:00",
-      "title": "News"
-    },
-    {
-      "start": "2026-12-26T16:46:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Arts24"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:16:00+01:00",
-      "title": "News"
-    },
-    {
-      "start": "2026-12-26T17:16:00+01:00",
-      "stop": "2026-12-26T17:30:00+01:00",
-      "title": "France In Focus"
-    },
-    {
-      "start": "2026-12-26T17:30:00+01:00",
-      "stop": "2026-12-26T17:45:00+01:00",
-      "title": "News"
-    },
-    {
-      "start": "2026-12-26T17:45:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Tete a tete"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "News"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "News"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:15:00+01:00",
-      "title": "News"
-    },
-    {
-      "start": "2026-12-26T19:15:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "Talking Europe"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T19:44:00+01:00",
-      "title": "News"
-    },
-    {
-      "start": "2026-12-26T19:44:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Talking Europe"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "News"
-    },
     {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -23560,46 +21680,6 @@
   ],
   "Al.Jazeera.Intl..HD.it": [
     {
-      "start": "2026-12-26T15:30:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "101 East"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Newshour"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:30:00+01:00",
-      "title": "News Live"
-    },
-    {
-      "start": "2026-12-26T17:30:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "People and Power"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "News Live"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Inside Story"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Newshour"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "News Live"
-    },
-    {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
       "title": "The Listening Post"
@@ -24036,86 +22116,6 @@
     }
   ],
   "NHK.World.TV.HD.it": [
-    {
-      "start": "2026-12-26T15:10:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Documentary 360"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:10:00+01:00",
-      "title": "NHK Newsline"
-    },
-    {
-      "start": "2026-12-26T16:10:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "J-Flicks"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:10:00+01:00",
-      "title": "NHK Newsline"
-    },
-    {
-      "start": "2026-12-26T17:10:00+01:00",
-      "stop": "2026-12-26T17:40:00+01:00",
-      "title": "Time and Tide"
-    },
-    {
-      "start": "2026-12-26T17:40:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "My Street Piano"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:10:00+01:00",
-      "title": "NHK Newsline"
-    },
-    {
-      "start": "2026-12-26T18:10:00+01:00",
-      "stop": "2026-12-26T18:40:00+01:00",
-      "title": "Design X Stories"
-    },
-    {
-      "start": "2026-12-26T18:40:00+01:00",
-      "stop": "2026-12-26T18:50:00+01:00",
-      "title": "Rockie and Her Friends"
-    },
-    {
-      "start": "2026-12-26T18:50:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Take Tech"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:10:00+01:00",
-      "title": "NHK Newsline"
-    },
-    {
-      "start": "2026-12-26T19:10:00+01:00",
-      "stop": "2026-12-26T19:55:00+01:00",
-      "title": "The Professionals"
-    },
-    {
-      "start": "2026-12-26T19:55:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "1/25: Men Who Wear Makeup Daily"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:10:00+01:00",
-      "title": "NHK Newsline"
-    },
-    {
-      "start": "2026-12-26T20:10:00+01:00",
-      "stop": "2026-12-26T20:25:00+01:00",
-      "title": "Bosai: Science That Can Save..."
-    },
-    {
-      "start": "2026-12-26T20:25:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "Design Museum Japan"
-    },
     {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -25138,86 +23138,6 @@
     }
   ],
   "France.24.Francais.HD.it": [
-    {
-      "start": "2026-12-26T15:40:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Legendes urbaines"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:10:00+01:00",
-      "title": "Autour du monde : le journal"
-    },
-    {
-      "start": "2026-12-26T16:10:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "Billet retour"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T16:40:00+01:00",
-      "title": "Autour du monde : le journal"
-    },
-    {
-      "start": "2026-12-26T16:40:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "C'est en France"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:15:00+01:00",
-      "title": "Autour du monde : le journal"
-    },
-    {
-      "start": "2026-12-26T17:15:00+01:00",
-      "stop": "2026-12-26T17:21:00+01:00",
-      "title": "#Pas2quartier"
-    },
-    {
-      "start": "2026-12-26T17:21:00+01:00",
-      "stop": "2026-12-26T17:30:00+01:00",
-      "title": "Les observateurs"
-    },
-    {
-      "start": "2026-12-26T17:30:00+01:00",
-      "stop": "2026-12-26T17:45:00+01:00",
-      "title": "Autour du monde : le journal"
-    },
-    {
-      "start": "2026-12-26T17:45:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "a l'affiche"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Autour du monde : le journal"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Autour du monde : le journal"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:15:00+01:00",
-      "title": "Autour du monde : le journal"
-    },
-    {
-      "start": "2026-12-26T19:15:00+01:00",
-      "stop": "2026-12-26T19:45:00+01:00",
-      "title": "Aux avant-postes"
-    },
-    {
-      "start": "2026-12-26T19:45:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "C'est en France"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "L'essentiel : le journal"
-    },
     {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -26305,126 +24225,6 @@
     }
   ],
   "DeAKids.it": [
-    {
-      "start": "2026-12-26T15:20:00+01:00",
-      "stop": "2026-12-26T15:50:00+01:00",
-      "title": "MegaGame - DinsiemE"
-    },
-    {
-      "start": "2026-12-26T15:50:00+01:00",
-      "stop": "2026-12-26T15:55:00+01:00",
-      "title": "Zig & Sharko"
-    },
-    {
-      "start": "2026-12-26T15:55:00+01:00",
-      "stop": "2026-12-26T16:05:00+01:00",
-      "title": "Zig & Sharko"
-    },
-    {
-      "start": "2026-12-26T16:05:00+01:00",
-      "stop": "2026-12-26T16:15:00+01:00",
-      "title": "Zig & Sharko"
-    },
-    {
-      "start": "2026-12-26T16:15:00+01:00",
-      "stop": "2026-12-26T16:25:00+01:00",
-      "title": "Zig & Sharko"
-    },
-    {
-      "start": "2026-12-26T16:25:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "Zig & Sharko"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T16:40:00+01:00",
-      "title": "Zig & Sharko"
-    },
-    {
-      "start": "2026-12-26T16:40:00+01:00",
-      "stop": "2026-12-26T16:55:00+01:00",
-      "title": "Ki & Hi - Nel Regno del Panda"
-    },
-    {
-      "start": "2026-12-26T16:55:00+01:00",
-      "stop": "2026-12-26T17:05:00+01:00",
-      "title": "Ki & Hi - Nel Regno del Panda"
-    },
-    {
-      "start": "2026-12-26T17:05:00+01:00",
-      "stop": "2026-12-26T17:20:00+01:00",
-      "title": "Ki & Hi - Nel Regno del Panda"
-    },
-    {
-      "start": "2026-12-26T17:20:00+01:00",
-      "stop": "2026-12-26T17:30:00+01:00",
-      "title": "Il Barbiere Pasticciere"
-    },
-    {
-      "start": "2026-12-26T17:30:00+01:00",
-      "stop": "2026-12-26T17:40:00+01:00",
-      "title": "Il Barbiere Pasticciere"
-    },
-    {
-      "start": "2026-12-26T17:40:00+01:00",
-      "stop": "2026-12-26T17:50:00+01:00",
-      "title": "Il Barbiere Pasticciere"
-    },
-    {
-      "start": "2026-12-26T17:50:00+01:00",
-      "stop": "2026-12-26T18:05:00+01:00",
-      "title": "Il Barbiere Pasticciere"
-    },
-    {
-      "start": "2026-12-26T18:05:00+01:00",
-      "stop": "2026-12-26T18:15:00+01:00",
-      "title": "Il Barbiere Pasticciere"
-    },
-    {
-      "start": "2026-12-26T18:15:00+01:00",
-      "stop": "2026-12-26T18:40:00+01:00",
-      "title": "MegaGame - DinsiemE"
-    },
-    {
-      "start": "2026-12-26T18:40:00+01:00",
-      "stop": "2026-12-26T18:50:00+01:00",
-      "title": "Max e Naoki"
-    },
-    {
-      "start": "2026-12-26T18:50:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Max e Naoki"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:10:00+01:00",
-      "title": "Max e Naoki"
-    },
-    {
-      "start": "2026-12-26T19:10:00+01:00",
-      "stop": "2026-12-26T19:20:00+01:00",
-      "title": "New School"
-    },
-    {
-      "start": "2026-12-26T19:20:00+01:00",
-      "stop": "2026-12-26T19:35:00+01:00",
-      "title": "New School"
-    },
-    {
-      "start": "2026-12-26T19:35:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Piccoli gialli"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:15:00+01:00",
-      "title": "Piccoli gialli"
-    },
-    {
-      "start": "2026-12-26T20:15:00+01:00",
-      "stop": "2026-12-26T20:45:00+01:00",
-      "title": "H2O - Just Add Water"
-    },
     {
       "start": "2026-12-26T20:45:00+01:00",
       "stop": "2026-12-26T21:10:00+01:00",
@@ -27568,76 +25368,6 @@
   ],
   "Nick.Jr.it": [
     {
-      "start": "2026-12-26T15:15:00+01:00",
-      "stop": "2026-12-26T15:45:00+01:00",
-      "title": "Blue's Clues & You"
-    },
-    {
-      "start": "2026-12-26T15:45:00+01:00",
-      "stop": "2026-12-26T16:10:00+01:00",
-      "title": "Santiago dei mari"
-    },
-    {
-      "start": "2026-12-26T16:10:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "Super Duper Coniglietti in Azione"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "DORA"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:35:00+01:00",
-      "title": "Magici Vet e Cuccioli Fantastici 1"
-    },
-    {
-      "start": "2026-12-26T17:35:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Barbapapa' - Una Grande Famiglia Felice!"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:20:00+01:00",
-      "title": "Rubble & Crew"
-    },
-    {
-      "start": "2026-12-26T18:20:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Rubble & Crew"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Paw Patrol"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:25:00+01:00",
-      "title": "Paw Patrol"
-    },
-    {
-      "start": "2026-12-26T19:25:00+01:00",
-      "stop": "2026-12-26T19:40:00+01:00",
-      "title": "Paw Patrol"
-    },
-    {
-      "start": "2026-12-26T19:40:00+01:00",
-      "stop": "2026-12-26T20:25:00+01:00",
-      "title": "Santiago dei mari"
-    },
-    {
-      "start": "2026-12-26T20:25:00+01:00",
-      "stop": "2026-12-26T20:35:00+01:00",
-      "title": "Il piccolo regno di Ben e Holly"
-    },
-    {
-      "start": "2026-12-26T20:35:00+01:00",
-      "stop": "2026-12-26T20:50:00+01:00",
-      "title": "Il piccolo regno di Ben e Holly - Stag. 1 Ep. 15 - Il giorno degli scherzi degli Elfi"
-    },
-    {
       "start": "2026-12-26T20:50:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
       "title": "Il piccolo regno di Ben e Holly - Stag. 1 Ep. 16 - I nuovi abiti di Re Cardo"
@@ -28409,51 +26139,6 @@
     }
   ],
   "Nickelodeon.it": [
-    {
-      "start": "2026-12-26T15:35:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "I Marsupilami"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:25:00+01:00",
-      "title": "I Marsupilami"
-    },
-    {
-      "start": "2026-12-26T16:25:00+01:00",
-      "stop": "2026-12-26T17:15:00+01:00",
-      "title": "A casa dei Loud"
-    },
-    {
-      "start": "2026-12-26T17:15:00+01:00",
-      "stop": "2026-12-26T17:40:00+01:00",
-      "title": "The Boss Baby"
-    },
-    {
-      "start": "2026-12-26T17:40:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "The Boss Baby"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:25:00+01:00",
-      "title": "I Thunderman: in missione"
-    },
-    {
-      "start": "2026-12-26T18:25:00+01:00",
-      "stop": "2026-12-26T18:50:00+01:00",
-      "title": "Henry Danger"
-    },
-    {
-      "start": "2026-12-26T18:50:00+01:00",
-      "stop": "2026-12-26T19:15:00+01:00",
-      "title": "iCarly"
-    },
-    {
-      "start": "2026-12-26T19:15:00+01:00",
-      "stop": "2026-12-26T19:40:00+01:00",
-      "title": "SpongeBob"
-    },
     {
       "start": "2026-12-26T19:40:00+01:00",
       "stop": "2026-12-26T21:10:00+01:00",
@@ -29501,86 +27186,6 @@
     }
   ],
   "Cartoon.Network.it": [
-    {
-      "start": "2026-12-26T15:40:00+01:00",
-      "stop": "2026-12-26T15:55:00+01:00",
-      "title": "Adventure Time: Missioni Leggendarie"
-    },
-    {
-      "start": "2026-12-26T15:55:00+01:00",
-      "stop": "2026-12-26T16:05:00+01:00",
-      "title": "Adventure Time: Missioni Leggendarie"
-    },
-    {
-      "start": "2026-12-26T16:05:00+01:00",
-      "stop": "2026-12-26T16:20:00+01:00",
-      "title": "Adventure Time: Missioni Leggendarie"
-    },
-    {
-      "start": "2026-12-26T16:20:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "Adventure Time: Missioni Leggendarie"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T16:40:00+01:00",
-      "title": "Adventure Time: Missioni Leggendarie"
-    },
-    {
-      "start": "2026-12-26T16:40:00+01:00",
-      "stop": "2026-12-26T16:50:00+01:00",
-      "title": "Adventure Time: Missioni Leggendarie"
-    },
-    {
-      "start": "2026-12-26T16:50:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Adventure Time: Missioni Leggendarie"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:25:00+01:00",
-      "title": "Adventure Time"
-    },
-    {
-      "start": "2026-12-26T17:25:00+01:00",
-      "stop": "2026-12-26T17:45:00+01:00",
-      "title": "Adventure Time"
-    },
-    {
-      "start": "2026-12-26T17:45:00+01:00",
-      "stop": "2026-12-26T18:10:00+01:00",
-      "title": "Adventure Time"
-    },
-    {
-      "start": "2026-12-26T18:10:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Adventure Time"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T18:45:00+01:00",
-      "title": "Adventure Time"
-    },
-    {
-      "start": "2026-12-26T18:45:00+01:00",
-      "stop": "2026-12-26T19:10:00+01:00",
-      "title": "Adventure Time"
-    },
-    {
-      "start": "2026-12-26T19:10:00+01:00",
-      "stop": "2026-12-26T19:25:00+01:00",
-      "title": "Regular Show"
-    },
-    {
-      "start": "2026-12-26T19:25:00+01:00",
-      "stop": "2026-12-26T19:35:00+01:00",
-      "title": "Regular Show"
-    },
-    {
-      "start": "2026-12-26T19:35:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Regular Show"
-    },
     {
       "start": "2026-12-26T20:00:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
@@ -30708,146 +28313,6 @@
     }
   ],
   "Boomerang.it": [
-    {
-      "start": "2026-12-26T14:40:00+01:00",
-      "stop": "2026-12-26T15:55:00+01:00",
-      "title": "Tom & Jerry: Willy Wonka e la fabbrica di cioccolato"
-    },
-    {
-      "start": "2026-12-26T15:55:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Grizzy e i Lemming"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:05:00+01:00",
-      "title": "Grizzy e i Lemming"
-    },
-    {
-      "start": "2026-12-26T16:05:00+01:00",
-      "stop": "2026-12-26T16:20:00+01:00",
-      "title": "Grizzy e i Lemming"
-    },
-    {
-      "start": "2026-12-26T16:20:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "Grizzy e i Lemming"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T16:35:00+01:00",
-      "title": "Grizzy e i Lemming"
-    },
-    {
-      "start": "2026-12-26T16:35:00+01:00",
-      "stop": "2026-12-26T16:45:00+01:00",
-      "title": "Grizzy e i Lemming"
-    },
-    {
-      "start": "2026-12-26T16:45:00+01:00",
-      "stop": "2026-12-26T16:50:00+01:00",
-      "title": "Grizzy e i Lemming"
-    },
-    {
-      "start": "2026-12-26T16:50:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Grizzy e i Lemming"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:10:00+01:00",
-      "title": "Grizzy e i Lemming"
-    },
-    {
-      "start": "2026-12-26T17:10:00+01:00",
-      "stop": "2026-12-26T17:35:00+01:00",
-      "title": "La casa delle bambole di Gabby"
-    },
-    {
-      "start": "2026-12-26T17:35:00+01:00",
-      "stop": "2026-12-26T17:45:00+01:00",
-      "title": "Batwheels - Stag. 1 Ep. 22 - Detective all'opera"
-    },
-    {
-      "start": "2026-12-26T17:45:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Batwheels - Stag. 1 Ep. 23 - Buff e il balletto"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:10:00+01:00",
-      "title": "Batwheels - Stag. 1 Ep. 24 - Il furto di BC"
-    },
-    {
-      "start": "2026-12-26T18:10:00+01:00",
-      "stop": "2026-12-26T18:15:00+01:00",
-      "title": "Batwheels - Stag. 1 Ep. 25 - Il gran premio di Gotham"
-    },
-    {
-      "start": "2026-12-26T18:15:00+01:00",
-      "stop": "2026-12-26T18:25:00+01:00",
-      "title": "Batwheels"
-    },
-    {
-      "start": "2026-12-26T18:25:00+01:00",
-      "stop": "2026-12-26T18:40:00+01:00",
-      "title": "Karters"
-    },
-    {
-      "start": "2026-12-26T18:40:00+01:00",
-      "stop": "2026-12-26T18:50:00+01:00",
-      "title": "Karters"
-    },
-    {
-      "start": "2026-12-26T18:50:00+01:00",
-      "stop": "2026-12-26T18:55:00+01:00",
-      "title": "Baby Lemmings"
-    },
-    {
-      "start": "2026-12-26T18:55:00+01:00",
-      "stop": "2026-12-26T19:05:00+01:00",
-      "title": "Baby Lemmings"
-    },
-    {
-      "start": "2026-12-26T19:05:00+01:00",
-      "stop": "2026-12-26T19:15:00+01:00",
-      "title": "Questione di foglie"
-    },
-    {
-      "start": "2026-12-26T19:15:00+01:00",
-      "stop": "2026-12-26T19:20:00+01:00",
-      "title": "La gara col tronco"
-    },
-    {
-      "start": "2026-12-26T19:20:00+01:00",
-      "stop": "2026-12-26T19:25:00+01:00",
-      "title": "Festa!"
-    },
-    {
-      "start": "2026-12-26T19:25:00+01:00",
-      "stop": "2026-12-26T19:40:00+01:00",
-      "title": "Lo sciroppo appiccicoso"
-    },
-    {
-      "start": "2026-12-26T19:40:00+01:00",
-      "stop": "2026-12-26T20:35:00+01:00",
-      "title": "Tom & Jerry - Il drago perduto"
-    },
-    {
-      "start": "2026-12-26T20:35:00+01:00",
-      "stop": "2026-12-26T20:40:00+01:00",
-      "title": "Grizzy e i Lemming"
-    },
-    {
-      "start": "2026-12-26T20:40:00+01:00",
-      "stop": "2026-12-26T20:45:00+01:00",
-      "title": "Grizzy e i Lemming"
-    },
-    {
-      "start": "2026-12-26T20:45:00+01:00",
-      "stop": "2026-12-26T20:55:00+01:00",
-      "title": "Grizzy e i Lemming"
-    },
     {
       "start": "2026-12-26T20:55:00+01:00",
       "stop": "2026-12-26T21:05:00+01:00",
@@ -32315,226 +29780,6 @@
     }
   ],
   "DeAJunior.it": [
-    {
-      "start": "2026-12-26T15:35:00+01:00",
-      "stop": "2026-12-26T15:45:00+01:00",
-      "title": "Masha e Orso"
-    },
-    {
-      "start": "2026-12-26T15:45:00+01:00",
-      "stop": "2026-12-26T15:55:00+01:00",
-      "title": "Masha e Orso"
-    },
-    {
-      "start": "2026-12-26T15:55:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Bing"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:10:00+01:00",
-      "title": "Bing"
-    },
-    {
-      "start": "2026-12-26T16:10:00+01:00",
-      "stop": "2026-12-26T16:20:00+01:00",
-      "title": "Bing"
-    },
-    {
-      "start": "2026-12-26T16:20:00+01:00",
-      "stop": "2026-12-26T16:25:00+01:00",
-      "title": "Bing"
-    },
-    {
-      "start": "2026-12-26T16:25:00+01:00",
-      "stop": "2026-12-26T16:35:00+01:00",
-      "title": "Bing"
-    },
-    {
-      "start": "2026-12-26T16:35:00+01:00",
-      "stop": "2026-12-26T16:45:00+01:00",
-      "title": "Bing"
-    },
-    {
-      "start": "2026-12-26T16:45:00+01:00",
-      "stop": "2026-12-26T16:50:00+01:00",
-      "title": "Bing"
-    },
-    {
-      "start": "2026-12-26T16:50:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Bing"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:05:00+01:00",
-      "title": "Bing"
-    },
-    {
-      "start": "2026-12-26T17:05:00+01:00",
-      "stop": "2026-12-26T17:15:00+01:00",
-      "title": "Bing"
-    },
-    {
-      "start": "2026-12-26T17:15:00+01:00",
-      "stop": "2026-12-26T17:20:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T17:20:00+01:00",
-      "stop": "2026-12-26T17:25:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T17:25:00+01:00",
-      "stop": "2026-12-26T17:30:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T17:30:00+01:00",
-      "stop": "2026-12-26T17:35:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T17:35:00+01:00",
-      "stop": "2026-12-26T17:40:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T17:40:00+01:00",
-      "stop": "2026-12-26T17:45:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T17:45:00+01:00",
-      "stop": "2026-12-26T17:50:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T17:50:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:05:00+01:00",
-      "title": "Booba - Stag. 5 Ep. 24 - Il babysitter"
-    },
-    {
-      "start": "2026-12-26T18:05:00+01:00",
-      "stop": "2026-12-26T18:15:00+01:00",
-      "title": "Booba - Stag. 5 Ep. 25 - La sorpresa di Natale"
-    },
-    {
-      "start": "2026-12-26T18:15:00+01:00",
-      "stop": "2026-12-26T18:25:00+01:00",
-      "title": "Booba - Stag. 5 Ep. 26 - Mondi sottosopra"
-    },
-    {
-      "start": "2026-12-26T18:25:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Bing"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T18:40:00+01:00",
-      "title": "Bing"
-    },
-    {
-      "start": "2026-12-26T18:40:00+01:00",
-      "stop": "2026-12-26T18:50:00+01:00",
-      "title": "Bing"
-    },
-    {
-      "start": "2026-12-26T18:50:00+01:00",
-      "stop": "2026-12-26T18:55:00+01:00",
-      "title": "Bing"
-    },
-    {
-      "start": "2026-12-26T18:55:00+01:00",
-      "stop": "2026-12-26T19:05:00+01:00",
-      "title": "Bing"
-    },
-    {
-      "start": "2026-12-26T19:05:00+01:00",
-      "stop": "2026-12-26T19:15:00+01:00",
-      "title": "Bing"
-    },
-    {
-      "start": "2026-12-26T19:15:00+01:00",
-      "stop": "2026-12-26T19:20:00+01:00",
-      "title": "Bing"
-    },
-    {
-      "start": "2026-12-26T19:20:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "Bing"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T19:40:00+01:00",
-      "title": "Bing"
-    },
-    {
-      "start": "2026-12-26T19:40:00+01:00",
-      "stop": "2026-12-26T19:45:00+01:00",
-      "title": "Bing"
-    },
-    {
-      "start": "2026-12-26T19:45:00+01:00",
-      "stop": "2026-12-26T19:55:00+01:00",
-      "title": "Bing"
-    },
-    {
-      "start": "2026-12-26T19:55:00+01:00",
-      "stop": "2026-12-26T20:05:00+01:00",
-      "title": "Bing"
-    },
-    {
-      "start": "2026-12-26T20:05:00+01:00",
-      "stop": "2026-12-26T20:10:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T20:10:00+01:00",
-      "stop": "2026-12-26T20:15:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T20:15:00+01:00",
-      "stop": "2026-12-26T20:20:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T20:20:00+01:00",
-      "stop": "2026-12-26T20:25:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T20:25:00+01:00",
-      "stop": "2026-12-26T20:35:00+01:00",
-      "title": "Masha e Orso"
-    },
-    {
-      "start": "2026-12-26T20:35:00+01:00",
-      "stop": "2026-12-26T20:40:00+01:00",
-      "title": "Masha e Orso"
-    },
-    {
-      "start": "2026-12-26T20:40:00+01:00",
-      "stop": "2026-12-26T20:50:00+01:00",
-      "title": "Masha e Orso"
-    },
-    {
-      "start": "2026-12-26T20:50:00+01:00",
-      "stop": "2026-12-26T20:53:00+01:00",
-      "title": "Zecchino 2026 - I protagonisti e le canz"
-    },
-    {
-      "start": "2026-12-26T20:53:00+01:00",
-      "stop": "2026-12-26T20:55:00+01:00",
-      "title": "Zecchino 2026 - I protagonisti e le canz"
-    },
     {
       "start": "2026-12-26T20:55:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -34293,16 +31538,6 @@
   ],
   "Deejay.TV.it": [
     {
-      "start": "2026-12-26T15:00:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "La musica di Radio Deejay"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "50 Songs"
-    },
-    {
       "start": "2026-12-26T20:00:00+01:00",
       "stop": "2026-12-26T22:00:00+01:00",
       "title": "Deejay Good Times"
@@ -34394,16 +31629,6 @@
     }
   ],
   "Radio.Italia.TV.HD.it": [
-    {
-      "start": "2026-12-26T12:20:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Radio Italia best"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Radio Italia new"
-    },
     {
       "start": "2026-12-26T18:00:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -34517,11 +31742,6 @@
   ],
   "Radio.Italia.Trend.Tv.HD.it": [
     {
-      "start": "2026-12-26T06:00:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Radio Italia Live"
-    },
-    {
       "start": "2026-12-26T18:00:00+01:00",
       "stop": "2026-12-27T06:00:00+01:00",
       "title": "Radio Italia Live"
@@ -34543,26 +31763,6 @@
     }
   ],
   "RADIONORBA.TV.it": [
-    {
-      "start": "2026-12-26T13:55:00+01:00",
-      "stop": "2026-12-26T16:55:00+01:00",
-      "title": "Il Mezzogiorno con Radio Norba"
-    },
-    {
-      "start": "2026-12-26T16:55:00+01:00",
-      "stop": "2026-12-26T19:55:00+01:00",
-      "title": "il Pomeriggio"
-    },
-    {
-      "start": "2026-12-26T19:55:00+01:00",
-      "stop": "2026-12-26T20:20:00+01:00",
-      "title": "LIVE Eulalia"
-    },
-    {
-      "start": "2026-12-26T20:20:00+01:00",
-      "stop": "2026-12-26T20:35:00+01:00",
-      "title": "TG LOCALE SERA"
-    },
     {
       "start": "2026-12-26T20:35:00+01:00",
       "stop": "2026-12-26T22:55:00+01:00",
@@ -34796,16 +31996,6 @@
   ],
   "RTL.102.5.HD.it": [
     {
-      "start": "2026-12-26T15:00:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Mai visto alla radio"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Pop around the clock"
-    },
-    {
       "start": "2026-12-26T19:00:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
       "title": "Shaker"
@@ -34923,16 +32113,6 @@
   ],
   "RADIOFRECCIA.HD.it": [
     {
-      "start": "2026-12-26T14:00:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Electric Ladyland"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Note di stile"
-    },
-    {
       "start": "2026-12-26T18:00:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
       "title": "Rebel yell"
@@ -35014,31 +32194,6 @@
     }
   ],
   "LA7.HD.it": [
-    {
-      "start": "2026-12-26T14:00:00+01:00",
-      "stop": "2026-12-26T15:45:00+01:00",
-      "title": "Origini"
-    },
-    {
-      "start": "2026-12-26T15:45:00+01:00",
-      "stop": "2026-12-26T16:50:00+01:00",
-      "title": "Roma"
-    },
-    {
-      "start": "2026-12-26T16:50:00+01:00",
-      "stop": "2026-12-26T17:50:00+01:00",
-      "title": "Sognatori"
-    },
-    {
-      "start": "2026-12-26T17:50:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Parenti serpenti"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:35:00+01:00",
-      "title": "TG La7 ore 20"
-    },
     {
       "start": "2026-12-26T20:35:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
@@ -35412,21 +32567,6 @@
   ],
   "LA7D.it": [
     {
-      "start": "2026-12-26T14:30:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Destini incrociati"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "I soliti sospetti"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:05:00+01:00",
-      "title": "Tg La7"
-    },
-    {
       "start": "2026-12-26T19:05:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
       "title": "Le Divorce - Americane a Parigi"
@@ -35604,21 +32744,6 @@
   ],
   "LA7.CINEMA.it": [
     {
-      "start": "2026-12-26T14:30:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Destini incrociati"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "I soliti sospetti"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:05:00+01:00",
-      "title": "Tg La7"
-    },
-    {
       "start": "2026-12-26T19:05:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
       "title": "Le Divorce - Americane a Parigi"
@@ -35795,26 +32920,6 @@
     }
   ],
   "Top.Crime.it": [
-    {
-      "start": "2026-12-26T15:42:00+01:00",
-      "stop": "2026-12-26T16:33:00+01:00",
-      "title": "Law & Order: I Due Volti Della Giustizia"
-    },
-    {
-      "start": "2026-12-26T16:33:00+01:00",
-      "stop": "2026-12-26T17:21:00+01:00",
-      "title": "Law & Order: Unita' Speciale"
-    },
-    {
-      "start": "2026-12-26T17:21:00+01:00",
-      "stop": "2026-12-26T19:17:00+01:00",
-      "title": "Maigret: Omicidio Al Majestic"
-    },
-    {
-      "start": "2026-12-26T19:17:00+01:00",
-      "stop": "2026-12-26T20:16:00+01:00",
-      "title": "Rizzoli & Isles"
-    },
     {
       "start": "2026-12-26T20:16:00+01:00",
       "stop": "2026-12-26T21:13:00+01:00",
@@ -36112,36 +33217,6 @@
     }
   ],
   "TGCom.it": [
-    {
-      "start": "2026-12-26T14:30:00+01:00",
-      "stop": "2026-12-26T18:21:00+01:00",
-      "title": "Tgcom24 Diretta 2026"
-    },
-    {
-      "start": "2026-12-26T18:21:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Studio Aperto Live"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T18:58:00+01:00",
-      "title": "Studio Aperto"
-    },
-    {
-      "start": "2026-12-26T18:58:00+01:00",
-      "stop": "2026-12-26T19:54:00+01:00",
-      "title": "Tg4"
-    },
-    {
-      "start": "2026-12-26T19:54:00+01:00",
-      "stop": "2026-12-26T20:31:00+01:00",
-      "title": "Simulcast Canale 5"
-    },
-    {
-      "start": "2026-12-26T20:31:00+01:00",
-      "stop": "2026-12-26T20:55:00+01:00",
-      "title": "4 Di Sera News"
-    },
     {
       "start": "2026-12-26T20:55:00+01:00",
       "stop": "2026-12-26T21:30:00+01:00",
@@ -36575,26 +33650,6 @@
   ],
   "Rete.4.it": [
     {
-      "start": "2026-12-26T15:38:00+01:00",
-      "stop": "2026-12-26T15:46:00+01:00",
-      "title": "Ciak Speciale"
-    },
-    {
-      "start": "2026-12-26T15:46:00+01:00",
-      "stop": "2026-12-26T18:58:00+01:00",
-      "title": "Un Bambino Di Nome Gesu'"
-    },
-    {
-      "start": "2026-12-26T18:58:00+01:00",
-      "stop": "2026-12-26T19:43:00+01:00",
-      "title": "Tg4"
-    },
-    {
-      "start": "2026-12-26T19:43:00+01:00",
-      "stop": "2026-12-26T20:29:00+01:00",
-      "title": "La Promessa"
-    },
-    {
       "start": "2026-12-26T20:29:00+01:00",
       "stop": "2026-12-26T21:32:00+01:00",
       "title": "4 Di Sera News"
@@ -36842,16 +33897,6 @@
   ],
   "Mediaset.Extra.it": [
     {
-      "start": "2026-12-26T15:12:00+01:00",
-      "stop": "2026-12-26T16:14:00+01:00",
-      "title": "Ok Il Prezzo E' Giusto!"
-    },
-    {
-      "start": "2026-12-26T16:14:00+01:00",
-      "stop": "2026-12-26T18:46:00+01:00",
-      "title": "Zelig Editing"
-    },
-    {
       "start": "2026-12-26T18:46:00+01:00",
       "stop": "2026-12-26T21:11:00+01:00",
       "title": "I Cesaroni"
@@ -37098,26 +34143,6 @@
     }
   ],
   "La.5.it": [
-    {
-      "start": "2026-12-26T12:44:00+01:00",
-      "stop": "2026-12-26T15:56:00+01:00",
-      "title": "Verissimo"
-    },
-    {
-      "start": "2026-12-26T15:56:00+01:00",
-      "stop": "2026-12-26T17:59:00+01:00",
-      "title": "Last Christmas"
-    },
-    {
-      "start": "2026-12-26T17:59:00+01:00",
-      "stop": "2026-12-26T19:02:00+01:00",
-      "title": "Terra Amara"
-    },
-    {
-      "start": "2026-12-26T19:02:00+01:00",
-      "stop": "2026-12-26T20:10:00+01:00",
-      "title": "Terra Amara"
-    },
     {
       "start": "2026-12-26T20:10:00+01:00",
       "stop": "2026-12-26T21:10:00+01:00",
@@ -37390,61 +34415,6 @@
     }
   ],
   "Italia.2.it": [
-    {
-      "start": "2026-12-26T15:43:00+01:00",
-      "stop": "2026-12-26T16:10:00+01:00",
-      "title": "Dragon Ball Gt"
-    },
-    {
-      "start": "2026-12-26T16:10:00+01:00",
-      "stop": "2026-12-26T16:38:00+01:00",
-      "title": "Dragon Ball Gt"
-    },
-    {
-      "start": "2026-12-26T16:38:00+01:00",
-      "stop": "2026-12-26T17:05:00+01:00",
-      "title": "Dragon Ball Gt"
-    },
-    {
-      "start": "2026-12-26T17:05:00+01:00",
-      "stop": "2026-12-26T17:34:00+01:00",
-      "title": "Dragon Ball Gt"
-    },
-    {
-      "start": "2026-12-26T17:34:00+01:00",
-      "stop": "2026-12-26T17:58:00+01:00",
-      "title": "Dragon Ball Gt"
-    },
-    {
-      "start": "2026-12-26T17:58:00+01:00",
-      "stop": "2026-12-26T18:26:00+01:00",
-      "title": "Dragon Ball Gt"
-    },
-    {
-      "start": "2026-12-26T18:26:00+01:00",
-      "stop": "2026-12-26T18:55:00+01:00",
-      "title": "Dragon Ball Gt"
-    },
-    {
-      "start": "2026-12-26T18:55:00+01:00",
-      "stop": "2026-12-26T19:25:00+01:00",
-      "title": "Dragon Ball Gt"
-    },
-    {
-      "start": "2026-12-26T19:25:00+01:00",
-      "stop": "2026-12-26T19:55:00+01:00",
-      "title": "Dragon Ball Gt"
-    },
-    {
-      "start": "2026-12-26T19:55:00+01:00",
-      "stop": "2026-12-26T20:21:00+01:00",
-      "title": "Dragon Ball Gt"
-    },
-    {
-      "start": "2026-12-26T20:21:00+01:00",
-      "stop": "2026-12-26T20:48:00+01:00",
-      "title": "I Simpson"
-    },
     {
       "start": "2026-12-26T20:48:00+01:00",
       "stop": "2026-12-26T21:09:00+01:00",
@@ -37953,31 +34923,6 @@
   ],
   "Italia.1.it": [
     {
-      "start": "2026-12-26T14:16:00+01:00",
-      "stop": "2026-12-26T16:11:00+01:00",
-      "title": "Elf"
-    },
-    {
-      "start": "2026-12-26T16:11:00+01:00",
-      "stop": "2026-12-26T18:19:00+01:00",
-      "title": "Willy Wonka E La Fabbrica Di Cioccolato"
-    },
-    {
-      "start": "2026-12-26T18:19:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Studio Aperto Live"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T18:57:00+01:00",
-      "title": "Studio Aperto"
-    },
-    {
-      "start": "2026-12-26T18:57:00+01:00",
-      "stop": "2026-12-26T19:34:00+01:00",
-      "title": "Studio Aperto Mag"
-    },
-    {
       "start": "2026-12-26T19:34:00+01:00",
       "stop": "2026-12-26T21:33:00+01:00",
       "title": "If Gli Amici Immaginari"
@@ -38245,16 +35190,6 @@
   ],
   "Iris.it": [
     {
-      "start": "2026-12-26T13:41:00+01:00",
-      "stop": "2026-12-26T16:10:00+01:00",
-      "title": "Jane Eyre"
-    },
-    {
-      "start": "2026-12-26T16:10:00+01:00",
-      "stop": "2026-12-26T18:49:00+01:00",
-      "title": "Oliver Twist"
-    },
-    {
       "start": "2026-12-26T18:49:00+01:00",
       "stop": "2026-12-26T21:14:00+01:00",
       "title": "Frantic"
@@ -38406,36 +35341,6 @@
     }
   ],
   "Canale.5.it": [
-    {
-      "start": "2026-12-26T15:33:00+01:00",
-      "stop": "2026-12-26T16:02:00+01:00",
-      "title": "Forbidden Fruit"
-    },
-    {
-      "start": "2026-12-26T16:02:00+01:00",
-      "stop": "2026-12-26T16:29:00+01:00",
-      "title": "Forbidden Fruit"
-    },
-    {
-      "start": "2026-12-26T16:29:00+01:00",
-      "stop": "2026-12-26T18:41:00+01:00",
-      "title": "Le Storie Di Verissimo"
-    },
-    {
-      "start": "2026-12-26T18:41:00+01:00",
-      "stop": "2026-12-26T19:54:00+01:00",
-      "title": "Ok Il Prezzo E' Giusto!"
-    },
-    {
-      "start": "2026-12-26T19:54:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Tg5 Prima Pagina"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:39:00+01:00",
-      "title": "Tg5"
-    },
     {
       "start": "2026-12-26T20:39:00+01:00",
       "stop": "2026-12-26T21:20:00+01:00",
@@ -38799,31 +35704,6 @@
   ],
   "27.Twentyseven.it": [
     {
-      "start": "2026-12-26T15:02:00+01:00",
-      "stop": "2026-12-26T16:03:00+01:00",
-      "title": "La Signora Del West"
-    },
-    {
-      "start": "2026-12-26T16:03:00+01:00",
-      "stop": "2026-12-26T17:01:00+01:00",
-      "title": "La Casa Nella Prateria"
-    },
-    {
-      "start": "2026-12-26T17:01:00+01:00",
-      "stop": "2026-12-26T17:59:00+01:00",
-      "title": "La Casa Nella Prateria"
-    },
-    {
-      "start": "2026-12-26T17:59:00+01:00",
-      "stop": "2026-12-26T19:07:00+01:00",
-      "title": "La Casa Nella Prateria"
-    },
-    {
-      "start": "2026-12-26T19:07:00+01:00",
-      "stop": "2026-12-26T20:02:00+01:00",
-      "title": "Magnum P.i."
-    },
-    {
       "start": "2026-12-26T20:02:00+01:00",
       "stop": "2026-12-26T21:07:00+01:00",
       "title": "Magnum P.i."
@@ -39115,26 +35995,6 @@
     }
   ],
   "Mediaset.Italia.-.Europa.e.Africa.it": [
-    {
-      "start": "2026-12-26T15:13:00+01:00",
-      "stop": "2026-12-26T15:59:00+01:00",
-      "title": "Racconto Di Una Notte"
-    },
-    {
-      "start": "2026-12-26T15:59:00+01:00",
-      "stop": "2026-12-26T16:40:00+01:00",
-      "title": "Racconto Di Una Notte"
-    },
-    {
-      "start": "2026-12-26T16:40:00+01:00",
-      "stop": "2026-12-26T17:24:00+01:00",
-      "title": "Racconto Di Una Notte"
-    },
-    {
-      "start": "2026-12-26T17:24:00+01:00",
-      "stop": "2026-12-26T18:56:00+01:00",
-      "title": "Sceriffo Extraterrestre Poco Extra E Molto Terrestre"
-    },
     {
       "start": "2026-12-26T18:56:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -39448,36 +36308,6 @@
   ],
   "Mediaset.Italia.-.America.it": [
     {
-      "start": "2026-12-26T15:30:00+01:00",
-      "stop": "2026-12-26T17:58:00+01:00",
-      "title": "Fantaghiro'"
-    },
-    {
-      "start": "2026-12-26T17:58:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Avanti Un Altro Primavera"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:34:00+01:00",
-      "title": "Tg5"
-    },
-    {
-      "start": "2026-12-26T19:34:00+01:00",
-      "stop": "2026-12-26T19:46:00+01:00",
-      "title": "A Tavola Con Giallozafferano"
-    },
-    {
-      "start": "2026-12-26T19:46:00+01:00",
-      "stop": "2026-12-26T19:58:00+01:00",
-      "title": "A Tavola Con Giallozafferano"
-    },
-    {
-      "start": "2026-12-26T19:58:00+01:00",
-      "stop": "2026-12-26T20:40:00+01:00",
-      "title": "Sport Mediaset 2026"
-    },
-    {
       "start": "2026-12-26T20:40:00+01:00",
       "stop": "2026-12-26T21:27:00+01:00",
       "title": "Racconto Di Una Notte"
@@ -39764,31 +36594,6 @@
     }
   ],
   "Mediaset.Italia.-.Australia.e.Asia.it": [
-    {
-      "start": "2026-12-26T14:49:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "The Royal Saga"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:33:00+01:00",
-      "title": "Studio Aperto Mag"
-    },
-    {
-      "start": "2026-12-26T16:33:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Avanti Un Altro Primavera"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:22:00+01:00",
-      "title": "Sport Mediaset 2026"
-    },
-    {
-      "start": "2026-12-26T18:22:00+01:00",
-      "stop": "2026-12-26T19:45:00+01:00",
-      "title": "Simboli Naturali Del Natale"
-    },
     {
       "start": "2026-12-26T19:45:00+01:00",
       "stop": "2026-12-26T21:21:00+01:00",
@@ -40082,16 +36887,6 @@
   ],
   "Cine34.it": [
     {
-      "start": "2026-12-26T15:15:00+01:00",
-      "stop": "2026-12-26T17:22:00+01:00",
-      "title": "Una Famiglia Perfetta"
-    },
-    {
-      "start": "2026-12-26T17:22:00+01:00",
-      "stop": "2026-12-26T19:15:00+01:00",
-      "title": "Sono Solo Fantasmi"
-    },
-    {
       "start": "2026-12-26T19:15:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
       "title": "Indovina Chi Viene A Natale?"
@@ -40289,11 +37084,6 @@
   ],
   "RMC.it": [
     {
-      "start": "2026-12-26T12:00:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Radio Monte Carlo Afternoon"
-    },
-    {
       "start": "2026-12-26T18:00:00+01:00",
       "stop": "2026-12-27T00:00:00+01:00",
       "title": "Radio Monte Carlo Evening"
@@ -40345,106 +37135,6 @@
     }
   ],
   "R101tv.it": [
-    {
-      "start": "2026-12-26T15:37:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Belli Felici"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:01:00+01:00",
-      "title": "Tgcom24 Breaking News"
-    },
-    {
-      "start": "2026-12-26T16:01:00+01:00",
-      "stop": "2026-12-26T16:21:00+01:00",
-      "title": "R101 Enjoy The Weekend!"
-    },
-    {
-      "start": "2026-12-26T16:21:00+01:00",
-      "stop": "2026-12-26T16:39:00+01:00",
-      "title": "R101 Enjoy The Weekend!"
-    },
-    {
-      "start": "2026-12-26T16:39:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "R101 Enjoy The Weekend!"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:01:00+01:00",
-      "title": "Tgcom24 Breaking News"
-    },
-    {
-      "start": "2026-12-26T17:01:00+01:00",
-      "stop": "2026-12-26T17:18:00+01:00",
-      "title": "R101 Enjoy The Weekend!"
-    },
-    {
-      "start": "2026-12-26T17:18:00+01:00",
-      "stop": "2026-12-26T17:36:00+01:00",
-      "title": "R101 Enjoy The Weekend!"
-    },
-    {
-      "start": "2026-12-26T17:36:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "R101 Enjoy The Weekend!"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:01:00+01:00",
-      "title": "Tgcom24 Breaking News"
-    },
-    {
-      "start": "2026-12-26T18:01:00+01:00",
-      "stop": "2026-12-26T18:18:00+01:00",
-      "title": "R101 Enjoy The Weekend!"
-    },
-    {
-      "start": "2026-12-26T18:18:00+01:00",
-      "stop": "2026-12-26T18:37:00+01:00",
-      "title": "R101 Enjoy The Weekend!"
-    },
-    {
-      "start": "2026-12-26T18:37:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "R101 Enjoy The Weekend!"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:01:00+01:00",
-      "title": "Tgcom24 Breaking News"
-    },
-    {
-      "start": "2026-12-26T19:01:00+01:00",
-      "stop": "2026-12-26T19:19:00+01:00",
-      "title": "R101 Enjoy The Weekend!"
-    },
-    {
-      "start": "2026-12-26T19:19:00+01:00",
-      "stop": "2026-12-26T19:40:00+01:00",
-      "title": "R101 Enjoy The Weekend!"
-    },
-    {
-      "start": "2026-12-26T19:40:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "R101 Enjoy The Weekend!"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:01:00+01:00",
-      "title": "Tgcom24 Breaking News"
-    },
-    {
-      "start": "2026-12-26T20:01:00+01:00",
-      "stop": "2026-12-26T20:19:00+01:00",
-      "title": "R101 Nel Chill"
-    },
-    {
-      "start": "2026-12-26T20:19:00+01:00",
-      "stop": "2026-12-26T20:37:00+01:00",
-      "title": "R101 Nel Chill"
-    },
     {
       "start": "2026-12-26T20:37:00+01:00",
       "stop": "2026-12-26T21:18:00+01:00",
@@ -42023,61 +38713,6 @@
   ],
   "Cartoonito.it": [
     {
-      "start": "2026-12-26T15:40:00+01:00",
-      "stop": "2026-12-26T15:45:00+01:00",
-      "title": "Hey Duggee"
-    },
-    {
-      "start": "2026-12-26T15:45:00+01:00",
-      "stop": "2026-12-26T15:55:00+01:00",
-      "title": "Hey Duggee"
-    },
-    {
-      "start": "2026-12-26T15:55:00+01:00",
-      "stop": "2026-12-26T16:05:00+01:00",
-      "title": "Hey Duggee Il Club Dei Lupetti"
-    },
-    {
-      "start": "2026-12-26T16:05:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "Paw Patrol"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T17:15:00+01:00",
-      "title": "Il Potere Del Natale! Un Super Speciale Delle Mega Macchine"
-    },
-    {
-      "start": "2026-12-26T17:15:00+01:00",
-      "stop": "2026-12-26T17:40:00+01:00",
-      "title": "Blaze E Le Megamacchine"
-    },
-    {
-      "start": "2026-12-26T17:40:00+01:00",
-      "stop": "2026-12-26T18:05:00+01:00",
-      "title": "Blaze E Le Megamacchine"
-    },
-    {
-      "start": "2026-12-26T18:05:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Blaze E Le Megamacchine"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T18:55:00+01:00",
-      "title": "Blaze E Le Megamacchine"
-    },
-    {
-      "start": "2026-12-26T18:55:00+01:00",
-      "stop": "2026-12-26T19:15:00+01:00",
-      "title": "Chi Ha Sfidato Ninna E Matti?"
-    },
-    {
-      "start": "2026-12-26T19:15:00+01:00",
-      "stop": "2026-12-26T19:35:00+01:00",
-      "title": "Chi Ha Sfidato Ninna E Matti?"
-    },
-    {
       "start": "2026-12-26T19:35:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
       "title": "Talking Tom Heroes: Super Amici Al Cinema"
@@ -43505,91 +40140,6 @@
   ],
   "Boing.it": [
     {
-      "start": "2026-12-26T15:35:00+01:00",
-      "stop": "2026-12-26T15:50:00+01:00",
-      "title": "Uncle Grandpa"
-    },
-    {
-      "start": "2026-12-26T15:50:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Uncle Grandpa"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:15:00+01:00",
-      "title": "Adventure Time: Missioni Leggendarie"
-    },
-    {
-      "start": "2026-12-26T16:15:00+01:00",
-      "stop": "2026-12-26T16:40:00+01:00",
-      "title": "Ninjago: La Rivolta Dei Draghi"
-    },
-    {
-      "start": "2026-12-26T16:40:00+01:00",
-      "stop": "2026-12-26T16:50:00+01:00",
-      "title": "Lo Straordinario Mondo Di Gumball"
-    },
-    {
-      "start": "2026-12-26T16:50:00+01:00",
-      "stop": "2026-12-26T17:10:00+01:00",
-      "title": "Lo Straordinario Mondo Di Gumball"
-    },
-    {
-      "start": "2026-12-26T17:10:00+01:00",
-      "stop": "2026-12-26T17:20:00+01:00",
-      "title": "Lo Straordinario Mondo Di Gumball"
-    },
-    {
-      "start": "2026-12-26T17:20:00+01:00",
-      "stop": "2026-12-26T17:45:00+01:00",
-      "title": "Big Nate"
-    },
-    {
-      "start": "2026-12-26T17:45:00+01:00",
-      "stop": "2026-12-26T18:10:00+01:00",
-      "title": "Big Nate"
-    },
-    {
-      "start": "2026-12-26T18:10:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "Dc Super Heroes Justice League: Legion Of Doom All'attacco!"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T19:40:00+01:00",
-      "title": "Looney Tunes Cartoons"
-    },
-    {
-      "start": "2026-12-26T19:40:00+01:00",
-      "stop": "2026-12-26T19:50:00+01:00",
-      "title": "Looney Tunes Cartoons"
-    },
-    {
-      "start": "2026-12-26T19:50:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Looney Tunes Cartoons"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:15:00+01:00",
-      "title": "Looney Tunes Cartoons"
-    },
-    {
-      "start": "2026-12-26T20:15:00+01:00",
-      "stop": "2026-12-26T20:25:00+01:00",
-      "title": "Looney Tunes Cartoons"
-    },
-    {
-      "start": "2026-12-26T20:25:00+01:00",
-      "stop": "2026-12-26T20:45:00+01:00",
-      "title": "Looney Tunes Cartoons"
-    },
-    {
-      "start": "2026-12-26T20:45:00+01:00",
-      "stop": "2026-12-26T20:55:00+01:00",
-      "title": "Looney Tunes Cartoons"
-    },
-    {
       "start": "2026-12-26T20:55:00+01:00",
       "stop": "2026-12-26T21:05:00+01:00",
       "title": "Looney Tunes Cartoons"
@@ -44746,91 +41296,6 @@
     }
   ],
   "Virgin.Radio.it": [
-    {
-      "start": "2026-12-26T15:40:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Rockin' Weekend '26"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:20:00+01:00",
-      "title": "Rockin' Weekend '26"
-    },
-    {
-      "start": "2026-12-26T16:20:00+01:00",
-      "stop": "2026-12-26T16:40:00+01:00",
-      "title": "Rockin' Weekend '26"
-    },
-    {
-      "start": "2026-12-26T16:40:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Rockin' Weekend '26"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:20:00+01:00",
-      "title": "Rockin' Weekend '26"
-    },
-    {
-      "start": "2026-12-26T17:20:00+01:00",
-      "stop": "2026-12-26T17:40:00+01:00",
-      "title": "Rockin' Weekend '26"
-    },
-    {
-      "start": "2026-12-26T17:40:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Rockin' Weekend '26"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:01:00+01:00",
-      "title": "Virgin Radio Tgcom24 '26"
-    },
-    {
-      "start": "2026-12-26T18:01:00+01:00",
-      "stop": "2026-12-26T18:21:00+01:00",
-      "title": "Free Rock '26"
-    },
-    {
-      "start": "2026-12-26T18:21:00+01:00",
-      "stop": "2026-12-26T18:41:00+01:00",
-      "title": "Free Rock '26"
-    },
-    {
-      "start": "2026-12-26T18:41:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Free Rock '26"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:01:00+01:00",
-      "title": "Virgin Radio Tgcom24 '26"
-    },
-    {
-      "start": "2026-12-26T19:01:00+01:00",
-      "stop": "2026-12-26T19:21:00+01:00",
-      "title": "Free Rock '26"
-    },
-    {
-      "start": "2026-12-26T19:21:00+01:00",
-      "stop": "2026-12-26T19:41:00+01:00",
-      "title": "Free Rock '26"
-    },
-    {
-      "start": "2026-12-26T19:41:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Free Rock '26"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:20:00+01:00",
-      "title": "Best Rock 500 '26"
-    },
-    {
-      "start": "2026-12-26T20:20:00+01:00",
-      "stop": "2026-12-26T20:40:00+01:00",
-      "title": "Best Rock 500 '26"
-    },
     {
       "start": "2026-12-26T20:40:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -46254,26 +42719,6 @@
   ],
   "Focus.it": [
     {
-      "start": "2026-12-26T14:06:00+01:00",
-      "stop": "2026-12-26T16:05:00+01:00",
-      "title": "Ufo I Casi Italiani"
-    },
-    {
-      "start": "2026-12-26T16:05:00+01:00",
-      "stop": "2026-12-26T18:07:00+01:00",
-      "title": "La Citta' Che Non Ti Aspetti Milano In Controluce"
-    },
-    {
-      "start": "2026-12-26T18:07:00+01:00",
-      "stop": "2026-12-26T19:18:00+01:00",
-      "title": "Animali Esotici Per Il Colosseo Una Storia Romana"
-    },
-    {
-      "start": "2026-12-26T19:18:00+01:00",
-      "stop": "2026-12-26T20:20:00+01:00",
-      "title": "Stranezze Di Questo Mondo"
-    },
-    {
       "start": "2026-12-26T20:20:00+01:00",
       "stop": "2026-12-26T21:20:00+01:00",
       "title": "I Grandi Enigmi Della Storia"
@@ -46571,26 +43016,6 @@
   ],
   "20.it": [
     {
-      "start": "2026-12-26T15:24:00+01:00",
-      "stop": "2026-12-26T16:14:00+01:00",
-      "title": "New Amsterdam"
-    },
-    {
-      "start": "2026-12-26T16:14:00+01:00",
-      "stop": "2026-12-26T17:01:00+01:00",
-      "title": "New Amsterdam"
-    },
-    {
-      "start": "2026-12-26T17:01:00+01:00",
-      "stop": "2026-12-26T17:52:00+01:00",
-      "title": "New Amsterdam"
-    },
-    {
-      "start": "2026-12-26T17:52:00+01:00",
-      "stop": "2026-12-26T18:39:00+01:00",
-      "title": "New Amsterdam"
-    },
-    {
       "start": "2026-12-26T18:39:00+01:00",
       "stop": "2026-12-26T21:09:00+01:00",
       "title": "Dungeons & Dragons L'onore Dei Ladri"
@@ -46867,46 +43292,6 @@
     }
   ],
   "Rai.1.HD..101.it": [
-    {
-      "start": "2026-12-26T15:10:00+01:00",
-      "stop": "2026-12-26T16:10:00+01:00",
-      "title": "Stag. 26122026 - Passaggio a Nord Ovest"
-    },
-    {
-      "start": "2026-12-26T16:10:00+01:00",
-      "stop": "2026-12-26T16:48:00+01:00",
-      "title": "Stag. 2026 - A Sua immagine"
-    },
-    {
-      "start": "2026-12-26T16:48:00+01:00",
-      "stop": "2026-12-26T16:53:00+01:00",
-      "title": "Stag. 2026 - A Sua immagine"
-    },
-    {
-      "start": "2026-12-26T16:53:00+01:00",
-      "stop": "2026-12-26T16:55:00+01:00",
-      "title": "Che tempo fa"
-    },
-    {
-      "start": "2026-12-26T16:55:00+01:00",
-      "stop": "2026-12-26T17:05:00+01:00",
-      "title": "Tg1"
-    },
-    {
-      "start": "2026-12-26T17:05:00+01:00",
-      "stop": "2026-12-26T18:40:00+01:00",
-      "title": "Stag. 8 - Ciao Maschio"
-    },
-    {
-      "start": "2026-12-26T18:40:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Stag. 2026 - L'Eredita'"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:35:00+01:00",
-      "title": "Tg1"
-    },
     {
       "start": "2026-12-26T20:35:00+01:00",
       "stop": "2026-12-26T21:30:00+01:00",
@@ -47249,36 +43634,6 @@
     }
   ],
   "Rai.2.HD..102.it": [
-    {
-      "start": "2026-12-26T15:30:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Storie al bivio 2026"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:53:00+01:00",
-      "title": "Stag. 2026 - La dolce attesa"
-    },
-    {
-      "start": "2026-12-26T17:53:00+01:00",
-      "stop": "2026-12-26T17:55:00+01:00",
-      "title": "Meteo 2"
-    },
-    {
-      "start": "2026-12-26T17:55:00+01:00",
-      "stop": "2026-12-26T18:15:00+01:00",
-      "title": "TG2 LIS"
-    },
-    {
-      "start": "2026-12-26T18:15:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Generazioni (Doc)"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "A Natale cambio vita"
-    },
     {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -47666,36 +44021,6 @@
     }
   ],
   "Rai.3.HD..103.it": [
-    {
-      "start": "2026-12-26T15:00:00+01:00",
-      "stop": "2026-12-26T16:15:00+01:00",
-      "title": "Stag. 5 - La biblioteca dei sentimenti"
-    },
-    {
-      "start": "2026-12-26T16:15:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Stag. 2026 - Report"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "Idefix e gli Irriducibili 1"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T19:51:00+01:00",
-      "title": "Tg Regione"
-    },
-    {
-      "start": "2026-12-26T19:51:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Tg Regione Meteo"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "Blob 2026"
-    },
     {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -48094,36 +44419,6 @@
   ],
   "Rai.4..5021.it": [
     {
-      "start": "2026-12-26T14:03:00+01:00",
-      "stop": "2026-12-26T15:46:00+01:00",
-      "title": "Non fate infuriare l'elfo"
-    },
-    {
-      "start": "2026-12-26T15:46:00+01:00",
-      "stop": "2026-12-26T16:49:00+01:00",
-      "title": "Delitti in Paradiso"
-    },
-    {
-      "start": "2026-12-26T16:49:00+01:00",
-      "stop": "2026-12-26T17:49:00+01:00",
-      "title": "Delitti in Paradiso"
-    },
-    {
-      "start": "2026-12-26T17:49:00+01:00",
-      "stop": "2026-12-26T18:52:00+01:00",
-      "title": "Delitti in Paradiso"
-    },
-    {
-      "start": "2026-12-26T18:52:00+01:00",
-      "stop": "2026-12-26T19:49:00+01:00",
-      "title": "Delitti in Paradiso"
-    },
-    {
-      "start": "2026-12-26T19:49:00+01:00",
-      "stop": "2026-12-26T20:37:00+01:00",
-      "title": "Hawaii Five-0"
-    },
-    {
       "start": "2026-12-26T20:37:00+01:00",
       "stop": "2026-12-26T21:20:00+01:00",
       "title": "Hawaii Five-0"
@@ -48430,31 +44725,6 @@
     }
   ],
   "Rai.5..5023.it": [
-    {
-      "start": "2026-12-26T14:50:00+01:00",
-      "stop": "2026-12-26T15:45:00+01:00",
-      "title": "Camargue - Stag. 1 Ep. 2 - Il regno d'acqua dolce"
-    },
-    {
-      "start": "2026-12-26T15:45:00+01:00",
-      "stop": "2026-12-26T17:44:00+01:00",
-      "title": "Stag. 2026 - Kilimangiaro"
-    },
-    {
-      "start": "2026-12-26T17:44:00+01:00",
-      "stop": "2026-12-26T18:16:00+01:00",
-      "title": "Stag. 2026 - Intelligenze"
-    },
-    {
-      "start": "2026-12-26T18:16:00+01:00",
-      "stop": "2026-12-26T20:25:00+01:00",
-      "title": "Stag. 2026 - Il Borgo dei Borghi"
-    },
-    {
-      "start": "2026-12-26T20:25:00+01:00",
-      "stop": "2026-12-26T20:26:00+01:00",
-      "title": "Stag. 2026 - RaiNews"
-    },
     {
       "start": "2026-12-26T20:26:00+01:00",
       "stop": "2026-12-26T21:20:00+01:00",
@@ -48788,16 +45058,6 @@
   ],
   "Rai.Movie..5024.it": [
     {
-      "start": "2026-12-26T15:25:00+01:00",
-      "stop": "2026-12-26T17:35:00+01:00",
-      "title": "Someone like you - L'eco del cuore"
-    },
-    {
-      "start": "2026-12-26T17:35:00+01:00",
-      "stop": "2026-12-26T19:25:00+01:00",
-      "title": "Confusi e felici"
-    },
-    {
       "start": "2026-12-26T19:25:00+01:00",
       "stop": "2026-12-26T21:10:00+01:00",
       "title": "Quasi orfano"
@@ -48959,26 +45219,6 @@
     }
   ],
   "Rai.Premium..5025.it": [
-    {
-      "start": "2026-12-26T15:20:00+01:00",
-      "stop": "2026-12-26T16:05:00+01:00",
-      "title": "Il paradiso delle signore - Stag. 11 Ep. 75 - Episodio 75"
-    },
-    {
-      "start": "2026-12-26T16:05:00+01:00",
-      "stop": "2026-12-26T16:50:00+01:00",
-      "title": "Il paradiso delle signore - Stag. 11 Ep. 76 - Episodio 76"
-    },
-    {
-      "start": "2026-12-26T16:50:00+01:00",
-      "stop": "2026-12-26T17:35:00+01:00",
-      "title": "Il paradiso delle signore - Stag. 11 Ep. 77 - Episodio 77"
-    },
-    {
-      "start": "2026-12-26T17:35:00+01:00",
-      "stop": "2026-12-26T19:50:00+01:00",
-      "title": "Cenerentola (2011)"
-    },
     {
       "start": "2026-12-26T19:50:00+01:00",
       "stop": "2026-12-26T21:20:00+01:00",
@@ -49181,56 +45421,6 @@
     }
   ],
   "Rai.Storia..5054.it": [
-    {
-      "start": "2026-12-26T15:05:00+01:00",
-      "stop": "2026-12-26T15:50:00+01:00",
-      "title": "1223-2023: il presepe di San Francesco"
-    },
-    {
-      "start": "2026-12-26T15:50:00+01:00",
-      "stop": "2026-12-26T16:55:00+01:00",
-      "title": "Stag. 2026 - Eventi"
-    },
-    {
-      "start": "2026-12-26T16:55:00+01:00",
-      "stop": "2026-12-26T17:05:00+01:00",
-      "title": "Stag. 2026 - Domenica con"
-    },
-    {
-      "start": "2026-12-26T17:05:00+01:00",
-      "stop": "2026-12-26T17:55:00+01:00",
-      "title": "La Sicilia del Gattopardo - Stag. 1960 Ep. 1 - La Sicilia del Gattopardo"
-    },
-    {
-      "start": "2026-12-26T17:55:00+01:00",
-      "stop": "2026-12-26T18:25:00+01:00",
-      "title": "Radiocorriere delle feste - Stag. 2026 Ep. 12"
-    },
-    {
-      "start": "2026-12-26T18:25:00+01:00",
-      "stop": "2026-12-26T19:45:00+01:00",
-      "title": "I bambini ci guardano"
-    },
-    {
-      "start": "2026-12-26T19:45:00+01:00",
-      "stop": "2026-12-26T19:55:00+01:00",
-      "title": "RaiNews"
-    },
-    {
-      "start": "2026-12-26T19:55:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Patrimonio Immateriale UNESCO - Stag. 1 Ep. 19 - La tradizione dell'allevamento dei cavalli lipizzani"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:20:00+01:00",
-      "title": "Stag. 2026 - Il giorno e la storia"
-    },
-    {
-      "start": "2026-12-26T20:20:00+01:00",
-      "stop": "2026-12-26T20:35:00+01:00",
-      "title": "Scritto, letto, detto - Stag. 2026 Ep. 31 - Andrea Dall'Asta"
-    },
     {
       "start": "2026-12-26T20:35:00+01:00",
       "stop": "2026-12-26T21:10:00+01:00",
@@ -49653,86 +45843,6 @@
     }
   ],
   "Rai.Gulp..5042.it": [
-    {
-      "start": "2026-12-26T15:15:00+01:00",
-      "stop": "2026-12-26T15:55:00+01:00",
-      "title": "Food Wizards - Stag. 2 Ep. 18 - L'eleganza del Toxin"
-    },
-    {
-      "start": "2026-12-26T15:55:00+01:00",
-      "stop": "2026-12-26T16:20:00+01:00",
-      "title": "Jams - Stag. 1 Ep. 2 - Episodio 2"
-    },
-    {
-      "start": "2026-12-26T16:20:00+01:00",
-      "stop": "2026-12-26T16:45:00+01:00",
-      "title": "Home sweet Rome! - Stag. 1 Ep. 1 - Mamma mia!"
-    },
-    {
-      "start": "2026-12-26T16:45:00+01:00",
-      "stop": "2026-12-26T17:15:00+01:00",
-      "title": "Mermaid Magic - Stag. 1 Ep. 5 - Una giornata da paura"
-    },
-    {
-      "start": "2026-12-26T17:15:00+01:00",
-      "stop": "2026-12-26T17:20:00+01:00",
-      "title": "Prova a non ridere - Stag. 1 Ep. 18 - Episodio 18"
-    },
-    {
-      "start": "2026-12-26T17:20:00+01:00",
-      "stop": "2026-12-26T17:25:00+01:00",
-      "title": "Prova a non ridere - Stag. 1 Ep. 19 - Episodio 19"
-    },
-    {
-      "start": "2026-12-26T17:25:00+01:00",
-      "stop": "2026-12-26T17:35:00+01:00",
-      "title": "Prova a non ridere - Stag. 1 Ep. 20 - Episodio 20"
-    },
-    {
-      "start": "2026-12-26T17:35:00+01:00",
-      "stop": "2026-12-26T17:50:00+01:00",
-      "title": "Rabbids Invasion - Stag. 4 Ep. 32 - Rabbid moschettiere"
-    },
-    {
-      "start": "2026-12-26T17:50:00+01:00",
-      "stop": "2026-12-26T17:55:00+01:00",
-      "title": "Rabbids Invasion - Stag. 4 Ep. 32 - Rabbid moschettiere"
-    },
-    {
-      "start": "2026-12-26T17:55:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Rabbids Invasion - Stag. 4 Ep. 35 - La grande evasione"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:05:00+01:00",
-      "title": "Rabbids Invasion - Stag. 4 Ep. 35 - La grande evasione"
-    },
-    {
-      "start": "2026-12-26T18:05:00+01:00",
-      "stop": "2026-12-26T18:20:00+01:00",
-      "title": "Rabbids Invasion - Stag. 4 Ep. 35 - La grande evasione"
-    },
-    {
-      "start": "2026-12-26T18:20:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Mortina - Stag. 1 Ep. 16 - Il misterioso disordinatore"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T18:40:00+01:00",
-      "title": "Mortina - Stag. 1 Ep. 17 - Il burlone invisibile"
-    },
-    {
-      "start": "2026-12-26T18:40:00+01:00",
-      "stop": "2026-12-26T19:05:00+01:00",
-      "title": "Mortina - Stag. 1 Ep. 18 - La dipartita di Zia Dipartita"
-    },
-    {
-      "start": "2026-12-26T19:05:00+01:00",
-      "stop": "2026-12-26T19:35:00+01:00",
-      "title": "Gli Sgraffignoli - Stag. 1 Ep. 10 - Sonnambula"
-    },
     {
       "start": "2026-12-26T19:35:00+01:00",
       "stop": "2026-12-26T22:25:00+01:00",
@@ -50695,141 +46805,6 @@
     }
   ],
   "Rai.Yoyo..5043.it": [
-    {
-      "start": "2026-12-26T15:40:00+01:00",
-      "stop": "2026-12-26T15:50:00+01:00",
-      "title": "Pocoyo - Stag. 6 Ep. 18 - La febbre del ballo"
-    },
-    {
-      "start": "2026-12-26T15:50:00+01:00",
-      "stop": "2026-12-26T15:55:00+01:00",
-      "title": "Pocoyo - Stag. 6 Ep. 19 - Pato cattivo"
-    },
-    {
-      "start": "2026-12-26T15:55:00+01:00",
-      "stop": "2026-12-26T16:05:00+01:00",
-      "title": "Pocoyo - Stag. 6 Ep. 20 - Bip bip, bau bau"
-    },
-    {
-      "start": "2026-12-26T16:05:00+01:00",
-      "stop": "2026-12-26T16:15:00+01:00",
-      "title": "Masha e Orso - Stag. 7 Ep. 14 - Attenti alla porta!"
-    },
-    {
-      "start": "2026-12-26T16:15:00+01:00",
-      "stop": "2026-12-26T16:20:00+01:00",
-      "title": "Masha e Orso"
-    },
-    {
-      "start": "2026-12-26T16:20:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "Masha e Orso"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T16:35:00+01:00",
-      "title": "Masha e Orso"
-    },
-    {
-      "start": "2026-12-26T16:35:00+01:00",
-      "stop": "2026-12-26T16:45:00+01:00",
-      "title": "Lavaggio completo"
-    },
-    {
-      "start": "2026-12-26T16:45:00+01:00",
-      "stop": "2026-12-26T16:50:00+01:00",
-      "title": "Masha e Orso - Stag. 7 Ep. 19 - Amico Gennaio"
-    },
-    {
-      "start": "2026-12-26T16:50:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "I Racconti di Masha"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:30:00+01:00",
-      "title": "La posta di YoYo - Stag. 2026 Ep. 10 - Puntata del 12/09/2026"
-    },
-    {
-      "start": "2026-12-26T17:30:00+01:00",
-      "stop": "2026-12-26T17:35:00+01:00",
-      "title": "E' un Azzurro Albero - Stag. 1 Ep. 3 - La torre piu' alta"
-    },
-    {
-      "start": "2026-12-26T17:35:00+01:00",
-      "stop": "2026-12-26T17:40:00+01:00",
-      "title": "E' un Azzurro Albero - Stag. 1 Ep. 4 - Che magia!"
-    },
-    {
-      "start": "2026-12-26T17:40:00+01:00",
-      "stop": "2026-12-26T17:45:00+01:00",
-      "title": "Peppa pig: in giro per il mondo - Stag. 7 Ep. 21"
-    },
-    {
-      "start": "2026-12-26T17:45:00+01:00",
-      "stop": "2026-12-26T17:55:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T17:55:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:05:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T18:05:00+01:00",
-      "stop": "2026-12-26T18:10:00+01:00",
-      "title": "Peppa pig: in giro per il mondo - Stag. 7 Ep. 25"
-    },
-    {
-      "start": "2026-12-26T18:10:00+01:00",
-      "stop": "2026-12-26T18:15:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T18:15:00+01:00",
-      "stop": "2026-12-26T18:20:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T18:20:00+01:00",
-      "stop": "2026-12-26T18:45:00+01:00",
-      "title": "Topolino e i tanti Natali"
-    },
-    {
-      "start": "2026-12-26T18:45:00+01:00",
-      "stop": "2026-12-26T19:10:00+01:00",
-      "title": "Pimpa"
-    },
-    {
-      "start": "2026-12-26T19:10:00+01:00",
-      "stop": "2026-12-26T19:15:00+01:00",
-      "title": "Team Nuggets - Una classe scatenata! - Stag. 1 Ep. 19 - Troppa tv fa male"
-    },
-    {
-      "start": "2026-12-26T19:15:00+01:00",
-      "stop": "2026-12-26T19:25:00+01:00",
-      "title": "Team Nuggets - Una classe scatenata! - Stag. 1 Ep. 20 - Bip, Karla e la matematica"
-    },
-    {
-      "start": "2026-12-26T19:25:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "Team Nuggets - Una classe scatenata! - Stag. 1 Ep. 21 - Il gioco del tempo"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T19:55:00+01:00",
-      "title": "Spidey e i suoi fantastici amici - Stag. 3 Ep. 74 - L'oro degli sciocchi / Il salvataggio del sundae"
-    },
-    {
-      "start": "2026-12-26T19:55:00+01:00",
-      "stop": "2026-12-26T20:15:00+01:00",
-      "title": "Topolino - La casa del divertimento"
-    },
     {
       "start": "2026-12-26T20:15:00+01:00",
       "stop": "2026-12-26T21:10:00+01:00",
@@ -52618,11 +48593,6 @@
   ],
   "RAI.Sport...227.it": [
     {
-      "start": "2026-12-26T14:50:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Stag. 2026 - Pattinaggio di Figura"
-    },
-    {
       "start": "2026-12-26T18:30:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
       "title": "Stag. 2026 - Pallavolo: Serie A Maschile"
@@ -52794,81 +48764,6 @@
     }
   ],
   "Rai.News.24..508.it": [
-    {
-      "start": "2026-12-26T15:30:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Amarcord"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:25:00+01:00",
-      "title": "TG giorno"
-    },
-    {
-      "start": "2026-12-26T16:25:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "Meteo 24"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T16:45:00+01:00",
-      "title": "Sommario TG"
-    },
-    {
-      "start": "2026-12-26T16:45:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Altri Mondi"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:30:00+01:00",
-      "title": "TG giorno"
-    },
-    {
-      "start": "2026-12-26T17:30:00+01:00",
-      "stop": "2026-12-26T17:55:00+01:00",
-      "title": "24 MM 1"
-    },
-    {
-      "start": "2026-12-26T17:55:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "CCISS - Viaggiare informati"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:27:00+01:00",
-      "title": "TG edizione principale"
-    },
-    {
-      "start": "2026-12-26T18:27:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Meteo 24"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Spotlight"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "Titoli"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T19:45:00+01:00",
-      "title": "Sport 24"
-    },
-    {
-      "start": "2026-12-26T19:45:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Central Park West"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "TG LIS"
-    },
     {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -53707,46 +49602,6 @@
   ],
   "Rai1.it": [
     {
-      "start": "2026-12-26T15:10:00+01:00",
-      "stop": "2026-12-26T16:10:00+01:00",
-      "title": "Passaggio a Nord Ovest"
-    },
-    {
-      "start": "2026-12-26T16:10:00+01:00",
-      "stop": "2026-12-26T16:48:00+01:00",
-      "title": "A Sua immagine"
-    },
-    {
-      "start": "2026-12-26T16:48:00+01:00",
-      "stop": "2026-12-26T16:53:00+01:00",
-      "title": "A Sua immagine"
-    },
-    {
-      "start": "2026-12-26T16:53:00+01:00",
-      "stop": "2026-12-26T16:55:00+01:00",
-      "title": "Che tempo fa"
-    },
-    {
-      "start": "2026-12-26T16:55:00+01:00",
-      "stop": "2026-12-26T17:05:00+01:00",
-      "title": "Tg1"
-    },
-    {
-      "start": "2026-12-26T17:05:00+01:00",
-      "stop": "2026-12-26T18:40:00+01:00",
-      "title": "Ciao Maschio"
-    },
-    {
-      "start": "2026-12-26T18:40:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "L'Eredità"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:35:00+01:00",
-      "title": "Tg1"
-    },
-    {
       "start": "2026-12-26T20:35:00+01:00",
       "stop": "2026-12-26T21:30:00+01:00",
       "title": "Affari tuoi"
@@ -54053,36 +49908,6 @@
     }
   ],
   "Rai2.it": [
-    {
-      "start": "2026-12-26T15:30:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Storie al bivio"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:53:00+01:00",
-      "title": "La dolce attesa"
-    },
-    {
-      "start": "2026-12-26T17:53:00+01:00",
-      "stop": "2026-12-26T17:55:00+01:00",
-      "title": "Meteo 2"
-    },
-    {
-      "start": "2026-12-26T17:55:00+01:00",
-      "stop": "2026-12-26T18:15:00+01:00",
-      "title": "TG2 LIS"
-    },
-    {
-      "start": "2026-12-26T18:15:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Generazioni (Doc)"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "A Natale cambio vita"
-    },
     {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -54425,36 +50250,6 @@
     }
   ],
   "Rai3.it": [
-    {
-      "start": "2026-12-26T15:00:00+01:00",
-      "stop": "2026-12-26T16:15:00+01:00",
-      "title": "La biblioteca dei sentimenti"
-    },
-    {
-      "start": "2026-12-26T16:15:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Report"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "Tg3"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T19:51:00+01:00",
-      "title": "Tg Regione"
-    },
-    {
-      "start": "2026-12-26T19:51:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Tg Regione Meteo"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "Blob"
-    },
     {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -54823,36 +50618,6 @@
   ],
   "Rai4.it": [
     {
-      "start": "2026-12-26T14:03:00+01:00",
-      "stop": "2026-12-26T15:46:00+01:00",
-      "title": "Non fate infuriare l'elfo"
-    },
-    {
-      "start": "2026-12-26T15:46:00+01:00",
-      "stop": "2026-12-26T16:49:00+01:00",
-      "title": "Delitti in Paradiso"
-    },
-    {
-      "start": "2026-12-26T16:49:00+01:00",
-      "stop": "2026-12-26T17:49:00+01:00",
-      "title": "Delitti in Paradiso"
-    },
-    {
-      "start": "2026-12-26T17:49:00+01:00",
-      "stop": "2026-12-26T18:52:00+01:00",
-      "title": "Delitti in Paradiso"
-    },
-    {
-      "start": "2026-12-26T18:52:00+01:00",
-      "stop": "2026-12-26T19:49:00+01:00",
-      "title": "Delitti in Paradiso"
-    },
-    {
-      "start": "2026-12-26T19:49:00+01:00",
-      "stop": "2026-12-26T20:37:00+01:00",
-      "title": "Hawaii Five-0"
-    },
-    {
       "start": "2026-12-26T20:37:00+01:00",
       "stop": "2026-12-26T21:20:00+01:00",
       "title": "Hawaii Five-0"
@@ -55119,31 +50884,6 @@
     }
   ],
   "Rai5.it": [
-    {
-      "start": "2026-12-26T14:50:00+01:00",
-      "stop": "2026-12-26T15:45:00+01:00",
-      "title": "Evolution - Il viaggio di Darwin"
-    },
-    {
-      "start": "2026-12-26T15:45:00+01:00",
-      "stop": "2026-12-26T17:44:00+01:00",
-      "title": "Kilimangiaro"
-    },
-    {
-      "start": "2026-12-26T17:44:00+01:00",
-      "stop": "2026-12-26T18:15:00+01:00",
-      "title": "Intelligenze"
-    },
-    {
-      "start": "2026-12-26T18:15:00+01:00",
-      "stop": "2026-12-26T20:24:00+01:00",
-      "title": "Il Borgo dei Borghi"
-    },
-    {
-      "start": "2026-12-26T20:24:00+01:00",
-      "stop": "2026-12-26T20:25:00+01:00",
-      "title": "RaiNews"
-    },
     {
       "start": "2026-12-26T20:25:00+01:00",
       "stop": "2026-12-26T21:20:00+01:00",
@@ -55437,16 +51177,6 @@
   ],
   "RaiMovie.it": [
     {
-      "start": "2026-12-26T15:25:00+01:00",
-      "stop": "2026-12-26T17:35:00+01:00",
-      "title": "Someone like you - L'eco del cuore"
-    },
-    {
-      "start": "2026-12-26T17:35:00+01:00",
-      "stop": "2026-12-26T19:25:00+01:00",
-      "title": "Confusi e felici"
-    },
-    {
       "start": "2026-12-26T19:25:00+01:00",
       "stop": "2026-12-26T21:10:00+01:00",
       "title": "Quasi orfano"
@@ -55598,26 +51328,6 @@
     }
   ],
   "RaiPremium.it": [
-    {
-      "start": "2026-12-26T15:20:00+01:00",
-      "stop": "2026-12-26T16:05:00+01:00",
-      "title": "Il paradiso delle signore"
-    },
-    {
-      "start": "2026-12-26T16:05:00+01:00",
-      "stop": "2026-12-26T16:50:00+01:00",
-      "title": "Il paradiso delle signore"
-    },
-    {
-      "start": "2026-12-26T16:50:00+01:00",
-      "stop": "2026-12-26T17:35:00+01:00",
-      "title": "Il paradiso delle signore"
-    },
-    {
-      "start": "2026-12-26T17:35:00+01:00",
-      "stop": "2026-12-26T19:50:00+01:00",
-      "title": "Cenerentola (2011)"
-    },
     {
       "start": "2026-12-26T19:50:00+01:00",
       "stop": "2026-12-26T21:20:00+01:00",
@@ -55820,101 +51530,6 @@
     }
   ],
   "RaiGulp.it": [
-    {
-      "start": "2026-12-26T15:30:00+01:00",
-      "stop": "2026-12-26T15:55:00+01:00",
-      "title": "Jams"
-    },
-    {
-      "start": "2026-12-26T15:55:00+01:00",
-      "stop": "2026-12-26T16:20:00+01:00",
-      "title": "Jams"
-    },
-    {
-      "start": "2026-12-26T16:20:00+01:00",
-      "stop": "2026-12-26T16:45:00+01:00",
-      "title": "Home sweet Rome"
-    },
-    {
-      "start": "2026-12-26T16:45:00+01:00",
-      "stop": "2026-12-26T17:15:00+01:00",
-      "title": "Mermaid Magic"
-    },
-    {
-      "start": "2026-12-26T17:15:00+01:00",
-      "stop": "2026-12-26T17:20:00+01:00",
-      "title": "Prova a non ridere"
-    },
-    {
-      "start": "2026-12-26T17:20:00+01:00",
-      "stop": "2026-12-26T17:25:00+01:00",
-      "title": "Prova a non ridere"
-    },
-    {
-      "start": "2026-12-26T17:25:00+01:00",
-      "stop": "2026-12-26T17:35:00+01:00",
-      "title": "Prova a non ridere"
-    },
-    {
-      "start": "2026-12-26T17:35:00+01:00",
-      "stop": "2026-12-26T17:50:00+01:00",
-      "title": "Rabbids Invasion"
-    },
-    {
-      "start": "2026-12-26T17:50:00+01:00",
-      "stop": "2026-12-26T17:55:00+01:00",
-      "title": "Rabbids Invasion"
-    },
-    {
-      "start": "2026-12-26T17:55:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Rabbids Invasion"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:05:00+01:00",
-      "title": "Rabbids Invasion"
-    },
-    {
-      "start": "2026-12-26T18:05:00+01:00",
-      "stop": "2026-12-26T18:10:00+01:00",
-      "title": "Rabbids Invasion"
-    },
-    {
-      "start": "2026-12-26T18:10:00+01:00",
-      "stop": "2026-12-26T18:20:00+01:00",
-      "title": "La legge"
-    },
-    {
-      "start": "2026-12-26T18:20:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Mortina"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T18:40:00+01:00",
-      "title": "Mortina"
-    },
-    {
-      "start": "2026-12-26T18:40:00+01:00",
-      "stop": "2026-12-26T18:55:00+01:00",
-      "title": "Mortina"
-    },
-    {
-      "start": "2026-12-26T18:55:00+01:00",
-      "stop": "2026-12-26T19:05:00+01:00",
-      "title": "Gli Sgraffignoli"
-    },
-    {
-      "start": "2026-12-26T19:05:00+01:00",
-      "stop": "2026-12-26T19:15:00+01:00",
-      "title": "Gli Sgraffignoli"
-    },
-    {
-      "start": "2026-12-26T19:15:00+01:00",
-      "stop": "2026-12-26T19:35:00+01:00",
-      "title": "Gli Sgraffignoli"
-    },
     {
       "start": "2026-12-26T19:35:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -56882,151 +52497,6 @@
     }
   ],
   "RaiYoyo.it": [
-    {
-      "start": "2026-12-26T15:40:00+01:00",
-      "stop": "2026-12-26T15:50:00+01:00",
-      "title": "Pocoyo"
-    },
-    {
-      "start": "2026-12-26T15:50:00+01:00",
-      "stop": "2026-12-26T15:55:00+01:00",
-      "title": "Pocoyo"
-    },
-    {
-      "start": "2026-12-26T15:55:00+01:00",
-      "stop": "2026-12-26T16:05:00+01:00",
-      "title": "Pocoyo"
-    },
-    {
-      "start": "2026-12-26T16:05:00+01:00",
-      "stop": "2026-12-26T16:15:00+01:00",
-      "title": "Masha e Orso"
-    },
-    {
-      "start": "2026-12-26T16:15:00+01:00",
-      "stop": "2026-12-26T16:20:00+01:00",
-      "title": "Masha e Orso"
-    },
-    {
-      "start": "2026-12-26T16:20:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "Masha e Orso"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T16:35:00+01:00",
-      "title": "Masha e Orso"
-    },
-    {
-      "start": "2026-12-26T16:35:00+01:00",
-      "stop": "2026-12-26T16:45:00+01:00",
-      "title": "Masha e Orso"
-    },
-    {
-      "start": "2026-12-26T16:45:00+01:00",
-      "stop": "2026-12-26T16:50:00+01:00",
-      "title": "Masha e Orso"
-    },
-    {
-      "start": "2026-12-26T16:50:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "I Racconti di Masha"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:30:00+01:00",
-      "title": "La posta di YoYo"
-    },
-    {
-      "start": "2026-12-26T17:30:00+01:00",
-      "stop": "2026-12-26T17:35:00+01:00",
-      "title": "È un Azzurro Albero"
-    },
-    {
-      "start": "2026-12-26T17:35:00+01:00",
-      "stop": "2026-12-26T17:40:00+01:00",
-      "title": "È un Azzurro Albero"
-    },
-    {
-      "start": "2026-12-26T17:40:00+01:00",
-      "stop": "2026-12-26T17:45:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T17:45:00+01:00",
-      "stop": "2026-12-26T17:55:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T17:55:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:05:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T18:05:00+01:00",
-      "stop": "2026-12-26T18:10:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T18:10:00+01:00",
-      "stop": "2026-12-26T18:15:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T18:15:00+01:00",
-      "stop": "2026-12-26T18:20:00+01:00",
-      "title": "Peppa Pig"
-    },
-    {
-      "start": "2026-12-26T18:20:00+01:00",
-      "stop": "2026-12-26T18:45:00+01:00",
-      "title": "Topolino e i tanti Natali"
-    },
-    {
-      "start": "2026-12-26T18:45:00+01:00",
-      "stop": "2026-12-26T19:10:00+01:00",
-      "title": "Pimpa"
-    },
-    {
-      "start": "2026-12-26T19:10:00+01:00",
-      "stop": "2026-12-26T19:15:00+01:00",
-      "title": "Team Nuggets - Una classe scatenata"
-    },
-    {
-      "start": "2026-12-26T19:15:00+01:00",
-      "stop": "2026-12-26T19:25:00+01:00",
-      "title": "Team Nuggets - Una classe scatenata"
-    },
-    {
-      "start": "2026-12-26T19:25:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "Team Nuggets - Una classe scatenata"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T19:55:00+01:00",
-      "title": "Spidey e i suoi fantastici amici"
-    },
-    {
-      "start": "2026-12-26T19:55:00+01:00",
-      "stop": "2026-12-26T20:15:00+01:00",
-      "title": "Topolino - La casa del divertimento"
-    },
-    {
-      "start": "2026-12-26T20:15:00+01:00",
-      "stop": "2026-12-26T20:20:00+01:00",
-      "title": "Spidey e i suoi fantastici amici - I corti"
-    },
-    {
-      "start": "2026-12-26T20:20:00+01:00",
-      "stop": "2026-12-26T20:45:00+01:00",
-      "title": "Ariel"
-    },
     {
       "start": "2026-12-26T20:45:00+01:00",
       "stop": "2026-12-26T21:10:00+01:00",
@@ -58815,66 +54285,6 @@
   ],
   "RaiStoria.it": [
     {
-      "start": "2026-12-26T15:05:00+01:00",
-      "stop": "2026-12-26T15:50:00+01:00",
-      "title": "1223-2023: il presepe di San Francesco"
-    },
-    {
-      "start": "2026-12-26T15:50:00+01:00",
-      "stop": "2026-12-26T16:05:00+01:00",
-      "title": "Eventi"
-    },
-    {
-      "start": "2026-12-26T16:05:00+01:00",
-      "stop": "2026-12-26T16:55:00+01:00",
-      "title": "Una piccola inestimabile memoria"
-    },
-    {
-      "start": "2026-12-26T16:55:00+01:00",
-      "stop": "2026-12-26T17:05:00+01:00",
-      "title": "Domenica con"
-    },
-    {
-      "start": "2026-12-26T17:05:00+01:00",
-      "stop": "2026-12-26T17:55:00+01:00",
-      "title": "La Sicilia del Gattopardo"
-    },
-    {
-      "start": "2026-12-26T17:55:00+01:00",
-      "stop": "2026-12-26T18:25:00+01:00",
-      "title": "Radiocorriere delle feste"
-    },
-    {
-      "start": "2026-12-26T18:25:00+01:00",
-      "stop": "2026-12-26T19:45:00+01:00",
-      "title": "I bambini ci guardano"
-    },
-    {
-      "start": "2026-12-26T19:45:00+01:00",
-      "stop": "2026-12-26T19:50:00+01:00",
-      "title": "RaiNews"
-    },
-    {
-      "start": "2026-12-26T19:50:00+01:00",
-      "stop": "2026-12-26T19:55:00+01:00",
-      "title": "Eventi"
-    },
-    {
-      "start": "2026-12-26T19:55:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Patrimonio Immateriale UNESCO"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:20:00+01:00",
-      "title": "Il giorno e la storia"
-    },
-    {
-      "start": "2026-12-26T20:20:00+01:00",
-      "stop": "2026-12-26T20:35:00+01:00",
-      "title": "Scritto, letto, detto"
-    },
-    {
       "start": "2026-12-26T20:35:00+01:00",
       "stop": "2026-12-26T21:10:00+01:00",
       "title": "Passato e Presente"
@@ -59291,76 +54701,6 @@
     }
   ],
   "RaiNews24.it": [
-    {
-      "start": "2026-12-26T15:30:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "SPECIALI FINE ANNO"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:27:00+01:00",
-      "title": "TG ucraino"
-    },
-    {
-      "start": "2026-12-26T16:27:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "Meteo 24"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Faccia a faccia"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:31:00+01:00",
-      "title": "TG giorno"
-    },
-    {
-      "start": "2026-12-26T17:31:00+01:00",
-      "stop": "2026-12-26T17:46:00+01:00",
-      "title": "Sommario TG"
-    },
-    {
-      "start": "2026-12-26T17:46:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "TuttiFrutti"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Titoli"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Faccia a faccia"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "TG edizione principale"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "SPECIALI FINE ANNO"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:25:00+01:00",
-      "title": "TG LIS"
-    },
-    {
-      "start": "2026-12-26T20:25:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "Meteo 24"
-    },
-    {
-      "start": "2026-12-26T20:30:00+01:00",
-      "stop": "2026-12-26T20:44:00+01:00",
-      "title": "Sommario TG"
-    },
     {
       "start": "2026-12-26T20:44:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -60089,16 +55429,6 @@
   ],
   "RaiSport.it": [
     {
-      "start": "2026-12-26T14:50:00+01:00",
-      "stop": "2026-12-26T15:50:00+01:00",
-      "title": "Pattinaggio di Figura"
-    },
-    {
-      "start": "2026-12-26T15:50:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Pallavolo: Serie A Femminile"
-    },
-    {
       "start": "2026-12-26T18:30:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
       "title": "Pallavolo: Serie A Maschile"
@@ -60271,26 +55601,6 @@
   ],
   "RaiRadio2.it": [
     {
-      "start": "2026-12-26T15:00:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Radio2 music room weekend"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Radio2 Hits"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "Decanter"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T19:43:00+01:00",
-      "title": "GR 2"
-    },
-    {
       "start": "2026-12-26T19:43:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
       "title": "Decanter"
@@ -60462,26 +55772,6 @@
     }
   ],
   "TOPcrime.HD..168.it": [
-    {
-      "start": "2026-12-26T15:42:17+01:00",
-      "stop": "2026-12-26T16:33:57+01:00",
-      "title": "Law & Order: I due volti della giustizia"
-    },
-    {
-      "start": "2026-12-26T16:33:57+01:00",
-      "stop": "2026-12-26T17:21:36+01:00",
-      "title": "Law & Order: Unita' Speciale"
-    },
-    {
-      "start": "2026-12-26T17:21:36+01:00",
-      "stop": "2026-12-26T19:17:31+01:00",
-      "title": "Maigret: Omicidio al Majestic"
-    },
-    {
-      "start": "2026-12-26T19:17:31+01:00",
-      "stop": "2026-12-26T20:16:04+01:00",
-      "title": "Rizzoli & Isles"
-    },
     {
       "start": "2026-12-26T20:16:04+01:00",
       "stop": "2026-12-26T21:13:18+01:00",
@@ -60800,21 +56090,6 @@
   ],
   "Nove.it": [
     {
-      "start": "2026-12-26T14:05:00+01:00",
-      "stop": "2026-12-26T16:15:00+01:00",
-      "title": "Only Fun - Comico Show"
-    },
-    {
-      "start": "2026-12-26T16:15:00+01:00",
-      "stop": "2026-12-26T18:35:00+01:00",
-      "title": "Comedy Match - Best of"
-    },
-    {
-      "start": "2026-12-26T18:35:00+01:00",
-      "stop": "2026-12-26T20:15:00+01:00",
-      "title": "Little Big Italy"
-    },
-    {
       "start": "2026-12-26T20:15:00+01:00",
       "stop": "2026-12-26T21:30:00+01:00",
       "title": "I migliori Fratelli di Crozza"
@@ -61026,41 +56301,6 @@
     }
   ],
   "DMAX.it": [
-    {
-      "start": "2026-12-26T14:45:00+01:00",
-      "stop": "2026-12-26T15:45:00+01:00",
-      "title": "Real Crash TV"
-    },
-    {
-      "start": "2026-12-26T15:45:00+01:00",
-      "stop": "2026-12-26T16:40:00+01:00",
-      "title": "Real Crash TV"
-    },
-    {
-      "start": "2026-12-26T16:40:00+01:00",
-      "stop": "2026-12-26T17:15:00+01:00",
-      "title": "Mr. Oro: tutto ha un prezzo"
-    },
-    {
-      "start": "2026-12-26T17:15:00+01:00",
-      "stop": "2026-12-26T17:45:00+01:00",
-      "title": "Mr. Oro: tutto ha un prezzo"
-    },
-    {
-      "start": "2026-12-26T17:45:00+01:00",
-      "stop": "2026-12-26T18:15:00+01:00",
-      "title": "Mr. Oro: tutto ha un prezzo"
-    },
-    {
-      "start": "2026-12-26T18:15:00+01:00",
-      "stop": "2026-12-26T18:50:00+01:00",
-      "title": "Mr. Oro: tutto ha un prezzo"
-    },
-    {
-      "start": "2026-12-26T18:50:00+01:00",
-      "stop": "2026-12-26T20:25:00+01:00",
-      "title": "Affari col botto"
-    },
     {
       "start": "2026-12-26T20:25:00+01:00",
       "stop": "2026-12-26T21:45:00+01:00",
@@ -61364,16 +56604,6 @@
   ],
   "Giallo.TV.it": [
     {
-      "start": "2026-12-26T15:10:00+01:00",
-      "stop": "2026-12-26T17:10:00+01:00",
-      "title": "Vera - Secret Santa"
-    },
-    {
-      "start": "2026-12-26T17:10:00+01:00",
-      "stop": "2026-12-26T19:10:00+01:00",
-      "title": "Il giovane ispettore Morse"
-    },
-    {
       "start": "2026-12-26T19:10:00+01:00",
       "stop": "2026-12-26T21:10:00+01:00",
       "title": "L'ispettore Barnaby"
@@ -61610,31 +56840,6 @@
     }
   ],
   "Real.Time.it": [
-    {
-      "start": "2026-12-26T15:20:00+01:00",
-      "stop": "2026-12-26T16:25:00+01:00",
-      "title": "Casa a prima vista"
-    },
-    {
-      "start": "2026-12-26T16:25:00+01:00",
-      "stop": "2026-12-26T17:35:00+01:00",
-      "title": "Casa a prima vista"
-    },
-    {
-      "start": "2026-12-26T17:35:00+01:00",
-      "stop": "2026-12-26T18:35:00+01:00",
-      "title": "Casa a prima vista"
-    },
-    {
-      "start": "2026-12-26T18:35:00+01:00",
-      "stop": "2026-12-26T19:40:00+01:00",
-      "title": "Casa a prima vista"
-    },
-    {
-      "start": "2026-12-26T19:40:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "Casa a prima vista"
-    },
     {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T22:20:00+01:00",
@@ -61917,36 +57122,6 @@
     }
   ],
   "HGTV.it": [
-    {
-      "start": "2026-12-26T14:50:00+01:00",
-      "stop": "2026-12-26T15:45:00+01:00",
-      "title": "Sepolti dal Natale"
-    },
-    {
-      "start": "2026-12-26T15:45:00+01:00",
-      "stop": "2026-12-26T16:35:00+01:00",
-      "title": "Casa su misura"
-    },
-    {
-      "start": "2026-12-26T16:35:00+01:00",
-      "stop": "2026-12-26T17:25:00+01:00",
-      "title": "Casa su misura: casa di montagna"
-    },
-    {
-      "start": "2026-12-26T17:25:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Casa su misura: casa di montagna"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "Casa su misura: casa di montagna"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T20:25:00+01:00",
-      "title": "Casa su misura"
-    },
     {
       "start": "2026-12-26T20:25:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
@@ -62264,41 +57439,6 @@
     }
   ],
   "Food.Network.it": [
-    {
-      "start": "2026-12-26T15:10:00+01:00",
-      "stop": "2026-12-26T15:45:00+01:00",
-      "title": "Fatto in casa per voi"
-    },
-    {
-      "start": "2026-12-26T15:45:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "Giusina in cucina - La Sicilia a tavola"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T17:10:00+01:00",
-      "title": "Giusina in cucina - Gusto e tradizione palermitana"
-    },
-    {
-      "start": "2026-12-26T17:10:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Giusina in cucina"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Le ricette della mi nonna - 1^TV"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T19:10:00+01:00",
-      "title": "Le ricette della mi nonna - 1^TV"
-    },
-    {
-      "start": "2026-12-26T19:10:00+01:00",
-      "stop": "2026-12-26T20:15:00+01:00",
-      "title": "La sfida delle torte"
-    },
     {
       "start": "2026-12-26T20:15:00+01:00",
       "stop": "2026-12-26T21:20:00+01:00",
@@ -62796,26 +57936,6 @@
     }
   ],
   "Motor.Trend.it": [
-    {
-      "start": "2026-12-26T14:40:00+01:00",
-      "stop": "2026-12-26T15:50:00+01:00",
-      "title": "Top Gear"
-    },
-    {
-      "start": "2026-12-26T15:50:00+01:00",
-      "stop": "2026-12-26T17:35:00+01:00",
-      "title": "Reperti d'assalto"
-    },
-    {
-      "start": "2026-12-26T17:35:00+01:00",
-      "stop": "2026-12-26T19:35:00+01:00",
-      "title": "Morlock Motors: reperti d'assalto"
-    },
-    {
-      "start": "2026-12-26T19:35:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "Affari a quattro ruote"
-    },
     {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T21:25:00+01:00",
@@ -63698,31 +58818,6 @@
   ],
   "DAZN.1.it.it": [
     {
-      "start": "2026-12-26T15:33:00+01:00",
-      "stop": "2026-12-26T15:54:00+01:00",
-      "title": "Bordocam Napoli - Roma 2026/27"
-    },
-    {
-      "start": "2026-12-26T15:54:00+01:00",
-      "stop": "2026-12-26T16:14:00+01:00",
-      "title": "Bordocam Milan - Inter 2026/27"
-    },
-    {
-      "start": "2026-12-26T16:14:00+01:00",
-      "stop": "2026-12-26T16:34:00+01:00",
-      "title": "Jean Butez"
-    },
-    {
-      "start": "2026-12-26T16:34:00+01:00",
-      "stop": "2026-12-26T16:50:00+01:00",
-      "title": "Bordocam Milan - Parma 2026/27"
-    },
-    {
-      "start": "2026-12-26T16:50:00+01:00",
-      "stop": "2026-12-26T19:14:00+01:00",
-      "title": "Conegliano - Talmassons"
-    },
-    {
       "start": "2026-12-26T19:14:00+01:00",
       "stop": "2026-12-26T21:14:00+01:00",
       "title": "Piacenza - Trentino"
@@ -63890,11 +58985,6 @@
   ],
   "DAZN.2.it.it": [
     {
-      "start": "2026-12-26T12:00:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Nessun evento in onda"
-    },
-    {
       "start": "2026-12-26T18:00:00+01:00",
       "stop": "2026-12-27T00:00:00+01:00",
       "title": "Nessun evento in onda"
@@ -63941,31 +59031,6 @@
     }
   ],
   "Eurosport.Italia.it": [
-    {
-      "start": "2026-12-26T15:00:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "UCI Ciclocross: Coppa del mondo"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Ciclismo"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "FIS Sci alpino Coppa del Mondo"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "FIS Sci alpino Coppa del Mondo"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "FIS Sci alpino Coppa del Mondo"
-    },
     {
       "start": "2026-12-26T20:00:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -64219,31 +59284,6 @@
   ],
   "Eurosport.2.Italia.it": [
     {
-      "start": "2026-12-26T15:00:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "FIS Sci alpino Coppa del Mondo"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "FIS Sci alpino Coppa del Mondo"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Roland Garros 2026"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "World Snooker Tour"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Coppa del Mondo di Mountain Bike"
-    },
-    {
       "start": "2026-12-26T20:00:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
       "title": "UCI Ciclocross: Coppa del mondo"
@@ -64466,56 +59506,6 @@
   ],
   "Sky.Sport.24.it": [
     {
-      "start": "2026-12-26T15:30:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Speciale Intervista Marotta"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "Casa dello Sport Internazionale"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Sport 24 Calciomercato"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T17:30:00+01:00",
-      "title": "Sport 24 Today"
-    },
-    {
-      "start": "2026-12-26T17:30:00+01:00",
-      "stop": "2026-12-26T18:00:00+01:00",
-      "title": "Speciale Intervista Marotta"
-    },
-    {
-      "start": "2026-12-26T18:00:00+01:00",
-      "stop": "2026-12-26T18:30:00+01:00",
-      "title": "Sport 24 Calciomercato"
-    },
-    {
-      "start": "2026-12-26T18:30:00+01:00",
-      "stop": "2026-12-26T19:00:00+01:00",
-      "title": "Casa dello Sport Internazionale"
-    },
-    {
-      "start": "2026-12-26T19:00:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "Sport 24 Today"
-    },
-    {
-      "start": "2026-12-26T19:30:00+01:00",
-      "stop": "2026-12-26T19:55:00+01:00",
-      "title": "Speciale Intervista Marotta"
-    },
-    {
-      "start": "2026-12-26T19:55:00+01:00",
-      "stop": "2026-12-26T20:15:00+01:00",
-      "title": "Sport 24 Today"
-    },
-    {
       "start": "2026-12-26T20:15:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
       "title": "Marquez 10"
@@ -64592,66 +59582,6 @@
     }
   ],
   "Super!.it": [
-    {
-      "start": "2026-12-26T15:22:00+01:00",
-      "stop": "2026-12-26T15:49:00+01:00",
-      "title": "Henry Danger"
-    },
-    {
-      "start": "2026-12-26T15:49:00+01:00",
-      "stop": "2026-12-26T16:17:00+01:00",
-      "title": "Henry Danger"
-    },
-    {
-      "start": "2026-12-26T16:17:00+01:00",
-      "stop": "2026-12-26T16:44:00+01:00",
-      "title": "Miraculous - Le storie di Ladybug e Chat"
-    },
-    {
-      "start": "2026-12-26T16:44:00+01:00",
-      "stop": "2026-12-26T17:11:00+01:00",
-      "title": "Miraculous - Le storie di Ladybug e Chat"
-    },
-    {
-      "start": "2026-12-26T17:11:00+01:00",
-      "stop": "2026-12-26T17:38:00+01:00",
-      "title": "Miraculous - Le storie di Ladybug e Chat"
-    },
-    {
-      "start": "2026-12-26T17:38:00+01:00",
-      "stop": "2026-12-26T18:05:00+01:00",
-      "title": "Miraculous - Le storie di Ladybug e Chat"
-    },
-    {
-      "start": "2026-12-26T18:05:00+01:00",
-      "stop": "2026-12-26T18:28:00+01:00",
-      "title": "iCarly"
-    },
-    {
-      "start": "2026-12-26T18:28:00+01:00",
-      "stop": "2026-12-26T18:55:00+01:00",
-      "title": "iCarly"
-    },
-    {
-      "start": "2026-12-26T18:55:00+01:00",
-      "stop": "2026-12-26T19:23:00+01:00",
-      "title": "Henry Danger"
-    },
-    {
-      "start": "2026-12-26T19:23:00+01:00",
-      "stop": "2026-12-26T19:50:00+01:00",
-      "title": "Henry Danger"
-    },
-    {
-      "start": "2026-12-26T19:50:00+01:00",
-      "stop": "2026-12-26T20:17:00+01:00",
-      "title": "I Thunderman"
-    },
-    {
-      "start": "2026-12-26T20:17:00+01:00",
-      "stop": "2026-12-26T20:45:00+01:00",
-      "title": "I Thunderman"
-    },
     {
       "start": "2026-12-26T20:45:00+01:00",
       "stop": "2026-12-26T21:12:00+01:00",
@@ -65350,36 +60280,6 @@
   ],
   "Sky.Collection.it": [
     {
-      "start": "2026-12-26T15:25:00+01:00",
-      "stop": "2026-12-26T16:15:00+01:00",
-      "title": "La signora in giallo"
-    },
-    {
-      "start": "2026-12-26T16:15:00+01:00",
-      "stop": "2026-12-26T17:05:00+01:00",
-      "title": "La signora in giallo"
-    },
-    {
-      "start": "2026-12-26T17:05:00+01:00",
-      "stop": "2026-12-26T17:55:00+01:00",
-      "title": "La signora in giallo"
-    },
-    {
-      "start": "2026-12-26T17:55:00+01:00",
-      "stop": "2026-12-26T18:45:00+01:00",
-      "title": "La signora in giallo"
-    },
-    {
-      "start": "2026-12-26T18:45:00+01:00",
-      "stop": "2026-12-26T19:35:00+01:00",
-      "title": "La signora in giallo"
-    },
-    {
-      "start": "2026-12-26T19:35:00+01:00",
-      "stop": "2026-12-26T20:25:00+01:00",
-      "title": "La signora in giallo"
-    },
-    {
       "start": "2026-12-26T20:25:00+01:00",
       "stop": "2026-12-26T21:15:00+01:00",
       "title": "La signora in giallo"
@@ -65586,31 +60486,6 @@
     }
   ],
   "Sportitalia.HD.it": [
-    {
-      "start": "2026-12-26T15:30:00+01:00",
-      "stop": "2026-12-26T16:00:00+01:00",
-      "title": "Podcast Sportivi"
-    },
-    {
-      "start": "2026-12-26T16:00:00+01:00",
-      "stop": "2026-12-26T16:30:00+01:00",
-      "title": "Numeri 10"
-    },
-    {
-      "start": "2026-12-26T16:30:00+01:00",
-      "stop": "2026-12-26T17:00:00+01:00",
-      "title": "Podcast Bilancio"
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "stop": "2026-12-26T20:00:00+01:00",
-      "title": "Serie B"
-    },
-    {
-      "start": "2026-12-26T20:00:00+01:00",
-      "stop": "2026-12-26T20:30:00+01:00",
-      "title": "Si Live"
-    },
     {
       "start": "2026-12-26T20:30:00+01:00",
       "stop": "2026-12-26T21:00:00+01:00",
@@ -65903,36 +60778,6 @@
     }
   ],
   "Sky.Voices.it": [
-    {
-      "start": "2026-12-26T14:40:00+01:00",
-      "stop": "2026-12-26T15:45:00+01:00",
-      "title": "Vita futura"
-    },
-    {
-      "start": "2026-12-26T15:45:00+01:00",
-      "stop": "2026-12-26T16:15:00+01:00",
-      "title": "Il golazo di Zidane: la finale del 2002"
-    },
-    {
-      "start": "2026-12-26T16:15:00+01:00",
-      "stop": "2026-12-26T16:50:00+01:00",
-      "title": "Josè Mourinho: La genesi dello Special One"
-    },
-    {
-      "start": "2026-12-26T16:50:00+01:00",
-      "stop": "2026-12-26T17:25:00+01:00",
-      "title": "Come le cipolle"
-    },
-    {
-      "start": "2026-12-26T17:25:00+01:00",
-      "stop": "2026-12-26T18:10:00+01:00",
-      "title": "Stories"
-    },
-    {
-      "start": "2026-12-26T18:10:00+01:00",
-      "stop": "2026-12-26T19:30:00+01:00",
-      "title": "Passa dal BSMT"
-    },
     {
       "start": "2026-12-26T19:30:00+01:00",
       "stop": "2026-12-26T21:20:00+01:00",
@@ -66294,5 +61139,5 @@
       "title": "Stories"
     }
   ],
-  "_ultimo_aggiornamento": "2026-12-26 15:44:09"
+  "_ultimo_aggiornamento": "2026-12-26 20:57:53"
 }
